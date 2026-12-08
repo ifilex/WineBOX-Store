@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>WineBOX Retro Player</title>
+<style>
+  :root{--bar:#080c12;--line:#1d2a38;--text:#dcecff;--accent:#66c0f4}
+  *{box-sizing:border-box}
+  html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#000;color:var(--text);font-family:"Segoe UI",system-ui,Arial,sans-serif}
+  #clientbar{position:fixed;top:0;left:0;right:0;height:38px;z-index:50;display:flex;align-items:center;gap:8px;padding:0 8px;background:var(--bar);border-bottom:1px solid var(--line)}
+  #closeClient{width:30px;height:26px;border:1px solid #33465a;background:#151f2b;color:#dcecff;border-radius:6px;font-size:18px;line-height:1;cursor:pointer}
+  #closeClient:hover{background:#26384a}
+  #clientTitle{font-size:12px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:46vw}
+  #clientPlatform{font-size:9px;font-weight:800;color:#7fd6ff;border:1px solid #2b4c61;border-radius:4px;padding:2px 5px;white-space:nowrap}
+  #clientStatus{margin-left:auto;color:#8fa0b3;font-size:10px;white-space:nowrap;display:flex;align-items:center;gap:5px}
+  #padDot{width:7px;height:7px;border-radius:50%;background:#64748b}
+  #padDot.on{background:#4ade80;box-shadow:0 0 8px #4ade80}
+  .clientBtn{height:26px;border:1px solid #33465a;background:#151f2b;color:#dcecff;border-radius:6px;font-size:10px;padding:0 8px;cursor:pointer;white-space:nowrap}
+  .clientBtn:hover{background:#26384a}
+  #padToggle{display:none}
+  #stage{position:fixed;top:38px;left:0;right:0;bottom:0;background:#000}
+  #game{width:100%;height:100%}
+  #loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#000;color:#9fd8ff;font-size:13px;z-index:5}
+  #loading.hidden{display:none}
+  body.hide-ejs-touch [class*="gamepad"],
+  body.hide-ejs-touch [id*="gamepad"]{display:none!important}
+  #virtualPad{position:absolute;inset:0;z-index:20;display:none;pointer-events:none;touch-action:none;user-select:none;-webkit-user-select:none}
+  #virtualPad.visible{display:block}
+  .zone{position:absolute;bottom:10px;display:flex;align-items:flex-end;pointer-events:none}
+  .zone.left{left:10px}.zone.right{right:10px}
+  .dpad{display:grid;grid-template-columns:repeat(3,44px);grid-template-rows:repeat(3,44px);gap:4px;pointer-events:auto}
+  .vbtn{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(18,27,38,.8);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;touch-action:none;box-shadow:0 4px 12px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.2)}
+  .vbtn.pressed{background:rgba(102,192,244,.92);color:#05121b;transform:scale(.94)}
+  .dpad .up{grid-column:2;grid-row:1}.dpad .left{grid-column:1;grid-row:2}.dpad .right{grid-column:3;grid-row:2}.dpad .down{grid-column:2;grid-row:3}
+  .face{display:grid;grid-template-columns:repeat(3,44px);grid-template-rows:repeat(3,44px);gap:4px;pointer-events:auto}
+  .face .y{grid-column:2;grid-row:1}.face .x{grid-column:1;grid-row:2}.face .b{grid-column:2;grid-row:3}.face .a{grid-column:3;grid-row:2}
+  .face .y{background:rgba(250,204,21,.82);color:#241c02}
+  .face .x{background:rgba(59,130,246,.82)}
+  .face .b{background:rgba(239,68,68,.84)}
+  .face .a{background:rgba(34,197,94,.84)}
+  .middle{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);display:flex;gap:8px;pointer-events:auto}
+  .midBtn{min-width:54px;height:27px;border-radius:14px;border:1px solid rgba(255,255,255,.24);background:rgba(12,18,26,.82);color:#e5f1fb;font-size:8px;font-weight:800;letter-spacing:.07em}
+  .midBtn.pressed{background:rgba(102,192,244,.92);color:#05121b}
+  .shoulders{position:absolute;left:50%;top:7px;transform:translateX(-50%);display:flex;gap:8px;pointer-events:auto}
+  .shoulder{min-width:62px;height:27px;border-radius:7px;border:1px solid rgba(255,255,255,.24);background:rgba(12,18,26,.75);color:#dcecff;font-size:8px;font-weight:800}
+  .shoulder.pressed{background:rgba(102,192,244,.92);color:#05121b}
+  #clientToast{position:absolute;left:50%;top:10px;transform:translateX(-50%);z-index:30;background:rgba(7,13,20,.92);border:1px solid #2d465a;border-radius:8px;padding:7px 11px;color:#bfe7ff;font-size:11px;white-space:nowrap;max-width:92%;overflow:hidden;text-overflow:ellipsis}
+  #clientToast.hidden{display:none}
+  #romError{position:absolute;inset:0;z-index:40;display:none;align-items:center;justify-content:center;background:rgba(3,6,10,.94);padding:18px}
+  #romError.visible{display:flex}
+  .romErrorCard{max-width:520px;background:#121a24;border:1px solid #31465a;border-radius:16px;padding:22px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+  .romErrorCard h3{margin:0 0 8px;font-size:18px;color:#ffb3b3}
+  .romErrorCard p{margin:0 0 16px;color:#a9bbcc;font-size:12px;line-height:1.55}
+  .romErrorCard button{background:#0f5f73;border:1px solid #38bad4;color:#fff;border-radius:8px;padding:9px 14px;font-size:12px;cursor:pointer}
+  .romErrorCard button:hover{background:#147b92}
+  .romErrorCard .fileNote{display:block;margin-top:9px;color:#7f93a6;font-size:10px}
+  @media(max-width:760px){
+    #clientTitle{max-width:35vw;font-size:11px}
+    #clientStatus{display:none}
+    #padToggle{display:block}
+    #clientPlatform{font-size:8px}
+    .vbtn{width:40px;height:40px;font-size:13px}
+    .dpad,.face{grid-template-columns:repeat(3,40px);grid-template-rows:repeat(3,40px)}
+    .shoulder{min-width:54px;height:24px}
+    .midBtn{min-width:48px;height:24px}
+  }
+</style>
+</head>
+<body class="hide-ejs-touch">
+<div id="clientbar">
+  <button id="closeClient" type="button" title="Cerrar">×</button>
+  <span id="clientTitle">Cargando…</span>
+  <span id="clientPlatform"></span>
+  <span id="clientStatus"><span id="padDot"></span><span id="padStatusText">Buscando mando…</span></span>
+  <button class="clientBtn" id="padToggle" type="button">Joystick</button>
+  <button class="clientBtn" id="fullscreenBtn" type="button">Pantalla completa</button>
+</div>
+<div id="stage">
+  <div id="romError">
+    <div class="romErrorCard">
+      <h3>ROM no disponible</h3>
+      <p>No se pudo encontrar esta ROM en el servidor. Podés cargar el archivo desde tu dispositivo para jugar igual.</p>
+      <button id="loadLocalClient" type="button">Elegir ROM local</button>
+      <span class="fileNote">Formatos: .nes, .gb, .gbc, .gba, .smc, .sfc, .md, .z64, .pce, .cue, .bin, .iso, .zip</span>
+      <input id="localRomClient" type="file" accept=".nes,.gb,.gbc,.gba,.smc,.sfc,.md,.smd,.gen,.z64,.n64,.v64,.pce,.cue,.bin,.iso,.zip" hidden>
+    </div>
+  </div>
+  <div id="game"></div>
+  <div id="loading">Cargando emulador…</div>
+  <div id="clientToast" class="hidden"></div>
+  <div id="virtualPad">
+    <div class="shoulders">
+      <button class="shoulder" data-key="l2" type="button">L2</button>
+      <button class="shoulder" data-key="l" type="button">L</button>
+      <button class="shoulder" data-key="r" type="button">R</button>
+      <button class="shoulder" data-key="r2" type="button">R2</button>
+    </div>
+    <div class="zone left">
+      <div class="dpad">
+        <button class="vbtn up" data-key="up" type="button">▲</button>
+        <button class="vbtn left" data-key="left" type="button">◀</button>
+        <button class="vbtn right" data-key="right" type="button">▶</button>
+        <button class="vbtn down" data-key="down" type="button">▼</button>
+      </div>
+    </div>
+    <div class="middle">
+      <button class="midBtn" data-key="select" type="button">SELECT</button>
+      <button class="midBtn" data-key="start" type="button">START</button>
+    </div>
+    <div class="zone right">
+      <div class="face">
+        <button class="vbtn y" data-key="y" type="button">Y</button>
+        <button class="vbtn x" data-key="x" type="button">X</button>
+        <button class="vbtn b" data-key="b" type="button">B</button>
+        <button class="vbtn a" data-key="a" type="button">A</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  'use strict';
+  var params=new URLSearchParams(location.search);
+  var core=params.get('core')||'nes';
+  var rom=params.get('rom')||'';
+  var name=params.get('name')||'WineBOX Retro';
+  var platform=params.get('platform')||'';
+  var hideTouch=params.get('hideTouch')!=='0';
+  if(hideTouch) document.body.classList.add('hide-ejs-touch');
+
+  var title=document.getElementById('clientTitle');
+  var platformEl=document.getElementById('clientPlatform');
+  title.textContent=name;
+  platformEl.textContent=platform;
+
+  // Cerrar la ventana de la app; si se abre suelta, volver atrás.
+  document.getElementById('closeClient').addEventListener('click',function(){
+    try{
+      if(window.parent && window.parent!==window && typeof window.parent.closeActiveWindow==='function'){
+        window.parent.closeActiveWindow();return;
+      }
+    }catch(e){}
+    if(history.length>1) history.back(); else window.close();
+  });
+
+  // Pantalla completa real del cliente.
+  document.getElementById('fullscreenBtn').addEventListener('click',function(){
+    var el=document.documentElement;
+    if(document.fullscreenElement){document.exitFullscreen();return;}
+    if(el.requestFullscreen) el.requestFullscreen().catch(function(){});
+  });
+
+  // EmulatorJS se inicia solo cuando la ROM está disponible.
+  var booted=false;
+  function bootEmulator(romUrl){
+    if(booted) return;
+    booted=true;
+    document.getElementById('romError').classList.remove('visible');
+    var loading=document.getElementById('loading');
+    if(loading) loading.classList.remove('hidden');
+
+    var gameHash=0,seed=String(name)+'|'+String(romUrl);
+    for(var i=0;i<seed.length;i++){gameHash=((gameHash<<5)-gameHash+seed.charCodeAt(i))|0;}
+    window.EJS_player='#game';
+    window.EJS_core=core;
+    window.EJS_gameName=name;
+    window.EJS_gameUrl=romUrl;
+    window.EJS_gameID=Math.abs(gameHash)||1;
+    window.EJS_pathtodata='https://cdn.emulatorjs.org/stable/data/';
+    window.EJS_startOnLoaded=true;
+    window.EJS_backgroundColor='#000000';
+    window.EJS_color='#66c0f4';
+    window.EJS_language='es';
+    window.EJS_fullscreenOnLoaded=false;
+    window.EJS_onGameStart=function(){
+      var loading=document.getElementById('loading');
+      if(loading) loading.classList.add('hidden');
+    };
+
+    var loader=document.createElement('script');
+    loader.src='https://cdn.emulatorjs.org/stable/data/loader.js';
+    loader.onload=function(){
+      var timer=setInterval(function(){
+        if(document.querySelector('canvas')){
+          clearInterval(timer);
+          var loading=document.getElementById('loading');
+          if(loading) loading.classList.add('hidden');
+        }
+      },300);
+      setTimeout(function(){
+        var loading=document.getElementById('loading');
+        if(loading) loading.classList.add('hidden');
+      },15000);
+    };
+    loader.onerror=function(){
+      var loading=document.getElementById('loading');
+      if(loading){loading.classList.remove('hidden');loading.textContent='No se pudo cargar el emulador. Revisá la conexión.';}
+    };
+    document.body.appendChild(loader);
+  }
+
+  function showRomError(){
+    var loading=document.getElementById('loading');
+    if(loading) loading.classList.add('hidden');
+    document.getElementById('romError').classList.add('visible');
+  }
+
+  function checkRom(){
+    if(!rom){showRomError();return;}
+    if(/^(blob:|data:)/.test(rom)){bootEmulator(rom);return;}
+    fetch(rom,{method:'HEAD',cache:'no-store'}).then(function(response){
+      if(booted) return;
+      if(response.ok) bootEmulator(rom);
+      else showRomError();
+    }).catch(function(){ if(!booted) showRomError(); });
+  }
+
+  document.getElementById('loadLocalClient').addEventListener('click',function(){
+    document.getElementById('localRomClient').click();
+  });
+  document.getElementById('localRomClient').addEventListener('change',function(){
+    var file=this.files&&this.files[0];
+    this.value='';
+    if(!file) return;
+    var localUrl=URL.createObjectURL(file);
+    showToast('ROM local cargada: '+file.name,3500);
+    bootEmulator(localUrl);
+  });
+
+  checkRom();
+
+  // ===== VIRTUAL / REAL GAMEPAD =====
+  var IS_MOBILE=(function(){
+    var ua=navigator.userAgent||'';
+    if(/Android|iPhone|iPad|iPod|Windows Phone|Mobile/i.test(ua)) return true;
+    if(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1) return true;
+    return false;
+  })();
+  var KEY_MAP={
+    up:{key:'ArrowUp',code:'ArrowUp',keyCode:38},
+    down:{key:'ArrowDown',code:'ArrowDown',keyCode:40},
+    left:{key:'ArrowLeft',code:'ArrowLeft',keyCode:37},
+    right:{key:'ArrowRight',code:'ArrowRight',keyCode:39},
+    a:{key:'x',code:'KeyX',keyCode:88},
+    b:{key:'z',code:'KeyZ',keyCode:90},
+    x:{key:'s',code:'KeyS',keyCode:83},
+    y:{key:'a',code:'KeyA',keyCode:65},
+    l:{key:'q',code:'KeyQ',keyCode:81},
+    r:{key:'w',code:'KeyW',keyCode:87},
+    l2:{key:'e',code:'KeyE',keyCode:69},
+    r2:{key:'r',code:'KeyR',keyCode:82},
+    select:{key:'Shift',code:'ShiftRight',keyCode:16},
+    start:{key:'Enter',code:'Enter',keyCode:13}
+  };
+  var pad=document.getElementById('virtualPad');
+  var padToggle=document.getElementById('padToggle');
+  var padDot=document.getElementById('padDot');
+  var padStatus=document.getElementById('padStatusText');
+  var toast=document.getElementById('clientToast');
+  var padEnabled=true,lastPadState=null,toastTimer=null;
+
+  function showToast(msg,ms){
+    toast.textContent=msg;toast.classList.remove('hidden');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.add('hidden');},ms||3000);
+  }
+
+  function hasGamepad(){
+    try{var pads=navigator.getGamepads?navigator.getGamepads():[];return Array.from(pads).some(function(p){return p&&p.connected;});}catch(e){return false;}
+  }
+
+  function updatePad(forceConnected){
+    var connected=typeof forceConnected==='boolean'?forceConnected:hasGamepad();
+    var show=IS_MOBILE&&padEnabled&&!connected;
+    pad.classList.toggle('visible',show);
+    padToggle.style.display=IS_MOBILE?'block':'none';
+    padToggle.textContent=show?'Ocultar joystick':'Mostrar joystick';
+    padDot.classList.toggle('on',connected);
+    padStatus.textContent=connected?'Mando real':(IS_MOBILE?(padEnabled?'Joystick virtual':'Sin joystick'):'Teclado');
+    if(connected&&lastPadState===false) showToast('Mando real conectado: joystick en pantalla desactivado.',2600);
+    lastPadState=connected;
+  }
+
+  padToggle.addEventListener('click',function(){
+    padEnabled=!padEnabled;updatePad();
+  });
+
+  function send(action,down){
+    var k=KEY_MAP[action];if(!k)return;
+    var ev=new KeyboardEvent(down?'keydown':'keyup',{key:k.key,code:k.code,keyCode:k.keyCode,which:k.keyCode,bubbles:true,cancelable:true,composed:true});
+    window.dispatchEvent(ev);document.dispatchEvent(ev);
+    var canvas=document.querySelector('canvas');
+    if(canvas) canvas.dispatchEvent(ev);
+  }
+
+  var activePointers=new Map(),counts={};
+  pad.querySelectorAll('[data-key]').forEach(function(btn){
+    var action=btn.getAttribute('data-key');
+    btn.addEventListener('pointerdown',function(e){
+      e.preventDefault();
+      try{btn.setPointerCapture(e.pointerId);}catch(err){}
+      activePointers.set(e.pointerId,{btn:btn,action:action});
+      counts[action]=(counts[action]||0)+1;
+      btn.classList.add('pressed');
+      if(counts[action]===1) send(action,true);
+    });
+    function release(e){
+      var item=activePointers.get(e.pointerId);
+      if(!item)return;
+      activePointers.delete(e.pointerId);
+      counts[item.action]=Math.max(0,(counts[item.action]||1)-1);
+      if(counts[item.action]===0){item.btn.classList.remove('pressed');send(item.action,false);}
+    }
+    btn.addEventListener('pointerup',release);
+    btn.addEventListener('pointercancel',release);
+    btn.addEventListener('lostpointercapture',release);
+    btn.addEventListener('contextmenu',function(e){e.preventDefault();});
+  });
+
+  var lastCheck=0;
+  function poll(){
+    var now=performance.now();
+    if(now-lastCheck>450){
+      lastCheck=now;
+      var connected=hasGamepad();
+      if(connected!==lastPadState)updatePad(connected);
+    }
+    requestAnimationFrame(poll);
+  }
+  window.addEventListener('gamepadconnected',function(){updatePad(true);});
+  window.addEventListener('gamepaddisconnected',function(){setTimeout(function(){updatePad(false);},200);});
+  updatePad();
+  requestAnimationFrame(poll);
+})();
+</script>
+</body>
+</html>
