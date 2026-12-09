@@ -134,29 +134,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/webapps/war/index.html"
   }, 
   {
-    "name": "30Yearsofnintendont",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sega-Genesis-Mod2-Set.jpg/960px-Sega-Genesis-Mod2-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "30Yearsofnintendont: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 78/100.",
-      "en": "30Yearsofnintendont is a Sega Genesis homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 78/100.",
-      "fr": "30Yearsofnintendont est un jeu homebrew Sega Genesis. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 78/100.",
-      "de": "30Yearsofnintendont ist ein Sega Genesis-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 78/100.",
-      "pt": "30Yearsofnintendont é um jogo homebrew de Sega Genesis. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 78/100.",
-      "ru": "30Yearsofnintendont — homebrew-игра для Sega Genesis. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 78/100.",
-      "zh": "30Yearsofnintendont 是一款 Sega Genesis homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：78/100。",
-      "ja": "30Yearsofnintendont は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2F30yearsofnintendont.smd&name=30Yearsofnintendont&platform=GEN&hideTouch=1",
-    "gameId": "gen-30yearsofnintendont",
-    "platform": "GEN",
-    "retroClient": true,
-    "score": 78,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "31In1Realgame Multicart",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -624,29 +601,6 @@ window.appData = [
     "platform": "GB",
     "retroClient": true,
     "score": 79,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Afire",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Plasma_effect.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "description": {
-      "es": "Afire: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 84/100.",
-      "en": "Afire is a GBA homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 84/100.",
-      "fr": "Afire est un jeu homebrew GBA. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 84/100.",
-      "de": "Afire ist ein GBA-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 84/100.",
-      "pt": "Afire é um jogo homebrew de GBA. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 84/100.",
-      "ru": "Afire — homebrew-игра для GBA. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 84/100.",
-      "zh": "Afire 是一款 GBA homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：84/100。",
-      "ja": "Afire は GBA のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fafire.gba&name=Afire&platform=GBA&hideTouch=1",
-    "gameId": "gba-afire",
-    "platform": "GBA",
-    "retroClient": true,
-    "score": 84,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -2101,29 +2055,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Atw",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg/960px-Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Atw: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 78/100.",
-      "en": "Atw is a GBA homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 78/100.",
-      "fr": "Atw est un jeu homebrew GBA. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 78/100.",
-      "de": "Atw ist ein GBA-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 78/100.",
-      "pt": "Atw é um jogo homebrew de GBA. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 78/100.",
-      "ru": "Atw — homebrew-игра для GBA. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 78/100.",
-      "zh": "Atw 是一款 GBA homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：78/100。",
-      "ja": "Atw は GBA のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fatw.gba&name=Atw&platform=GBA&hideTouch=1",
-    "gameId": "gba-atw",
-    "platform": "GBA",
-    "retroClient": true,
-    "score": 78,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Audacity",
     "image": "https://ifilex.github.io/WineBOX-Store/box/audacity.jpg",
     "description": {
@@ -2656,76 +2587,7 @@ window.appData = [
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
-  },
-  {
-    "name": "Beatem",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Beatem: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Beatem is a NES homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Beatem est un jeu homebrew NES. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Beatem ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Beatem é um jogo homebrew de NES. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Beatem — homebrew-игра для NES. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Beatem 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Beatem は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbeatem.nes&name=Beatem&platform=NES&hideTouch=1",
-    "gameId": "nes-beatem",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Beatem Musicproto",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Chiptune-Setup-Game-Boys.jpg/960px-Chiptune-Setup-Game-Boys.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "description": {
-      "es": "Beatem Musicproto: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 82/100.",
-      "en": "Beatem Musicproto is a NES homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 82/100.",
-      "fr": "Beatem Musicproto est un jeu homebrew NES. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 82/100.",
-      "de": "Beatem Musicproto ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Beatem Musicproto é um jogo homebrew de NES. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Beatem Musicproto — homebrew-игра для NES. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 82/100.",
-      "zh": "Beatem Musicproto 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：82/100。",
-      "ja": "Beatem Musicproto は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbeatem_musicproto.nes&name=Beatem%20Musicproto&platform=NES&hideTouch=1",
-    "gameId": "nes-beatem-musicproto",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Beatem Nomusic",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Chiptune-Setup-Game-Boys.jpg/960px-Chiptune-Setup-Game-Boys.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "description": {
-      "es": "Beatem Nomusic: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 83/100.",
-      "en": "Beatem Nomusic is a NES homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 83/100.",
-      "fr": "Beatem Nomusic est un jeu homebrew NES. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 83/100.",
-      "de": "Beatem Nomusic ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Beatem Nomusic é um jogo homebrew de NES. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Beatem Nomusic — homebrew-игра для NES. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 83/100.",
-      "zh": "Beatem Nomusic 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：83/100。",
-      "ja": "Beatem Nomusic は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbeatem_nomusic.nes&name=Beatem%20Nomusic&platform=NES&hideTouch=1",
-    "gameId": "nes-beatem-nomusic",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
+  },  
   {
     "name": "Beats Of Rage",
     "image": "https://ifilex.github.io/WineBOX-Store/box/beatsofrage.gif",
@@ -4993,52 +4855,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Carillon Editor V1.0",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/carillon-demos/741.png",
-    "description": {
-      "es": "Carillon Editor V1.0: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 78/100.",
-      "en": "Carillon Editor V1.0 is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 78/100.",
-      "fr": "Carillon Editor V1.0 est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 78/100.",
-      "de": "Carillon Editor V1.0 ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 78/100.",
-      "pt": "Carillon Editor V1.0 é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 78/100.",
-      "ru": "Carillon Editor V1.0 — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 78/100.",
-      "zh": "Carillon Editor V1.0 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：78/100。",
-      "ja": "Carillon Editor V1.0 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCarillon%2520Editor%2520V1.0%2520by%2520Alexsi%2520Eeben%2520(PD)%2520%255BC%255D.gbc&name=Carillon%20Editor%20V1.0&platform=GBC&hideTouch=1",
-    "gameId": "gb-carillon-editor-v1-0",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 78,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Carillon Editor V1.1",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/carillon-demos/741.png",
-    "description": {
-      "es": "Carillon Editor V1.1: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 88/100.",
-      "en": "Carillon Editor V1.1 is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 88/100.",
-      "fr": "Carillon Editor V1.1 est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 88/100.",
-      "de": "Carillon Editor V1.1 ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 88/100.",
-      "pt": "Carillon Editor V1.1 é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 88/100.",
-      "ru": "Carillon Editor V1.1 — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 88/100.",
-      "zh": "Carillon Editor V1.1 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：88/100。",
-      "ja": "Carillon Editor V1.1 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCarillon%2520Editor%2520V1.1%2520by%2520Alexsi%2520Eeben%2520(PD)%2520%255BC%255D.gbc&name=Carillon%20Editor%20V1.1&platform=GBC&hideTouch=1",
-    "gameId": "gb-carillon-editor-v1-1",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 88,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Carillon Editor V1.2",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/carillon-demos/741.png",
     "description": {
@@ -5172,29 +4988,6 @@ window.appData = [
     "platform": "GEN",
     "retroClient": true,
     "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Cd",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg/960px-Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Cd: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 88/100.",
-      "en": "Cd is a GBA homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 88/100.",
-      "fr": "Cd est un jeu homebrew GBA. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 88/100.",
-      "de": "Cd ist ein GBA-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 88/100.",
-      "pt": "Cd é um jogo homebrew de GBA. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 88/100.",
-      "ru": "Cd — homebrew-игра для GBA. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 88/100.",
-      "zh": "Cd 是一款 GBA homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：88/100。",
-      "ja": "Cd は GBA のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fcd.gba&name=Cd&platform=GBA&hideTouch=1",
-    "gameId": "gba-cd",
-    "platform": "GBA",
-    "retroClient": true,
-    "score": 88,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -5695,29 +5488,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Chronotriggerdemo",
-    "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System@master/Named_Snaps/Chrono%20Trigger%20(USA).png",
-    "description": {
-      "es": "Chronotriggerdemo: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 81/100.",
-      "en": "Chronotriggerdemo is a GBA homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 81/100.",
-      "fr": "Chronotriggerdemo est un jeu homebrew GBA. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 81/100.",
-      "de": "Chronotriggerdemo ist ein GBA-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 81/100.",
-      "pt": "Chronotriggerdemo é um jogo homebrew de GBA. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 81/100.",
-      "ru": "Chronotriggerdemo — homebrew-игра для GBA. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 81/100.",
-      "zh": "Chronotriggerdemo 是一款 GBA homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：81/100。",
-      "ja": "Chronotriggerdemo は GBA のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fchronotriggerdemo.gba&name=Chronotriggerdemo&platform=GBA&hideTouch=1",
-    "gameId": "gba-chronotriggerdemo",
-    "platform": "GBA",
-    "retroClient": true,
-    "score": 81,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Chub Gam 3D",
     "image": "https://ifilex.github.io/WineBOX-Store/box/chubgam.gif",
     "description": {
@@ -5775,29 +5545,6 @@ window.appData = [
     "platform": "GBC",
     "retroClient": true,
     "score": 82,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Chunky World (Quang2000)",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/chunky-world/262.png",
-    "description": {
-      "es": "Chunky World (Quang2000): Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 83/100.",
-      "en": "Chunky World (Quang2000) is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 83/100.",
-      "fr": "Chunky World (Quang2000) est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 83/100.",
-      "de": "Chunky World (Quang2000) ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Chunky World (Quang2000) é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Chunky World (Quang2000) — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 83/100.",
-      "zh": "Chunky World (Quang2000) 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：83/100。",
-      "ja": "Chunky World (Quang2000) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FChunky%2520World%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc&name=Chunky%20World%20(Quang2000)&platform=GBC&hideTouch=1",
-    "gameId": "gb-chunky-world-quang2000",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 83,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -7410,52 +7157,6 @@ window.appData = [
     "platform": "NEO",
     "retroClient": true,
     "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Demo Squall Demo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Neo-Geo-Pocket-Color-Blue-Left.jpg/960px-Neo-Geo-Pocket-Color-Blue-Left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Demo Squall Demo: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 83/100.",
-      "en": "Demo Squall Demo is a Neo Geo homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 83/100.",
-      "fr": "Demo Squall Demo est un jeu homebrew Neo Geo. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 83/100.",
-      "de": "Demo Squall Demo ist ein Neo Geo-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Demo Squall Demo é um jogo homebrew de Neo Geo. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Demo Squall Demo — homebrew-игра для Neo Geo. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 83/100.",
-      "zh": "Demo Squall Demo 是一款 Neo Geo homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：83/100。",
-      "ja": "Demo Squall Demo は Neo Geo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=fbneo&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FDemo%2520-%2520Squall%2520Demo%2520(PD).ngp&name=Demo%20Squall%20Demo&platform=NEO&hideTouch=1",
-    "gameId": "neo-demo-squall-demo",
-    "platform": "NEO",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Demotronic Final Demo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Commodore_64.jpg/960px-Commodore_64.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Demotronic Final Demo: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Demotronic Final Demo is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Demotronic Final Demo est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Demotronic Final Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Demotronic Final Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Demotronic Final Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Demotronic Final Demo 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Demotronic Final Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDemotronic%2520Final%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=Demotronic%20Final%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-demotronic-final-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 86,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -9347,29 +9048,6 @@ window.appData = [
     "platform": "GBC",
     "retroClient": true,
     "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Fire",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/fire/153.png",
-    "description": {
-      "es": "Fire: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 87/100.",
-      "en": "Fire is a GBA homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 87/100.",
-      "fr": "Fire est un jeu homebrew GBA. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 87/100.",
-      "de": "Fire ist ein GBA-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 87/100.",
-      "pt": "Fire é um jogo homebrew de GBA. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 87/100.",
-      "ru": "Fire — homebrew-игра для GBA. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 87/100.",
-      "zh": "Fire 是一款 GBA homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：87/100。",
-      "ja": "Fire は GBA のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Ffire.gba&name=Fire&platform=GBA&hideTouch=1",
-    "gameId": "gba-fire",
-    "platform": "GBA",
-    "retroClient": true,
-    "score": 87,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
