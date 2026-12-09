@@ -132,30 +132,7 @@ window.appData = [
     },
     "category": "rts",
     "link": "https://ifilex.github.io/WineBOX-Store/webapps/war/index.html"
-  },
-  {
-    "name": "16 Threads Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/darkfader-demos/MacGB%20Demo%20by%20DarkFader%20(PD)%20%5BC%5D.png",
-    "description": {
-      "es": "16 Threads Demo: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 79/100.",
-      "en": "16 Threads Demo is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 79/100.",
-      "fr": "16 Threads Demo est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 79/100.",
-      "de": "16 Threads Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 79/100.",
-      "pt": "16 Threads Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 79/100.",
-      "ru": "16 Threads Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 79/100.",
-      "zh": "16 Threads Demo 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：79/100。",
-      "ja": "16 Threads Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2F16%2520Threads%2520Demo%2520by%2520DarkFader%2520(PD)%2520%255BC%255D.gbc&name=16%20Threads%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-16-threads-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 79,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
+  }, 
   {
     "name": "30Yearsofnintendont",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sega-Genesis-Mod2-Set.jpg/960px-Sega-Genesis-Mod2-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -2374,29 +2351,6 @@ window.appData = [
     "platform": "GBC",
     "retroClient": true,
     "score": 88,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Backwards Xxx",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/darkfader-demos/MacGB%20Demo%20by%20DarkFader%20(PD)%20%5BC%5D.png",
-    "description": {
-      "es": "Backwards Xxx: Desarrolla la adaptabilidad mental frente a reglas dinámicas y contingencias lúdicas imprevistas sin generar sobrecarga sensorial. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: flexibilidad cognitiva. Sesión recomendada: 15 min. Puntuación cognitiva: 81/100.",
-      "en": "Backwards Xxx is a Game Boy Color homebrew game. Cognitive focus: cognitive flexibility. Recommended session: 15 minutes. Cognitive score: 81/100.",
-      "fr": "Backwards Xxx est un jeu homebrew Game Boy Color. Axe cognitif : flexibilité cognitive. Session recommandée : 15 minutes. Score cognitif : 81/100.",
-      "de": "Backwards Xxx ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: kognitive Flexibilität. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 81/100.",
-      "pt": "Backwards Xxx é um jogo homebrew de Game Boy Color. Foco cognitivo: flexibilidade cognitiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 81/100.",
-      "ru": "Backwards Xxx — homebrew-игра для Game Boy Color. Когнитивный акцент: когнитивная гибкость. Рекомендуемая сессия: 15 минут. Когнитивный балл: 81/100.",
-      "zh": "Backwards Xxx 是一款 Game Boy Color homebrew 游戏。认知重点：认知灵活性。建议每次 15 分钟。认知评分：81/100。",
-      "ja": "Backwards Xxx は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：81/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBackwards%2520XXX%2520(PD)%2520%255BC%255D.gbc&name=Backwards%20Xxx&platform=GBC&hideTouch=1",
-    "gameId": "gb-backwards-xxx",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 81,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -34456,52 +34410,6 @@ window.appData = [
     "platform": "GEN",
     "retroClient": true,
     "score": 89,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Xxx Files Part 1",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Nintendo-Game-Boy-Color-FL.jpg/960px-Nintendo-Game-Boy-Color-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Xxx Files Part 1: Promueve la pausa reflexiva motora e inhibición de respuestas automáticas prepotentes, entrenando la paciencia y sincronización precisa. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 92/100.",
-      "en": "Xxx Files Part 1 is a Game Boy Color homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 92/100.",
-      "fr": "Xxx Files Part 1 est un jeu homebrew Game Boy Color. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 92/100.",
-      "de": "Xxx Files Part 1 ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 92/100.",
-      "pt": "Xxx Files Part 1 é um jogo homebrew de Game Boy Color. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 92/100.",
-      "ru": "Xxx Files Part 1 — homebrew-игра для Game Boy Color. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 92/100.",
-      "zh": "Xxx Files Part 1 是一款 Game Boy Color homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：92/100。",
-      "ja": "Xxx Files Part 1 は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：92/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FXXX%2520Files%2520Part%25201%2520(PD)%2520%255BC%255D.gbc&name=Xxx%20Files%20Part%201&platform=GBC&hideTouch=1",
-    "gameId": "gb-xxx-files-part-1",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 92,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Xxx Files Part 2",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/darkfader-demos/MacGB%20Demo%20by%20DarkFader%20(PD)%20%5BC%5D.png",
-    "description": {
-      "es": "Xxx Files Part 2: Entrena la capacidad de secuenciar estrategias a mediano plazo, anticipar movimientos adversos y optimizar recursos cognitivos. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: planificacion_ejecutiva. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Xxx Files Part 2 is a Game Boy Color homebrew game. Cognitive focus: planificacion_ejecutiva. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Xxx Files Part 2 est un jeu homebrew Game Boy Color. Axe cognitif : planificacion_ejecutiva. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Xxx Files Part 2 ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: planificacion_ejecutiva. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Xxx Files Part 2 é um jogo homebrew de Game Boy Color. Foco cognitivo: planificacion_ejecutiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Xxx Files Part 2 — homebrew-игра для Game Boy Color. Когнитивный акцент: planificacion_ejecutiva. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Xxx Files Part 2 是一款 Game Boy Color homebrew 游戏。认知重点：planificacion_ejecutiva。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Xxx Files Part 2 は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FXXX%2520Files%2520Part%25202%2520(PD)%2520%255BC%255D.gbc&name=Xxx%20Files%20Part%202&platform=GBC&hideTouch=1",
-    "gameId": "gb-xxx-files-part-2",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 86,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
