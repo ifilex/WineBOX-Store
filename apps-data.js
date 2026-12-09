@@ -11642,29 +11642,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Gb Clock V1.0",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/gb-clock/clock-0.png",
-    "description": {
-      "es": "Gb Clock V1.0: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 88/100.",
-      "en": "Gb Clock V1.0 is a Game Boy homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 88/100.",
-      "fr": "Gb Clock V1.0 est un jeu homebrew Game Boy. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 88/100.",
-      "de": "Gb Clock V1.0 ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 88/100.",
-      "pt": "Gb Clock V1.0 é um jogo homebrew de Game Boy. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 88/100.",
-      "ru": "Gb Clock V1.0 — homebrew-игра для Game Boy. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 88/100.",
-      "zh": "Gb Clock V1.0 是一款 Game Boy homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：88/100。",
-      "ja": "Gb Clock V1.0 は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Clock%2520V1.0%2520(PD).gb&name=Gb%20Clock%20V1.0&platform=GB&hideTouch=1",
-    "gameId": "gb-gb-clock-v1-0",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 88,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Gb Clock V1.1",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/gb-clock/clock-0.png",
     "description": {
@@ -11706,52 +11683,6 @@ window.appData = [
     "platform": "GB",
     "retroClient": true,
     "score": 84,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Gb Demo V1.1",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/bounce-v1-1/20110402_bounce.png",
-    "description": {
-      "es": "Gb Demo V1.1: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 80/100.",
-      "en": "Gb Demo V1.1 is a Game Boy homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 80/100.",
-      "fr": "Gb Demo V1.1 est un jeu homebrew Game Boy. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 80/100.",
-      "de": "Gb Demo V1.1 ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 80/100.",
-      "pt": "Gb Demo V1.1 é um jogo homebrew de Game Boy. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 80/100.",
-      "ru": "Gb Demo V1.1 — homebrew-игра для Game Boy. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 80/100.",
-      "zh": "Gb Demo V1.1 是一款 Game Boy homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：80/100。",
-      "ja": "Gb Demo V1.1 は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Demo%2520V1.1%2520(PD).gb&name=Gb%20Demo%20V1.1&platform=GB&hideTouch=1",
-    "gameId": "gb-gb-demo-v1-1",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 80,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Gb Demo V1.2",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/gbclock-v1-2/CLK-0.png",
-    "description": {
-      "es": "Gb Demo V1.2: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 79/100.",
-      "en": "Gb Demo V1.2 is a Game Boy homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 79/100.",
-      "fr": "Gb Demo V1.2 est un jeu homebrew Game Boy. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 79/100.",
-      "de": "Gb Demo V1.2 ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 79/100.",
-      "pt": "Gb Demo V1.2 é um jogo homebrew de Game Boy. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 79/100.",
-      "ru": "Gb Demo V1.2 — homebrew-игра для Game Boy. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 79/100.",
-      "zh": "Gb Demo V1.2 是一款 Game Boy homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：79/100。",
-      "ja": "Gb Demo V1.2 は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Demo%2520V1.2%2520(PD).gb&name=Gb%20Demo%20V1.2&platform=GB&hideTouch=1",
-    "gameId": "gb-gb-demo-v1-2",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 79,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -11803,29 +11734,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Gb Flip Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/darkfader-demos/MacGB%20Demo%20by%20DarkFader%20(PD)%20%5BC%5D.png",
-    "description": {
-      "es": "Gb Flip Demo: Desarrolla la adaptabilidad mental frente a reglas dinámicas y contingencias lúdicas imprevistas sin generar sobrecarga sensorial. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: flexibilidad cognitiva. Sesión recomendada: 15 min. Puntuación cognitiva: 82/100.",
-      "en": "Gb Flip Demo is a Game Boy Color homebrew game. Cognitive focus: cognitive flexibility. Recommended session: 15 minutes. Cognitive score: 82/100.",
-      "fr": "Gb Flip Demo est un jeu homebrew Game Boy Color. Axe cognitif : flexibilité cognitive. Session recommandée : 15 minutes. Score cognitif : 82/100.",
-      "de": "Gb Flip Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: kognitive Flexibilität. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Gb Flip Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: flexibilidade cognitiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Gb Flip Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: когнитивная гибкость. Рекомендуемая сессия: 15 минут. Когнитивный балл: 82/100.",
-      "zh": "Gb Flip Demo 是一款 Game Boy Color homebrew 游戏。认知重点：认知灵活性。建议每次 15 分钟。认知评分：82/100。",
-      "ja": "Gb Flip Demo は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB-FLIP%2520Demo%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Flip%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-gb-flip-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Gb Flyer (Lik Sang)",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/gb-flyer/20110402_gb-flyer.png",
     "description": {
@@ -11844,52 +11752,6 @@ window.appData = [
     "platform": "GBC",
     "retroClient": true,
     "score": 90,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Gb Hi Colour Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/hi-colour-demo/461.png",
-    "description": {
-      "es": "Gb Hi Colour Demo: Desarrolla la adaptabilidad mental frente a reglas dinámicas y contingencias lúdicas imprevistas sin generar sobrecarga sensorial. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: flexibilidad cognitiva. Sesión recomendada: 15 min. Puntuación cognitiva: 83/100.",
-      "en": "Gb Hi Colour Demo is a Game Boy Color homebrew game. Cognitive focus: cognitive flexibility. Recommended session: 15 minutes. Cognitive score: 83/100.",
-      "fr": "Gb Hi Colour Demo est un jeu homebrew Game Boy Color. Axe cognitif : flexibilité cognitive. Session recommandée : 15 minutes. Score cognitif : 83/100.",
-      "de": "Gb Hi Colour Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: kognitive Flexibilität. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Gb Hi Colour Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: flexibilidade cognitiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Gb Hi Colour Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: когнитивная гибкость. Рекомендуемая сессия: 15 минут. Когнитивный балл: 83/100.",
-      "zh": "Gb Hi Colour Demo 是一款 Game Boy Color homebrew 游戏。认知重点：认知灵活性。建议每次 15 分钟。认知评分：83/100。",
-      "ja": "Gb Hi Colour Demo は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：83/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Hi-Colour%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Hi%20Colour%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-gb-hi-colour-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Gb Hi Colour Demo 2",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Commodore_64.jpg/960px-Commodore_64.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Gb Hi Colour Demo 2: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 82/100.",
-      "en": "Gb Hi Colour Demo 2 is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 82/100.",
-      "fr": "Gb Hi Colour Demo 2 est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 82/100.",
-      "de": "Gb Hi Colour Demo 2 ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Gb Hi Colour Demo 2 é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Gb Hi Colour Demo 2 — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 82/100.",
-      "zh": "Gb Hi Colour Demo 2 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：82/100。",
-      "ja": "Gb Hi Colour Demo 2 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Hi-Colour%2520Demo%25202%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Hi%20Colour%20Demo%202&platform=GBC&hideTouch=1",
-    "gameId": "gb-gb-hi-colour-demo-2",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 82,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -12171,29 +12033,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Gb Sound Manipulator V1.00",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/djarky__witch-sound-tracker/0xC4Q0.png",
-    "description": {
-      "es": "Gb Sound Manipulator V1.00: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 80/100.",
-      "en": "Gb Sound Manipulator V1.00 is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 80/100.",
-      "fr": "Gb Sound Manipulator V1.00 est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 80/100.",
-      "de": "Gb Sound Manipulator V1.00 ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 80/100.",
-      "pt": "Gb Sound Manipulator V1.00 é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 80/100.",
-      "ru": "Gb Sound Manipulator V1.00 — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 80/100.",
-      "zh": "Gb Sound Manipulator V1.00 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：80/100。",
-      "ja": "Gb Sound Manipulator V1.00 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Sound%2520Manipulator%2520V1.00%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Sound%20Manipulator%20V1.00&platform=GBC&hideTouch=1",
-    "gameId": "gb-gb-sound-manipulator-v1-00",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 80,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Gb Sound Manipulator V1.01",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/djarky__witch-sound-tracker/0xC4Q0.png",
     "description": {
@@ -12212,29 +12051,6 @@ window.appData = [
     "platform": "GBC",
     "retroClient": true,
     "score": 80,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Gb Sound Xperimenter V1.0",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/gbsoundxperimenter/Soundx-0.png",
-    "description": {
-      "es": "Gb Sound Xperimenter V1.0: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 84/100.",
-      "en": "Gb Sound Xperimenter V1.0 is a Game Boy homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 84/100.",
-      "fr": "Gb Sound Xperimenter V1.0 est un jeu homebrew Game Boy. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 84/100.",
-      "de": "Gb Sound Xperimenter V1.0 ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 84/100.",
-      "pt": "Gb Sound Xperimenter V1.0 é um jogo homebrew de Game Boy. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 84/100.",
-      "ru": "Gb Sound Xperimenter V1.0 — homebrew-игра для Game Boy. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 84/100.",
-      "zh": "Gb Sound Xperimenter V1.0 是一款 Game Boy homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：84/100。",
-      "ja": "Gb Sound Xperimenter V1.0 は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Sound%2520Xperimenter%2520V1.0%2520(PD).gb&name=Gb%20Sound%20Xperimenter%20V1.0&platform=GB&hideTouch=1",
-    "gameId": "gb-gb-sound-xperimenter-v1-0",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 84,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -12286,29 +12102,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Gb Tic Tac Toe [A1]",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/gb-tic-tac-toe/20110402_gb_tic-tac-toe.png",
-    "description": {
-      "es": "Gb Tic Tac Toe [A1]: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 88/100.",
-      "en": "Gb Tic Tac Toe [A1] is a Game Boy homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 88/100.",
-      "fr": "Gb Tic Tac Toe [A1] est un jeu homebrew Game Boy. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 88/100.",
-      "de": "Gb Tic Tac Toe [A1] ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 88/100.",
-      "pt": "Gb Tic Tac Toe [A1] é um jogo homebrew de Game Boy. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 88/100.",
-      "ru": "Gb Tic Tac Toe [A1] — homebrew-игра для Game Boy. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 88/100.",
-      "zh": "Gb Tic Tac Toe [A1] 是一款 Game Boy homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：88/100。",
-      "ja": "Gb Tic Tac Toe [A1] は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Tic-Tac-Toe%2520(PD)%2520%255Ba1%255D.gb&name=Gb%20Tic%20Tac%20Toe%20%5BA1%5D&platform=GB&hideTouch=1",
-    "gameId": "gb-gb-tic-tac-toe-a1",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 88,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Gb Tracker V990220",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/djarky__witch-sound-tracker/0xC4Q0.png",
     "description": {
@@ -12327,29 +12120,6 @@ window.appData = [
     "platform": "GB",
     "retroClient": true,
     "score": 79,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Gba 3D 1",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/3d-demo/3D_Demo-0.png",
-    "description": {
-      "es": "Gba 3D 1: Desarrolla la adaptabilidad mental frente a reglas dinámicas y contingencias lúdicas imprevistas sin generar sobrecarga sensorial. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: flexibilidad cognitiva. Sesión recomendada: 15 min. Puntuación cognitiva: 91/100.",
-      "en": "Gba 3D 1 is a GBA homebrew game. Cognitive focus: cognitive flexibility. Recommended session: 15 minutes. Cognitive score: 91/100.",
-      "fr": "Gba 3D 1 est un jeu homebrew GBA. Axe cognitif : flexibilité cognitive. Session recommandée : 15 minutes. Score cognitif : 91/100.",
-      "de": "Gba 3D 1 ist ein GBA-Homebrew-Spiel. Kognitiver Schwerpunkt: kognitive Flexibilität. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 91/100.",
-      "pt": "Gba 3D 1 é um jogo homebrew de GBA. Foco cognitivo: flexibilidade cognitiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 91/100.",
-      "ru": "Gba 3D 1 — homebrew-игра для GBA. Когнитивный акцент: когнитивная гибкость. Рекомендуемая сессия: 15 минут. Когнитивный балл: 91/100.",
-      "zh": "Gba 3D 1 是一款 GBA homebrew 游戏。认知重点：认知灵活性。建议每次 15 分钟。认知评分：91/100。",
-      "ja": "Gba 3D 1 は GBA のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：91/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fgba_3d_1.gba&name=Gba%203D%201&platform=GBA&hideTouch=1",
-    "gameId": "gba-gba-3d-1",
-    "platform": "GBA",
-    "retroClient": true,
-    "score": 91,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -12442,98 +12212,6 @@ window.appData = [
     "platform": "GBA",
     "retroClient": true,
     "score": 82,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Gbc Checkerboard Demo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/CheckersStandard.jpg/960px-CheckersStandard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "description": {
-      "es": "Gbc Checkerboard Demo: Entrena la capacidad de secuenciar estrategias a mediano plazo, anticipar movimientos adversos y optimizar recursos cognitivos. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: planificacion_ejecutiva. Sesión recomendada: 15 min. Puntuación cognitiva: 83/100.",
-      "en": "Gbc Checkerboard Demo is a Game Boy Color homebrew game. Cognitive focus: planificacion_ejecutiva. Recommended session: 15 minutes. Cognitive score: 83/100.",
-      "fr": "Gbc Checkerboard Demo est un jeu homebrew Game Boy Color. Axe cognitif : planificacion_ejecutiva. Session recommandée : 15 minutes. Score cognitif : 83/100.",
-      "de": "Gbc Checkerboard Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: planificacion_ejecutiva. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Gbc Checkerboard Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: planificacion_ejecutiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Gbc Checkerboard Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: planificacion_ejecutiva. Рекомендуемая сессия: 15 минут. Когнитивный балл: 83/100.",
-      "zh": "Gbc Checkerboard Demo 是一款 Game Boy Color homebrew 游戏。认知重点：planificacion_ejecutiva。建议每次 15 分钟。认知评分：83/100。",
-      "ja": "Gbc Checkerboard Demo は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：83/100。"
-    },
-    "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGBC%2520Checkerboard%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=Gbc%20Checkerboard%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-gbc-checkerboard-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Gbc Intro Collection",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Nintendo-Game-Boy-Color-FL.jpg/960px-Nintendo-Game-Boy-Color-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Gbc Intro Collection: Promueve la pausa reflexiva motora e inhibición de respuestas automáticas prepotentes, entrenando la paciencia y sincronización precisa. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 91/100.",
-      "en": "Gbc Intro Collection is a Game Boy Color homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 91/100.",
-      "fr": "Gbc Intro Collection est un jeu homebrew Game Boy Color. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 91/100.",
-      "de": "Gbc Intro Collection ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 91/100.",
-      "pt": "Gbc Intro Collection é um jogo homebrew de Game Boy Color. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 91/100.",
-      "ru": "Gbc Intro Collection — homebrew-игра для Game Boy Color. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 91/100.",
-      "zh": "Gbc Intro Collection 是一款 Game Boy Color homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：91/100。",
-      "ja": "Gbc Intro Collection は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：91/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGBC%2520Intro%2520Collection%2520(PD)%2520%255BC%255D.gbc&name=Gbc%20Intro%20Collection&platform=GBC&hideTouch=1",
-    "gameId": "gb-gbc-intro-collection",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 91,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Gbc Intro Collection 2",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Commodore_64.jpg/960px-Commodore_64.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Gbc Intro Collection 2: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 88/100.",
-      "en": "Gbc Intro Collection 2 is a Game Boy Color homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 88/100.",
-      "fr": "Gbc Intro Collection 2 est un jeu homebrew Game Boy Color. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 88/100.",
-      "de": "Gbc Intro Collection 2 ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 88/100.",
-      "pt": "Gbc Intro Collection 2 é um jogo homebrew de Game Boy Color. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 88/100.",
-      "ru": "Gbc Intro Collection 2 — homebrew-игра для Game Boy Color. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 88/100.",
-      "zh": "Gbc Intro Collection 2 是一款 Game Boy Color homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：88/100。",
-      "ja": "Gbc Intro Collection 2 は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
-    },
-    "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGBC%2520Intro%2520Collection%25202%2520(PD)%2520%255BC%255D.gbc&name=Gbc%20Intro%20Collection%202&platform=GBC&hideTouch=1",
-    "gameId": "gb-gbc-intro-collection-2",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 88,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Gear Effect",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Commodore_64.jpg/960px-Commodore_64.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Gear Effect: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "Gear Effect is a Game Boy Color homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "Gear Effect est un jeu homebrew Game Boy Color. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "Gear Effect ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Gear Effect é um jogo homebrew de Game Boy Color. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Gear Effect — homebrew-игра для Game Boy Color. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "Gear Effect 是一款 Game Boy Color homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "Gear Effect は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGear%2520Effect%2520By%2520SkyRank%2520Games%2520(PD)%2520%255BC%255D.gbc&name=Gear%20Effect&platform=GBC&hideTouch=1",
-    "gameId": "gb-gear-effect",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 85,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -12781,29 +12459,6 @@ window.appData = [
     "platform": "GEN",
     "retroClient": true,
     "score": 89,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Gldemo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/N64-Console-Set.png/960px-N64-Console-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Gldemo: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 90/100.",
-      "en": "Gldemo is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 90/100.",
-      "fr": "Gldemo est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 90/100.",
-      "de": "Gldemo ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 90/100.",
-      "pt": "Gldemo é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 90/100.",
-      "ru": "Gldemo — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 90/100.",
-      "zh": "Gldemo 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：90/100。",
-      "ja": "Gldemo は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
-    },
-    "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fgldemo.z64&name=Gldemo&platform=N64&hideTouch=1",
-    "gameId": "n64-gldemo",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 90,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -13156,29 +12811,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Gridull Demo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Commodore_64.jpg/960px-Commodore_64.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Gridull Demo: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 91/100.",
-      "en": "Gridull Demo is a Game Boy Color homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 91/100.",
-      "fr": "Gridull Demo est un jeu homebrew Game Boy Color. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 91/100.",
-      "de": "Gridull Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 91/100.",
-      "pt": "Gridull Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 91/100.",
-      "ru": "Gridull Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 91/100.",
-      "zh": "Gridull Demo 是一款 Game Boy Color homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：91/100。",
-      "ja": "Gridull Demo は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGridull%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=Gridull%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-gridull-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 91,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Grielsquest",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/rogue-lcd-v1-0/20110402_rogue_lcd.png",
     "description": {
@@ -13220,121 +12852,6 @@ window.appData = [
     "platform": "NES",
     "retroClient": true,
     "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "GT Demo",
-    "image": "https://n64squid.com/wp-content/uploads/2019/10/gt-demo-n64-2.png",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"GT Demo\") programada por Comunidad N64 Public Domain (1997), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "GT Demo is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "GT Demo est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "GT Demo ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "GT Demo é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "GT Demo — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "GT Demo 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "GT Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FGT%2520Demo%2520(PD).z64&name=GT%20Demo&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-gt-demo",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "GTE Test",
-    "image": "https://archive.org/download/gte-test/Unbenannt.PNG",
-    "description": {
-      "es": "GTE Test es una demo técnica y producción audiovisual demoscene en 3D para PlayStation creado por ogamespec (2011), verificado en formato .ZIP compatible. (Test application for PlayStation 1.) Impacto cognitivo: favorece pausas breves de descompresión y anclaje perceptivo sostenido mediante gráficos poligonales retro de cadencia estable. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 80/100.",
-      "en": "GTE Test is a PlayStation homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 80/100.",
-      "fr": "GTE Test est un jeu homebrew PlayStation. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 80/100.",
-      "de": "GTE Test ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 80/100.",
-      "pt": "GTE Test é um jogo homebrew de PlayStation. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 80/100.",
-      "ru": "GTE Test — homebrew-игра для PlayStation. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 80/100.",
-      "zh": "GTE Test 是一款 PlayStation homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：80/100。",
-      "ja": "GTE Test は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fgte-test%2Fgtetest04.zip&name=GTE%20Test&platform=PSX&hideTouch=1",
-    "gameId": "psx-ia-gte-test",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 80,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Guess The Number 1",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/guess-the-number-1/20110402_guess_the_number_1.png",
-    "description": {
-      "es": "Guess The Number 1: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 84/100.",
-      "en": "Guess The Number 1 is a Game Boy homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 84/100.",
-      "fr": "Guess The Number 1 est un jeu homebrew Game Boy. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 84/100.",
-      "de": "Guess The Number 1 ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 84/100.",
-      "pt": "Guess The Number 1 é um jogo homebrew de Game Boy. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 84/100.",
-      "ru": "Guess The Number 1 — homebrew-игра для Game Boy. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 84/100.",
-      "zh": "Guess The Number 1 是一款 Game Boy homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：84/100。",
-      "ja": "Guess The Number 1 は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGuess%2520The%2520Number%25201%2520(PD).gb&name=Guess%20The%20Number%201&platform=GB&hideTouch=1",
-    "gameId": "gb-guess-the-number-1",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 84,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Guess The Number 2",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/guess-the-number-2/20110402_guess_the_number_2.png",
-    "description": {
-      "es": "Guess The Number 2: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "Guess The Number 2 is a Game Boy homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "Guess The Number 2 est un jeu homebrew Game Boy. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "Guess The Number 2 ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Guess The Number 2 é um jogo homebrew de Game Boy. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Guess The Number 2 — homebrew-игра для Game Boy. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "Guess The Number 2 是一款 Game Boy homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "Guess The Number 2 は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGuess%2520The%2520Number%25202%2520(PD).gb&name=Guess%20The%20Number%202&platform=GB&hideTouch=1",
-    "gameId": "gb-guess-the-number-2",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Guess The Number 3",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/guess-the-number-3/Guess%20The%20Number%203%20(PD)%20%5BC%5D.png",
-    "description": {
-      "es": "Guess The Number 3: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 83/100.",
-      "en": "Guess The Number 3 is a Game Boy Color homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 83/100.",
-      "fr": "Guess The Number 3 est un jeu homebrew Game Boy Color. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 83/100.",
-      "de": "Guess The Number 3 ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Guess The Number 3 é um jogo homebrew de Game Boy Color. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Guess The Number 3 — homebrew-игра для Game Boy Color. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 83/100.",
-      "zh": "Guess The Number 3 是一款 Game Boy Color homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：83/100。",
-      "ja": "Guess The Number 3 は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGuess%2520The%2520Number%25203%2520(PD)%2520%255BC%255D.gbc&name=Guess%20The%20Number%203&platform=GBC&hideTouch=1",
-    "gameId": "gb-guess-the-number-3",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 83,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -13448,75 +12965,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Hard Coded Demo by Silo and Fractal",
-    "image": "https://n64squid.com/wp-content/uploads/2019/02/hard-coded-sure-shot.png",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Hard Coded Demo\") programada por Silo and Fractal (1997), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Hard Coded Demo by Silo and Fractal is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Hard Coded Demo by Silo and Fractal est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Hard Coded Demo by Silo and Fractal ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Hard Coded Demo by Silo and Fractal é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Hard Coded Demo by Silo and Fractal — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Hard Coded Demo by Silo and Fractal 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Hard Coded Demo by Silo and Fractal は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FHard%2520Coded%2520Demo%2520by%2520Silo%2520and%2520Fractal%2520(PD).z64&name=Hard%20Coded%20Demo%20by%20Silo%20and%20Fractal&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-hard-coded-demo-by-silo-and-fractal",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Hard Pom '99 Demo by TS_Garp (POM '99)",
-    "image": "https://n64squid.com/wp-content/uploads/2024/05/hard-pom-1.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Hard Pom '99 Demo\") programada por TS_Garp (1999), presentado en la competencia Presence of Mind '99, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Hard Pom '99 Demo by TS_Garp (POM '99) is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Hard Pom '99 Demo by TS_Garp (POM '99) est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Hard Pom '99 Demo by TS_Garp (POM '99) ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Hard Pom '99 Demo by TS_Garp (POM '99) é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Hard Pom '99 Demo by TS_Garp (POM '99) — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Hard Pom '99 Demo by TS_Garp (POM '99) 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Hard Pom '99 Demo by TS_Garp (POM '99) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FHard%2520Pom%2520'99%2520Demo%2520by%2520TS_Garp%2520(POM%2520'99)%2520(PD).z64&name=Hard%20Pom%20'99%20Demo%20by%20TS_Garp%20(POM%20'99)&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-hard-pom-99-demo-by-ts-garp-pom-99",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Hardcode",
-    "image": "https://n64squid.com/wp-content/uploads/2019/02/hard-coded-sure-shot.png",
-    "description": {
-      "es": "Hardcode: Entrena la capacidad de secuenciar estrategias a mediano plazo, anticipar movimientos adversos y optimizar recursos cognitivos. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: planificacion_ejecutiva. Sesión recomendada: 15 min. Puntuación cognitiva: 89/100.",
-      "en": "Hardcode is a Nintendo 64 homebrew game. Cognitive focus: planificacion_ejecutiva. Recommended session: 15 minutes. Cognitive score: 89/100.",
-      "fr": "Hardcode est un jeu homebrew Nintendo 64. Axe cognitif : planificacion_ejecutiva. Session recommandée : 15 minutes. Score cognitif : 89/100.",
-      "de": "Hardcode ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: planificacion_ejecutiva. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 89/100.",
-      "pt": "Hardcode é um jogo homebrew de Nintendo 64. Foco cognitivo: planificacion_ejecutiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 89/100.",
-      "ru": "Hardcode — homebrew-игра для Nintendo 64. Когнитивный акцент: planificacion_ejecutiva. Рекомендуемая сессия: 15 минут. Когнитивный балл: 89/100.",
-      "zh": "Hardcode 是一款 Nintendo 64 homebrew 游戏。认知重点：planificacion_ejecutiva。建议每次 15 分钟。认知评分：89/100。",
-      "ja": "Hardcode は Nintendo 64 のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：89/100。"
-    },
-    "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fhardcode.v64&name=Hardcode&platform=N64&hideTouch=1",
-    "gameId": "n64-hardcode",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 89,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "He-Run-PSX",
     "image": "https://archive.org/download/He-Run-PSX/Unbenannt.PNG",
     "description": {
@@ -13556,52 +13004,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fheadship.smd&name=Headship&platform=GEN&hideTouch=1",
     "gameId": "gen-headship",
     "platform": "GEN",
-    "retroClient": true,
-    "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Heavy 64 Demo by Destop",
-    "image": "https://n64squid.com/wp-content/uploads/2018/05/heavy-64-head.png",
-    "description": {
-      "es": "Producción sonora y visual para Nintendo 64 creada por Destop (1999), preservado en la colección pública de Dextrose/N64, que combina secuencias rítmicas chiptune/PCM con animaciones sincronizadas. Estimula: regulación emocional a través del ritmo musical, atención auditiva selectiva y pausa restauradora. Enfoque cognitivo: regulación emocional. Sesión recomendada: 10 min. Puntuación cognitiva: 85/100.",
-      "en": "Heavy 64 Demo by Destop is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 10 minutes. Cognitive score: 85/100.",
-      "fr": "Heavy 64 Demo by Destop est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 10 minutes. Score cognitif : 85/100.",
-      "de": "Heavy 64 Demo by Destop ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Heavy 64 Demo by Destop é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 10 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Heavy 64 Demo by Destop — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 10 минут. Когнитивный балл: 85/100.",
-      "zh": "Heavy 64 Demo by Destop 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 10 分钟。认知评分：85/100。",
-      "ja": "Heavy 64 Demo by Destop は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：85/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FHeavy%252064%2520Demo%2520by%2520Destop%2520(PD).z64&name=Heavy%2064%20Demo%20by%20Destop&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-heavy-64-demo-by-destop",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 85,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Helitac Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/demiforce-demo/Demiforce%20Demo%20(PD)%20%5BC%5D.png",
-    "description": {
-      "es": "Helitac Demo: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "Helitac Demo is a Game Boy Color homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "Helitac Demo est un jeu homebrew Game Boy Color. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "Helitac Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Helitac Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Helitac Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "Helitac Demo 是一款 Game Boy Color homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "Helitac Demo は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FHelitac%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=Helitac%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-helitac-demo",
-    "platform": "GBC",
     "retroClient": true,
     "score": 85,
     "recommendedMinutes": 15,
@@ -13721,29 +13123,6 @@ window.appData = [
     "platform": "N64",
     "retroClient": true,
     "score": 84,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "HiRes CFB Demo by Fractal",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Mandel_zoom_00_mandelbrot_set.jpg/960px-Mandel_zoom_00_mandelbrot_set.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "description": {
-      "es": "Demostración técnica de hardware y gráficos de Nintendo 64 desarrollada por Fractal (1999), orientada a probar animaciones de vértices, búfer de vídeo, procesador VR4300 o coprocesador RCP en entorno open-source. Estimula: pensamiento analítico técnico, atención al detalle gráfico y comprensión espacial de geometría 3D. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 83/100.",
-      "en": "HiRes CFB Demo by Fractal is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 83/100.",
-      "fr": "HiRes CFB Demo by Fractal est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 83/100.",
-      "de": "HiRes CFB Demo by Fractal ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 83/100.",
-      "pt": "HiRes CFB Demo by Fractal é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "HiRes CFB Demo by Fractal — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 83/100.",
-      "zh": "HiRes CFB Demo by Fractal 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：83/100。",
-      "ja": "HiRes CFB Demo by Fractal は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：83/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FHiRes%2520CFB%2520Demo%2520by%2520Fractal%2520(PD).z64&name=HiRes%20CFB%20Demo%20by%20Fractal&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-hires-cfb-demo-by-fractal",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 83,
     "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -14680,29 +14059,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/jpegview.html"
   },
   {
-    "name": "Jumpdemo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Super_Mario_Bros._Remastered_-_Beach_theme.png/960px-Super_Mario_Bros._Remastered_-_Beach_theme.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Jumpdemo: Promueve la pausa reflexiva motora e inhibición de respuestas automáticas prepotentes, entrenando la paciencia y sincronización precisa. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 87/100.",
-      "en": "Jumpdemo is a GBA homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 87/100.",
-      "fr": "Jumpdemo est un jeu homebrew GBA. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 87/100.",
-      "de": "Jumpdemo ist ein GBA-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 87/100.",
-      "pt": "Jumpdemo é um jogo homebrew de GBA. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 87/100.",
-      "ru": "Jumpdemo — homebrew-игра для GBA. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 87/100.",
-      "zh": "Jumpdemo 是一款 GBA homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：87/100。",
-      "ja": "Jumpdemo は GBA のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：87/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FJumpDemo.gba&name=Jumpdemo&platform=GBA&hideTouch=1",
-    "gameId": "gba-jumpdemo",
-    "platform": "GBA",
-    "retroClient": true,
-    "score": 87,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Jumpik (Bung V4)",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/jumpik/jumpik.png",
     "description": {
@@ -15320,29 +14676,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/webapps/machine/index.html"
   },
   {
-    "name": "Lab 3D (Martin5) Demo (Bung V4)",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/lab3d/20110402_lab3d.png",
-    "description": {
-      "es": "Lab 3D (Martin5) Demo (Bung V4): Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "Lab 3D (Martin5) Demo (Bung V4) is a Game Boy Color homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "Lab 3D (Martin5) Demo (Bung V4) est un jeu homebrew Game Boy Color. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "Lab 3D (Martin5) Demo (Bung V4) ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Lab 3D (Martin5) Demo (Bung V4) é um jogo homebrew de Game Boy Color. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Lab 3D (Martin5) Demo (Bung V4) — homebrew-игра для Game Boy Color. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "Lab 3D (Martin5) Demo (Bung V4) 是一款 Game Boy Color homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "Lab 3D (Martin5) Demo (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLab%25203D%2520(Martin5)%2520Demo%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Lab%203D%20(Martin5)%20Demo%20(Bung%20V4)&platform=GBC&hideTouch=1",
-    "gameId": "gb-lab-3d-martin5-demo-bung-v4",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Labyrinth",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/labyrinth/20110402_labyrinth.png",
     "description": {
@@ -15665,29 +14998,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "LCARS Demo by WT Riker",
-    "image": "https://n64squid.com/wp-content/uploads/2019/08/lcars-1.png",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"LCARS Demo\") programada por WT Riker (1998), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "LCARS Demo by WT Riker is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "LCARS Demo by WT Riker est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "LCARS Demo by WT Riker ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "LCARS Demo by WT Riker é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "LCARS Demo by WT Riker — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "LCARS Demo by WT Riker 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "LCARS Demo by WT Riker は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FLCARS%2520Demo%2520by%2520WT%2520Riker%2520(PD).z64&name=LCARS%20Demo%20by%20WT%20Riker&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-lcars-demo-by-wt-riker",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Lego Racers (Step On It)",
     "image": "https://ifilex.github.io/WineBOX-Store/box/legoracers.jpg",
     "description": {
@@ -15883,52 +15193,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Light Force First N64 Demo by Fractal",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Wireframe_3D_Model_by_Camille_Kleinman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Light Force First N64 Demo\") programada por Fractal (1999), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Light Force First N64 Demo by Fractal is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Light Force First N64 Demo by Fractal est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Light Force First N64 Demo by Fractal ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Light Force First N64 Demo by Fractal é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Light Force First N64 Demo by Fractal — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Light Force First N64 Demo by Fractal 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Light Force First N64 Demo by Fractal は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FLight%2520Force%2520First%2520N64%2520Demo%2520by%2520Fractal%2520(PD).z64&name=Light%20Force%20First%20N64%20Demo%20by%20Fractal&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-light-force-first-n64-demo-by-fractal",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Light From Within Demo (Rev A)",
-    "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System@master/Named_Snaps/Light%20From%20Within%20(World)%20(v1.4)%20(Demo)%20(Aftermarket)%20(Unl).png",
-    "description": {
-      "es": "Light From Within Demo (Rev A): Desarrolla la adaptabilidad mental frente a reglas dinámicas y contingencias lúdicas imprevistas sin generar sobrecarga sensorial. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: flexibilidad cognitiva. Sesión recomendada: 15 min. Puntuación cognitiva: 90/100.",
-      "en": "Light From Within Demo (Rev A) is a NES homebrew game. Cognitive focus: cognitive flexibility. Recommended session: 15 minutes. Cognitive score: 90/100.",
-      "fr": "Light From Within Demo (Rev A) est un jeu homebrew NES. Axe cognitif : flexibilité cognitive. Session recommandée : 15 minutes. Score cognitif : 90/100.",
-      "de": "Light From Within Demo (Rev A) ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: kognitive Flexibilität. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 90/100.",
-      "pt": "Light From Within Demo (Rev A) é um jogo homebrew de NES. Foco cognitivo: flexibilidade cognitiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 90/100.",
-      "ru": "Light From Within Demo (Rev A) — homebrew-игра для NES. Когнитивный акцент: когнитивная гибкость. Рекомендуемая сессия: 15 минут. Когнитивный балл: 90/100.",
-      "zh": "Light From Within Demo (Rev A) 是一款 NES homebrew 游戏。认知重点：认知灵活性。建议每次 15 分钟。认知评分：90/100。",
-      "ja": "Light From Within Demo (Rev A) は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：90/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FLight%2520From%2520Within%2520Demo%2520(Rev-A).nes&name=Light%20From%20Within%20Demo%20(Rev%20A)&platform=NES&hideTouch=1",
-    "gameId": "nes-light-from-within-demo-rev-a",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 90,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Lightshields",
     "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System@master/Named_Snaps/Light%20Shields%20(World)%20(Aftermarket)%20(Unl).png",
     "description": {
@@ -16073,397 +15337,6 @@ window.appData = [
     "platform": "GBC",
     "retroClient": true,
     "score": 92,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Little Sound Dj V0.81 Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/lsdj/phrase.png",
-    "description": {
-      "es": "Little Sound Dj V0.81 Demo: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Little Sound Dj V0.81 Demo is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Little Sound Dj V0.81 Demo est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Little Sound Dj V0.81 Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Little Sound Dj V0.81 Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Little Sound Dj V0.81 Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Little Sound Dj V0.81 Demo 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Little Sound Dj V0.81 Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V0.81%2520Demo%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc&name=Little%20Sound%20Dj%20V0.81%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-little-sound-dj-v0-81-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Little Sound Dj V1.02 Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/lsdj/phrase.png",
-    "description": {
-      "es": "Little Sound Dj V1.02 Demo: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "Little Sound Dj V1.02 Demo is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "Little Sound Dj V1.02 Demo est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "Little Sound Dj V1.02 Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Little Sound Dj V1.02 Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Little Sound Dj V1.02 Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "Little Sound Dj V1.02 Demo 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "Little Sound Dj V1.02 Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V1.02%2520Demo%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc&name=Little%20Sound%20Dj%20V1.02%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-little-sound-dj-v1-02-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Little Sound Dj V1.03 Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/lsdj/phrase.png",
-    "description": {
-      "es": "Little Sound Dj V1.03 Demo: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 79/100.",
-      "en": "Little Sound Dj V1.03 Demo is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 79/100.",
-      "fr": "Little Sound Dj V1.03 Demo est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 79/100.",
-      "de": "Little Sound Dj V1.03 Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 79/100.",
-      "pt": "Little Sound Dj V1.03 Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 79/100.",
-      "ru": "Little Sound Dj V1.03 Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 79/100.",
-      "zh": "Little Sound Dj V1.03 Demo 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：79/100。",
-      "ja": "Little Sound Dj V1.03 Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V1.03%2520Demo%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc&name=Little%20Sound%20Dj%20V1.03%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-little-sound-dj-v1-03-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 79,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Little Sound Dj V1.05 Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/lsdj/phrase.png",
-    "description": {
-      "es": "Little Sound Dj V1.05 Demo: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "Little Sound Dj V1.05 Demo is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "Little Sound Dj V1.05 Demo est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "Little Sound Dj V1.05 Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Little Sound Dj V1.05 Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Little Sound Dj V1.05 Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "Little Sound Dj V1.05 Demo 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "Little Sound Dj V1.05 Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V1.05%2520Demo%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc&name=Little%20Sound%20Dj%20V1.05%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-little-sound-dj-v1-05-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Little Sound Dj V1.08 Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/lsdj/phrase.png",
-    "description": {
-      "es": "Little Sound Dj V1.08 Demo: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 79/100.",
-      "en": "Little Sound Dj V1.08 Demo is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 79/100.",
-      "fr": "Little Sound Dj V1.08 Demo est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 79/100.",
-      "de": "Little Sound Dj V1.08 Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 79/100.",
-      "pt": "Little Sound Dj V1.08 Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 79/100.",
-      "ru": "Little Sound Dj V1.08 Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 79/100.",
-      "zh": "Little Sound Dj V1.08 Demo 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：79/100。",
-      "ja": "Little Sound Dj V1.08 Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V1.08%2520Demo%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc&name=Little%20Sound%20Dj%20V1.08%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-little-sound-dj-v1-08-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 79,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Little Sound Dj V1.21 Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/lsdj/phrase.png",
-    "description": {
-      "es": "Little Sound Dj V1.21 Demo: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 80/100.",
-      "en": "Little Sound Dj V1.21 Demo is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 80/100.",
-      "fr": "Little Sound Dj V1.21 Demo est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 80/100.",
-      "de": "Little Sound Dj V1.21 Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 80/100.",
-      "pt": "Little Sound Dj V1.21 Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 80/100.",
-      "ru": "Little Sound Dj V1.21 Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 80/100.",
-      "zh": "Little Sound Dj V1.21 Demo 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：80/100。",
-      "ja": "Little Sound Dj V1.21 Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V1.21%2520Demo%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc&name=Little%20Sound%20Dj%20V1.21%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-little-sound-dj-v1-21-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 80,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Little Sound Dj V1.27 Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/lsdj/phrase.png",
-    "description": {
-      "es": "Little Sound Dj V1.27 Demo: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 79/100.",
-      "en": "Little Sound Dj V1.27 Demo is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 79/100.",
-      "fr": "Little Sound Dj V1.27 Demo est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 79/100.",
-      "de": "Little Sound Dj V1.27 Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 79/100.",
-      "pt": "Little Sound Dj V1.27 Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 79/100.",
-      "ru": "Little Sound Dj V1.27 Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 79/100.",
-      "zh": "Little Sound Dj V1.27 Demo 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：79/100。",
-      "ja": "Little Sound Dj V1.27 Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V1.27%2520Demo%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc&name=Little%20Sound%20Dj%20V1.27%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-little-sound-dj-v1-27-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 79,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Little Sound Dj V1.30B Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/lsdj/phrase.png",
-    "description": {
-      "es": "Little Sound Dj V1.30B Demo: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "Little Sound Dj V1.30B Demo is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "Little Sound Dj V1.30B Demo est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "Little Sound Dj V1.30B Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Little Sound Dj V1.30B Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Little Sound Dj V1.30B Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "Little Sound Dj V1.30B Demo 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "Little Sound Dj V1.30B Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V1.30b%2520Demo%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc&name=Little%20Sound%20Dj%20V1.30B%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-little-sound-dj-v1-30b-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Little Sound Dj V1.31 Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/lsdj/phrase.png",
-    "description": {
-      "es": "Little Sound Dj V1.31 Demo: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 87/100.",
-      "en": "Little Sound Dj V1.31 Demo is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 87/100.",
-      "fr": "Little Sound Dj V1.31 Demo est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 87/100.",
-      "de": "Little Sound Dj V1.31 Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 87/100.",
-      "pt": "Little Sound Dj V1.31 Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 87/100.",
-      "ru": "Little Sound Dj V1.31 Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 87/100.",
-      "zh": "Little Sound Dj V1.31 Demo 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：87/100。",
-      "ja": "Little Sound Dj V1.31 Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V1.31%2520Demo%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc&name=Little%20Sound%20Dj%20V1.31%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-little-sound-dj-v1-31-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 87,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Little Sound Dj V1.32B Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/lsdj/phrase.png",
-    "description": {
-      "es": "Little Sound Dj V1.32B Demo: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 83/100.",
-      "en": "Little Sound Dj V1.32B Demo is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 83/100.",
-      "fr": "Little Sound Dj V1.32B Demo est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 83/100.",
-      "de": "Little Sound Dj V1.32B Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Little Sound Dj V1.32B Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Little Sound Dj V1.32B Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 83/100.",
-      "zh": "Little Sound Dj V1.32B Demo 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：83/100。",
-      "ja": "Little Sound Dj V1.32B Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V1.32b%2520Demo%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc&name=Little%20Sound%20Dj%20V1.32B%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-little-sound-dj-v1-32b-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Little Sound Dj V1.34B Player",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/lsdj/phrase.png",
-    "description": {
-      "es": "Little Sound Dj V1.34B Player: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 82/100.",
-      "en": "Little Sound Dj V1.34B Player is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 82/100.",
-      "fr": "Little Sound Dj V1.34B Player est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 82/100.",
-      "de": "Little Sound Dj V1.34B Player ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Little Sound Dj V1.34B Player é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Little Sound Dj V1.34B Player — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 82/100.",
-      "zh": "Little Sound Dj V1.34B Player 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：82/100。",
-      "ja": "Little Sound Dj V1.34B Player は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V1.34b%2520Player%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc&name=Little%20Sound%20Dj%20V1.34B%20Player&platform=GBC&hideTouch=1",
-    "gameId": "gb-little-sound-dj-v1-34b-player",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Little Sound Dj V1.35A Player",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/lsdj/phrase.png",
-    "description": {
-      "es": "Little Sound Dj V1.35A Player: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 84/100.",
-      "en": "Little Sound Dj V1.35A Player is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 84/100.",
-      "fr": "Little Sound Dj V1.35A Player est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 84/100.",
-      "de": "Little Sound Dj V1.35A Player ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 84/100.",
-      "pt": "Little Sound Dj V1.35A Player é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 84/100.",
-      "ru": "Little Sound Dj V1.35A Player — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 84/100.",
-      "zh": "Little Sound Dj V1.35A Player 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：84/100。",
-      "ja": "Little Sound Dj V1.35A Player は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V1.35a%2520Player%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc&name=Little%20Sound%20Dj%20V1.35A%20Player&platform=GBC&hideTouch=1",
-    "gameId": "gb-little-sound-dj-v1-35a-player",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 84,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Little Sound Dj V1.35C Player",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/lsdj/phrase.png",
-    "description": {
-      "es": "Little Sound Dj V1.35C Player: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 87/100.",
-      "en": "Little Sound Dj V1.35C Player is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 87/100.",
-      "fr": "Little Sound Dj V1.35C Player est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 87/100.",
-      "de": "Little Sound Dj V1.35C Player ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 87/100.",
-      "pt": "Little Sound Dj V1.35C Player é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 87/100.",
-      "ru": "Little Sound Dj V1.35C Player — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 87/100.",
-      "zh": "Little Sound Dj V1.35C Player 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：87/100。",
-      "ja": "Little Sound Dj V1.35C Player は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V1.35c%2520Player%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc&name=Little%20Sound%20Dj%20V1.35C%20Player&platform=GBC&hideTouch=1",
-    "gameId": "gb-little-sound-dj-v1-35c-player",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 87,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Little Sound Dj V1.35D Player",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/lsdj/phrase.png",
-    "description": {
-      "es": "Little Sound Dj V1.35D Player: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 88/100.",
-      "en": "Little Sound Dj V1.35D Player is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 88/100.",
-      "fr": "Little Sound Dj V1.35D Player est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 88/100.",
-      "de": "Little Sound Dj V1.35D Player ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 88/100.",
-      "pt": "Little Sound Dj V1.35D Player é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 88/100.",
-      "ru": "Little Sound Dj V1.35D Player — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 88/100.",
-      "zh": "Little Sound Dj V1.35D Player 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：88/100。",
-      "ja": "Little Sound Dj V1.35D Player は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V1.35d%2520Player%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc&name=Little%20Sound%20Dj%20V1.35D%20Player&platform=GBC&hideTouch=1",
-    "gameId": "gb-little-sound-dj-v1-35d-player",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 88,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Little Sound Dj V1.40 Player",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/lsdj/phrase.png",
-    "description": {
-      "es": "Little Sound Dj V1.40 Player: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 84/100.",
-      "en": "Little Sound Dj V1.40 Player is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 84/100.",
-      "fr": "Little Sound Dj V1.40 Player est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 84/100.",
-      "de": "Little Sound Dj V1.40 Player ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 84/100.",
-      "pt": "Little Sound Dj V1.40 Player é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 84/100.",
-      "ru": "Little Sound Dj V1.40 Player — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 84/100.",
-      "zh": "Little Sound Dj V1.40 Player 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：84/100。",
-      "ja": "Little Sound Dj V1.40 Player は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V1.40%2520Player%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc&name=Little%20Sound%20Dj%20V1.40%20Player&platform=GBC&hideTouch=1",
-    "gameId": "gb-little-sound-dj-v1-40-player",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 84,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Little Sound Dj V1.41B Player",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/lsdj/phrase.png",
-    "description": {
-      "es": "Little Sound Dj V1.41B Player: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "Little Sound Dj V1.41B Player is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "Little Sound Dj V1.41B Player est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "Little Sound Dj V1.41B Player ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Little Sound Dj V1.41B Player é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Little Sound Dj V1.41B Player — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "Little Sound Dj V1.41B Player 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "Little Sound Dj V1.41B Player は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V1.41b%2520Player%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc&name=Little%20Sound%20Dj%20V1.41B%20Player&platform=GBC&hideTouch=1",
-    "gameId": "gb-little-sound-dj-v1-41b-player",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Little Sound Dj V1.43 Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/lsdj/phrase.png",
-    "description": {
-      "es": "Little Sound Dj V1.43 Demo: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 87/100.",
-      "en": "Little Sound Dj V1.43 Demo is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 87/100.",
-      "fr": "Little Sound Dj V1.43 Demo est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 87/100.",
-      "de": "Little Sound Dj V1.43 Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 87/100.",
-      "pt": "Little Sound Dj V1.43 Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 87/100.",
-      "ru": "Little Sound Dj V1.43 Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 87/100.",
-      "zh": "Little Sound Dj V1.43 Demo 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：87/100。",
-      "ja": "Little Sound Dj V1.43 Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V1.43%2520Demo%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc&name=Little%20Sound%20Dj%20V1.43%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-little-sound-dj-v1-43-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 87,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -17437,29 +16310,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Mazedemo102",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/5-mazes/5_mazes.jpg",
-    "description": {
-      "es": "Mazedemo102: Promueve la pausa reflexiva motora e inhibición de respuestas automáticas prepotentes, entrenando la paciencia y sincronización precisa. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 89/100.",
-      "en": "Mazedemo102 is a Neo Geo homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 89/100.",
-      "fr": "Mazedemo102 est un jeu homebrew Neo Geo. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 89/100.",
-      "de": "Mazedemo102 ist ein Neo Geo-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 89/100.",
-      "pt": "Mazedemo102 é um jogo homebrew de Neo Geo. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 89/100.",
-      "ru": "Mazedemo102 — homebrew-игра для Neo Geo. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 89/100.",
-      "zh": "Mazedemo102 是一款 Neo Geo homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：89/100。",
-      "ja": "Mazedemo102 は Neo Geo のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：89/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=fbneo&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FMazeDemo102.NGP&name=Mazedemo102&platform=NEO&hideTouch=1",
-    "gameId": "neo-mazedemo102",
-    "platform": "NEO",
-    "retroClient": true,
-    "score": 89,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Mazegame",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/5-mazes/5_mazes.jpg",
     "description": {
@@ -17568,29 +16418,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "MeeTING Demo by Renderman",
-    "image": "https://n64squid.com/wp-content/uploads/2024/04/meeting-demo-1.png",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"MeeTING Demo\") programada por Renderman (1999), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "MeeTING Demo by Renderman is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "MeeTING Demo by Renderman est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "MeeTING Demo by Renderman ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "MeeTING Demo by Renderman é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "MeeTING Demo by Renderman — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "MeeTING Demo by Renderman 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "MeeTING Demo by Renderman は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FMeeTING%2520Demo%2520by%2520Renderman%2520(PD).z64&name=MeeTING%20Demo%20by%20Renderman&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-meeting-demo-by-renderman",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Mega Cheril Perils",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sega-Genesis-Mod2-Set.jpg/960px-Sega-Genesis-Mod2-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -17683,29 +16510,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Megamania Demo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Game-Boy-FL.jpg/960px-Game-Boy-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Megamania Demo: Promueve la pausa reflexiva motora e inhibición de respuestas automáticas prepotentes, entrenando la paciencia y sincronización precisa. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 82/100.",
-      "en": "Megamania Demo is a Game Boy homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 82/100.",
-      "fr": "Megamania Demo est un jeu homebrew Game Boy. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 82/100.",
-      "de": "Megamania Demo ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Megamania Demo é um jogo homebrew de Game Boy. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Megamania Demo — homebrew-игра для Game Boy. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 82/100.",
-      "zh": "Megamania Demo 是一款 Game Boy homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：82/100。",
-      "ja": "Megamania Demo は Game Boy のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMegamania%2520Demo%2520(PD).gb&name=Megamania%20Demo&platform=GB&hideTouch=1",
-    "gameId": "gb-megamania-demo",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Megamanjet",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -17775,29 +16579,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "MeidoDemo-PSX",
-    "image": "https://archive.org/download/mdemo-psx/Unbenannt.PNG",
-    "description": {
-      "es": "MeidoDemo-PSX es una demo técnica y producción audiovisual demoscene en 3D para PlayStation creado por LameGuy64 (2013), verificado en formato .ZIP compatible. (Demoscene prod for PlayStation.) Impacto cognitivo: favorece pausas breves de descompresión y anclaje perceptivo sostenido mediante gráficos poligonales retro de cadencia estable. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 80/100.",
-      "en": "MeidoDemo-PSX is a PlayStation homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 80/100.",
-      "fr": "MeidoDemo-PSX est un jeu homebrew PlayStation. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 80/100.",
-      "de": "MeidoDemo-PSX ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 80/100.",
-      "pt": "MeidoDemo-PSX é um jogo homebrew de PlayStation. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 80/100.",
-      "ru": "MeidoDemo-PSX — homebrew-игра для PlayStation. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 80/100.",
-      "zh": "MeidoDemo-PSX 是一款 PlayStation homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：80/100。",
-      "ja": "MeidoDemo-PSX は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fmdemo-psx%2FMDemo-PSX.zip&name=MeidoDemo-PSX&platform=PSX&hideTouch=1",
-    "gameId": "psx-ia-meidodemo-psx",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 80,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Melon",
     "image": "https://n64squid.com/wp-content/uploads/2022/10/presence-of-mind-98-pom98-head.jpg",
     "description": {
@@ -17817,29 +16598,6 @@ window.appData = [
     "retroClient": true,
     "score": 89,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Melon Demo",
-    "image": "https://n64squid.com/wp-content/uploads/2022/10/presence-of-mind-98-pom98-head.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Melon Demo\") programada por Comunidad N64 Public Domain (1999), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Melon Demo is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Melon Demo est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Melon Demo ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Melon Demo é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Melon Demo — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Melon Demo 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Melon Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FMelon%2520Demo%2520(PD).z64&name=Melon%20Demo&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-melon-demo",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
@@ -17932,29 +16690,6 @@ window.appData = [
     "retroClient": true,
     "score": 85,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "MGC 2011 Demo by RETROACTIVE",
-    "image": "https://n64squid.com/wp-content/uploads/2026/10/midwest-gaming-classic-2011-0.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"MGC 2011 Demo\") programada por RETROACTIVE (2011), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "MGC 2011 Demo by RETROACTIVE is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "MGC 2011 Demo by RETROACTIVE est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "MGC 2011 Demo by RETROACTIVE ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "MGC 2011 Demo by RETROACTIVE é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "MGC 2011 Demo by RETROACTIVE — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "MGC 2011 Demo by RETROACTIVE 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "MGC 2011 Demo by RETROACTIVE は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FMGC%25202011%2520Demo%2520by%2520RETROACTIVE%2520(PD).z64&name=MGC%202011%20Demo%20by%20RETROACTIVE&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-mgc-2011-demo-by-retroactive",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
@@ -18139,52 +16874,6 @@ window.appData = [
     "retroClient": true,
     "score": 87,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Mind Present Demo 0 by Widget & Immortal (POM '98)",
-    "image": "https://n64squid.com/wp-content/uploads/2023/02/mind-present-readme.jpg",
-    "description": {
-      "es": "Compilación gráfica e informativa (\"Mind Present Demo 0\") publicada por Widget & Immortal (1998), presentado en la competencia Presence of Mind '98, con galerías visuales, notas históricas y arte pixelado de la comunidad Nintendo 64 de los años 90. Estimula: exploración visual metódica, lectura atenta y descanso cognitivo de baja exigencia. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 81/100.",
-      "en": "Mind Present Demo 0 by Widget & Immortal (POM '98) is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 81/100.",
-      "fr": "Mind Present Demo 0 by Widget & Immortal (POM '98) est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 81/100.",
-      "de": "Mind Present Demo 0 by Widget & Immortal (POM '98) ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 81/100.",
-      "pt": "Mind Present Demo 0 by Widget & Immortal (POM '98) é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 81/100.",
-      "ru": "Mind Present Demo 0 by Widget & Immortal (POM '98) — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 81/100.",
-      "zh": "Mind Present Demo 0 by Widget & Immortal (POM '98) 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：81/100。",
-      "ja": "Mind Present Demo 0 by Widget & Immortal (POM '98) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：81/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FMind%2520Present%2520Demo%25200%2520by%2520Widget%2520%2526%2520Immortal%2520(POM%2520'98)%2520(PD).z64&name=Mind%20Present%20Demo%200%20by%20Widget%20%26%20Immortal%20(POM%20'98)&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-mind-present-demo-0-by-widget-immortal-pom-98",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 81,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Mind Present Demo Readme by Widget & Immortal (POM '98)",
-    "image": "https://n64squid.com/wp-content/uploads/2023/02/mind-present-readme.jpg",
-    "description": {
-      "es": "Compilación gráfica e informativa (\"Mind Present Demo Readme\") publicada por Widget & Immortal (1998), presentado en la competencia Presence of Mind '98, con galerías visuales, notas históricas y arte pixelado de la comunidad Nintendo 64 de los años 90. Estimula: exploración visual metódica, lectura atenta y descanso cognitivo de baja exigencia. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 81/100.",
-      "en": "Mind Present Demo Readme by Widget & Immortal (POM '98) is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 81/100.",
-      "fr": "Mind Present Demo Readme by Widget & Immortal (POM '98) est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 81/100.",
-      "de": "Mind Present Demo Readme by Widget & Immortal (POM '98) ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 81/100.",
-      "pt": "Mind Present Demo Readme by Widget & Immortal (POM '98) é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 81/100.",
-      "ru": "Mind Present Demo Readme by Widget & Immortal (POM '98) — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 81/100.",
-      "zh": "Mind Present Demo Readme by Widget & Immortal (POM '98) 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：81/100。",
-      "ja": "Mind Present Demo Readme by Widget & Immortal (POM '98) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：81/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FMind%2520Present%2520Demo%2520Readme%2520by%2520Widget%2520%2526%2520Immortal%2520(POM%2520'98)%2520(PD).z64&name=Mind%20Present%20Demo%20Readme%20by%20Widget%20%26%20Immortal%20(POM%20'98)&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-mind-present-demo-readme-by-widget-immortal-pom-98",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 81,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
@@ -18935,29 +17624,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Money Creates Taste Demo by Count0 (POM '99)",
-    "image": "https://n64squid.com/wp-content/uploads/2024/08/money-creates-taste-1.png",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Money Creates Taste Demo\") programada por Count0 (1999), presentado en la competencia Presence of Mind '99, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Money Creates Taste Demo by Count0 (POM '99) is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Money Creates Taste Demo by Count0 (POM '99) est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Money Creates Taste Demo by Count0 (POM '99) ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Money Creates Taste Demo by Count0 (POM '99) é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Money Creates Taste Demo by Count0 (POM '99) — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Money Creates Taste Demo by Count0 (POM '99) 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Money Creates Taste Demo by Count0 (POM '99) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FMoney%2520Creates%2520Taste%2520Demo%2520by%2520Count0%2520(POM%2520'99)%2520(PD).z64&name=Money%20Creates%20Taste%20Demo%20by%20Count0%20(POM%20'99)&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-money-creates-taste-demo-by-count0-pom-99",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Monkey Island",
     "image": "https://ifilex.github.io/WineBOX-Store/box/monkey.jpg",
     "description": {
@@ -19375,52 +18041,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "MUPS - The Demo",
-    "image": "https://archive.org/download/mups-the-demo-2000-most-ugly-playstation-sceners-pd/mups.PNG",
-    "description": {
-      "es": "MUPS - The Demo es una demo técnica y producción audiovisual demoscene en 3D para PlayStation creado por Most Ugly Playstation Sceners (2000), verificado en formato .ZIP compatible. Impacto cognitivo: favorece pausas breves de descompresión y anclaje perceptivo sostenido mediante gráficos poligonales retro de cadencia estable. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 80/100.",
-      "en": "MUPS - The Demo is a PlayStation homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 80/100.",
-      "fr": "MUPS - The Demo est un jeu homebrew PlayStation. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 80/100.",
-      "de": "MUPS - The Demo ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 80/100.",
-      "pt": "MUPS - The Demo é um jogo homebrew de PlayStation. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 80/100.",
-      "ru": "MUPS - The Demo — homebrew-игра для PlayStation. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 80/100.",
-      "zh": "MUPS - The Demo 是一款 PlayStation homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：80/100。",
-      "ja": "MUPS - The Demo は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fmups-the-demo-2000-most-ugly-playstation-sceners-pd%2FMUPS%2520-%2520The%2520Demo%2520(2000)(Most%2520Ugly%2520Playstation%2520Sceners)(PD).zip&name=MUPS%20-%20The%20Demo&platform=PSX&hideTouch=1",
-    "gameId": "psx-ia-mups-the-demo",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 80,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "My Angel Demo",
-    "image": "https://n64squid.com/wp-content/uploads/2022/10/presence-of-mind-98-pom98-head.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"My Angel Demo\") programada por Comunidad N64 Public Domain (1999), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "My Angel Demo is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "My Angel Demo est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "My Angel Demo ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "My Angel Demo é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "My Angel Demo — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "My Angel Demo 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "My Angel Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FMy%2520Angel%2520Demo%2520(PD).z64&name=My%20Angel%20Demo&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-my-angel-demo",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "My Balls Have Dropped",
     "image": "https://ifilex.github.io/WineBOX-Store/box/myballs.jpg",
     "description": {
@@ -19506,75 +18126,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "N64 Seminar Demo - CPU by ZoRAXE",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/3d-demo/3D_Demo-0.png",
-    "description": {
-      "es": "Demostración técnica de hardware y gráficos de Nintendo 64 desarrollada por ZoRAXE (1999), orientada a probar animaciones de vértices, búfer de vídeo, procesador VR4300 o coprocesador RCP en entorno open-source. Estimula: pensamiento analítico técnico, atención al detalle gráfico y comprensión espacial de geometría 3D. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 83/100.",
-      "en": "N64 Seminar Demo - CPU by ZoRAXE is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 83/100.",
-      "fr": "N64 Seminar Demo - CPU by ZoRAXE est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 83/100.",
-      "de": "N64 Seminar Demo - CPU by ZoRAXE ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 83/100.",
-      "pt": "N64 Seminar Demo - CPU by ZoRAXE é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "N64 Seminar Demo - CPU by ZoRAXE — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 83/100.",
-      "zh": "N64 Seminar Demo - CPU by ZoRAXE 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：83/100。",
-      "ja": "N64 Seminar Demo - CPU by ZoRAXE は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：83/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FN64%2520Seminar%2520Demo%2520-%2520CPU%2520by%2520ZoRAXE%2520(PD).z64&name=N64%20Seminar%20Demo%20-%20CPU%20by%20ZoRAXE&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-n64-seminar-demo-cpu-by-zoraxe",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "N64 Seminar Demo - RSP by ZoRAXE",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/3d-demo/3D_Demo-0.png",
-    "description": {
-      "es": "Demostración técnica de hardware y gráficos de Nintendo 64 desarrollada por ZoRAXE (1999), orientada a probar animaciones de vértices, búfer de vídeo, procesador VR4300 o coprocesador RCP en entorno open-source. Estimula: pensamiento analítico técnico, atención al detalle gráfico y comprensión espacial de geometría 3D. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 83/100.",
-      "en": "N64 Seminar Demo - RSP by ZoRAXE is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 83/100.",
-      "fr": "N64 Seminar Demo - RSP by ZoRAXE est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 83/100.",
-      "de": "N64 Seminar Demo - RSP by ZoRAXE ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 83/100.",
-      "pt": "N64 Seminar Demo - RSP by ZoRAXE é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "N64 Seminar Demo - RSP by ZoRAXE — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 83/100.",
-      "zh": "N64 Seminar Demo - RSP by ZoRAXE 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：83/100。",
-      "ja": "N64 Seminar Demo - RSP by ZoRAXE は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：83/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FN64%2520Seminar%2520Demo%2520-%2520RSP%2520by%2520ZoRAXE%2520(PD).z64&name=N64%20Seminar%20Demo%20-%20RSP%20by%20ZoRAXE&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-n64-seminar-demo-rsp-by-zoraxe",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "N64 Stars Demo",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/StarfieldSimulation.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "description": {
-      "es": "Simulación clásica de campo estelar 3D para Nintendo 64 de dominio público con partículas en profundidad continua. Estimula: descanso ocular y cognitivo, fijación visual tranquila y regulación del estrés tras tareas demandantes. Enfoque cognitivo: regulación emocional. Sesión recomendada: 10 min. Puntuación cognitiva: 83/100.",
-      "en": "N64 Stars Demo is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 10 minutes. Cognitive score: 83/100.",
-      "fr": "N64 Stars Demo est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 10 minutes. Score cognitif : 83/100.",
-      "de": "N64 Stars Demo ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 83/100.",
-      "pt": "N64 Stars Demo é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 10 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "N64 Stars Demo — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 10 минут. Когнитивный балл: 83/100.",
-      "zh": "N64 Stars Demo 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 10 分钟。认知评分：83/100。",
-      "ja": "N64 Stars Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：83/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FN64%2520Stars%2520Demo%2520(PD).z64&name=N64%20Stars%20Demo&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-n64-stars-demo",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "N64 Start Code",
     "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Game_Boy_Color@master/Named_Snaps/Space%20Invaders%20(USA%2C%20Europe)%20(GB%20Compatible).png",
     "description": {
@@ -19639,29 +18190,6 @@ window.appData = [
     "platform": "GBC",
     "retroClient": true,
     "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Nanoloop Demo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Game-Boy-FL.jpg/960px-Game-Boy-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Nanoloop Demo: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 83/100.",
-      "en": "Nanoloop Demo is a Game Boy homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 83/100.",
-      "fr": "Nanoloop Demo est un jeu homebrew Game Boy. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 83/100.",
-      "de": "Nanoloop Demo ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Nanoloop Demo é um jogo homebrew de Game Boy. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Nanoloop Demo — homebrew-игра для Game Boy. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 83/100.",
-      "zh": "Nanoloop Demo 是一款 Game Boy homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：83/100。",
-      "ja": "Nanoloop Demo は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
-    },
-    "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNanoLoop%2520Demo%2520(PD).gb&name=Nanoloop%20Demo&platform=GB&hideTouch=1",
-    "gameId": "gb-nanoloop-demo",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 83,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -19817,29 +18345,6 @@ window.appData = [
     "platform": "N64",
     "retroClient": true,
     "score": 81,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "NBCrew 2 Demo",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Wireframe_3D_Model_by_Camille_Kleinman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"NBCrew 2 Demo\") programada por Comunidad N64 Public Domain (1999), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "NBCrew 2 Demo is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "NBCrew 2 Demo est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "NBCrew 2 Demo ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "NBCrew 2 Demo é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "NBCrew 2 Demo — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "NBCrew 2 Demo 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "NBCrew 2 Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FNBCrew%25202%2520Demo%2520(PD).z64&name=NBCrew%202%20Demo&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-nbcrew-2-demo",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
     "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -20693,29 +19198,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Nintendo On My Mind Demo by Kid Stardust",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Wireframe_3D_Model_by_Camille_Kleinman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Nintendo On My Mind Demo\") programada por Kid Stardust (1999), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Nintendo On My Mind Demo by Kid Stardust is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Nintendo On My Mind Demo by Kid Stardust est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Nintendo On My Mind Demo by Kid Stardust ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Nintendo On My Mind Demo by Kid Stardust é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Nintendo On My Mind Demo by Kid Stardust — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Nintendo On My Mind Demo by Kid Stardust 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Nintendo On My Mind Demo by Kid Stardust は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FNintendo%2520On%2520My%2520Mind%2520Demo%2520by%2520Kid%2520Stardust%2520(PD).z64&name=Nintendo%20On%20My%20Mind%20Demo%20by%20Kid%20Stardust&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-nintendo-on-my-mind-demo-by-kid-stardust",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Nintro64",
     "image": "https://n64squid.com/wp-content/uploads/2020/07/nintro-64-start-presence-of-mind.jpg",
     "description": {
@@ -20735,29 +19217,6 @@ window.appData = [
     "retroClient": true,
     "score": 78,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Nintro64 Demo by Lem (POM '98)",
-    "image": "https://n64squid.com/wp-content/uploads/2020/07/nintro-64-start-presence-of-mind.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Nintro64 Demo\") programada por Lem (1998), presentado en la competencia Presence of Mind '98, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Nintro64 Demo by Lem (POM '98) is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Nintro64 Demo by Lem (POM '98) est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Nintro64 Demo by Lem (POM '98) ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Nintro64 Demo by Lem (POM '98) é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Nintro64 Demo by Lem (POM '98) — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Nintro64 Demo by Lem (POM '98) 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Nintro64 Demo by Lem (POM '98) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FNintro64%2520Demo%2520by%2520Lem%2520(POM%2520'98)%2520(PD).z64&name=Nintro64%20Demo%20by%20Lem%20(POM%20'98)&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-nintro64-demo-by-lem-pom-98",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
@@ -20912,29 +19371,6 @@ window.appData = [
     "retroClient": true,
     "score": 87,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Nolibgs Demo",
-    "image": "https://archive.org/download/nolibgs_demo/Unbenannt.PNG",
-    "description": {
-      "es": "Nolibgs Demo es una demo técnica y producción audiovisual demoscene en 3D para PlayStation creado por ABelliqueux (2021), verificado en formato .ZIP compatible. (Demo app for PlayStation 1.) Impacto cognitivo: favorece pausas breves de descompresión y anclaje perceptivo sostenido mediante gráficos poligonales retro de cadencia estable. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 80/100.",
-      "en": "Nolibgs Demo is a PlayStation homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 80/100.",
-      "fr": "Nolibgs Demo est un jeu homebrew PlayStation. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 80/100.",
-      "de": "Nolibgs Demo ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 80/100.",
-      "pt": "Nolibgs Demo é um jogo homebrew de PlayStation. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 80/100.",
-      "ru": "Nolibgs Demo — homebrew-игра для PlayStation. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 80/100.",
-      "zh": "Nolibgs Demo 是一款 PlayStation homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：80/100。",
-      "ja": "Nolibgs Demo は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnolibgs_demo%2Fnolibgs_demo.zip&name=Nolibgs%20Demo&platform=PSX&hideTouch=1",
-    "gameId": "psx-ia-nolibgs-demo",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 80,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
@@ -21144,29 +19580,6 @@ window.appData = [
     "retroClient": true,
     "score": 88,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "NuFan Demo by Kid Stardust",
-    "image": "https://n64squid.com/wp-content/uploads/2023/12/nufan-demo-01.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"NuFan Demo\") programada por Kid Stardust (1998), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "NuFan Demo by Kid Stardust is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "NuFan Demo by Kid Stardust est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "NuFan Demo by Kid Stardust ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "NuFan Demo by Kid Stardust é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "NuFan Demo by Kid Stardust — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "NuFan Demo by Kid Stardust 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "NuFan Demo by Kid Stardust は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FNuFan%2520Demo%2520by%2520Kid%2520Stardust%2520(PD).z64&name=NuFan%20Demo%20by%20Kid%20Stardust&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-nufan-demo-by-kid-stardust",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
@@ -23046,167 +21459,6 @@ window.appData = [
     "retroClient": true,
     "score": 88,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Pom Part 1 Demo",
-    "image": "https://n64squid.com/wp-content/uploads/2022/10/presence-of-mind-98-pom98-head.jpg",
-    "description": {
-      "es": "Volumen 1 de la serie compilatoria Presence of Mind (POM) para Nintendo 64 (1999), que agrupa gráficos de la demoscene, tipografías bitmap en movimiento y piezas musicales retro de dominio público. Estimula: observación visual sostenida, apreciación artística retro y relajación sensorial antirrumiación. Enfoque cognitivo: regulación emocional. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Pom Part 1 Demo is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Pom Part 1 Demo est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Pom Part 1 Demo ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Pom Part 1 Demo é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Pom Part 1 Demo — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Pom Part 1 Demo 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Pom Part 1 Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPom%2520Part%25201%2520Demo%2520(PD).z64&name=Pom%20Part%201%20Demo&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-pom-part-1-demo",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Pom Part 2 Demo",
-    "image": "https://n64squid.com/wp-content/uploads/2022/11/pom98-l.jpg",
-    "description": {
-      "es": "Volumen 2 de la serie compilatoria Presence of Mind (POM) para Nintendo 64 (1999), que agrupa gráficos de la demoscene, tipografías bitmap en movimiento y piezas musicales retro de dominio público. Estimula: observación visual sostenida, apreciación artística retro y relajación sensorial antirrumiación. Enfoque cognitivo: regulación emocional. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Pom Part 2 Demo is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Pom Part 2 Demo est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Pom Part 2 Demo ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Pom Part 2 Demo é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Pom Part 2 Demo — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Pom Part 2 Demo 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Pom Part 2 Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPom%2520Part%25202%2520Demo%2520(PD).z64&name=Pom%20Part%202%20Demo&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-pom-part-2-demo",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Pom Part 3 Demo",
-    "image": "https://n64squid.com/wp-content/uploads/2022/11/pom98-r.jpg",
-    "description": {
-      "es": "Volumen 3 de la serie compilatoria Presence of Mind (POM) para Nintendo 64 (1999), que agrupa gráficos de la demoscene, tipografías bitmap en movimiento y piezas musicales retro de dominio público. Estimula: observación visual sostenida, apreciación artística retro y relajación sensorial antirrumiación. Enfoque cognitivo: regulación emocional. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Pom Part 3 Demo is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Pom Part 3 Demo est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Pom Part 3 Demo ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Pom Part 3 Demo é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Pom Part 3 Demo — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Pom Part 3 Demo 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Pom Part 3 Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPom%2520Part%25203%2520Demo%2520(PD).z64&name=Pom%20Part%203%20Demo&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-pom-part-3-demo",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Pom Part 4 Demo",
-    "image": "https://n64squid.com/wp-content/uploads/2022/11/smallpom.jpg",
-    "description": {
-      "es": "Volumen 4 de la serie compilatoria Presence of Mind (POM) para Nintendo 64 (1999), que agrupa gráficos de la demoscene, tipografías bitmap en movimiento y piezas musicales retro de dominio público. Estimula: observación visual sostenida, apreciación artística retro y relajación sensorial antirrumiación. Enfoque cognitivo: regulación emocional. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Pom Part 4 Demo is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Pom Part 4 Demo est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Pom Part 4 Demo ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Pom Part 4 Demo é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Pom Part 4 Demo — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Pom Part 4 Demo 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Pom Part 4 Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPom%2520Part%25204%2520Demo%2520(PD).z64&name=Pom%20Part%204%20Demo&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-pom-part-4-demo",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Pom Part 5 Demo",
-    "image": "https://n64squid.com/wp-content/uploads/2024/05/hard-pom-1.jpg",
-    "description": {
-      "es": "Volumen 5 de la serie compilatoria Presence of Mind (POM) para Nintendo 64 (1999), que agrupa gráficos de la demoscene, tipografías bitmap en movimiento y piezas musicales retro de dominio público. Estimula: observación visual sostenida, apreciación artística retro y relajación sensorial antirrumiación. Enfoque cognitivo: regulación emocional. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Pom Part 5 Demo is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Pom Part 5 Demo est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Pom Part 5 Demo ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Pom Part 5 Demo é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Pom Part 5 Demo — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Pom Part 5 Demo 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Pom Part 5 Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPom%2520Part%25205%2520Demo%2520(PD).z64&name=Pom%20Part%205%20Demo&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-pom-part-5-demo",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "POMbaer Demo by Kid Stardust (POM '99)",
-    "image": "https://n64squid.com/wp-content/uploads/2024/04/pom-baer-1.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"POMbaer Demo\") programada por Kid Stardust (1999), presentado en la competencia Presence of Mind '99, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "POMbaer Demo by Kid Stardust (POM '99) is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "POMbaer Demo by Kid Stardust (POM '99) est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "POMbaer Demo by Kid Stardust (POM '99) ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "POMbaer Demo by Kid Stardust (POM '99) é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "POMbaer Demo by Kid Stardust (POM '99) — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "POMbaer Demo by Kid Stardust (POM '99) 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "POMbaer Demo by Kid Stardust (POM '99) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPOMbaer%2520Demo%2520by%2520Kid%2520Stardust%2520(POM%2520'99)%2520(PD).z64&name=POMbaer%20Demo%20by%20Kid%20Stardust%20(POM%20'99)&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-pombaer-demo-by-kid-stardust-pom-99",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "POMolizer Demo by Renderman (POM '99)",
-    "image": "https://n64squid.com/wp-content/uploads/2024/09/pomolizer-00.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"POMolizer Demo\") programada por Renderman (1999), presentado en la competencia Presence of Mind '99, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "POMolizer Demo by Renderman (POM '99) is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "POMolizer Demo by Renderman (POM '99) est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "POMolizer Demo by Renderman (POM '99) ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "POMolizer Demo by Renderman (POM '99) é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "POMolizer Demo by Renderman (POM '99) — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "POMolizer Demo by Renderman (POM '99) 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "POMolizer Demo by Renderman (POM '99) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPOMolizer%2520Demo%2520by%2520Renderman%2520(POM%2520'99)%2520(PD).z64&name=POMolizer%20Demo%20by%20Renderman%20(POM%20'99)&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-pomolizer-demo-by-renderman-pom-99",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
