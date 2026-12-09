@@ -197,29 +197,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/webapps/99noches/index.html"
   },
   {
-    "name": "175 Sprite Parallax Starfield Demo",
-    "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Game_Boy_Color@master/Named_Snaps/Space%20Invaders%20(USA%2C%20Europe)%20(GB%20Compatible).png",
-    "description": {
-      "es": "175 Sprite Parallax Starfield Demo: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 82/100.",
-      "en": "175 Sprite Parallax Starfield Demo is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 82/100.",
-      "fr": "175 Sprite Parallax Starfield Demo est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 82/100.",
-      "de": "175 Sprite Parallax Starfield Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 82/100.",
-      "pt": "175 Sprite Parallax Starfield Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "175 Sprite Parallax Starfield Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 82/100.",
-      "zh": "175 Sprite Parallax Starfield Demo 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：82/100。",
-      "ja": "175 Sprite Parallax Starfield Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2F175%2520Sprite%2520Parallax%2520Starfield%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=175%20Sprite%20Parallax%20Starfield%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-175-sprite-parallax-starfield-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "1080 Snowboarding Intro by Soncrap",
     "image": "https://content.pouet.net/files/screenshots/00086/00086903.gif",
     "description": {
@@ -284,29 +261,6 @@ window.appData = [
     "platform": "N64",
     "retroClient": true,
     "score": 88,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "7447 (Lik Sang)",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/7447/157.png",
-    "description": {
-      "es": "7447 (Lik Sang): Entrena la capacidad de secuenciar estrategias a mediano plazo, anticipar movimientos adversos y optimizar recursos cognitivos. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: planificacion_ejecutiva. Sesión recomendada: 15 min. Puntuación cognitiva: 87/100.",
-      "en": "7447 (Lik Sang) is a Game Boy Color homebrew game. Cognitive focus: planificacion_ejecutiva. Recommended session: 15 minutes. Cognitive score: 87/100.",
-      "fr": "7447 (Lik Sang) est un jeu homebrew Game Boy Color. Axe cognitif : planificacion_ejecutiva. Session recommandée : 15 minutes. Score cognitif : 87/100.",
-      "de": "7447 (Lik Sang) ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: planificacion_ejecutiva. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 87/100.",
-      "pt": "7447 (Lik Sang) é um jogo homebrew de Game Boy Color. Foco cognitivo: planificacion_ejecutiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 87/100.",
-      "ru": "7447 (Lik Sang) — homebrew-игра для Game Boy Color. Когнитивный акцент: planificacion_ejecutiva. Рекомендуемая сессия: 15 минут. Когнитивный балл: 87/100.",
-      "zh": "7447 (Lik Sang) 是一款 Game Boy Color homebrew 游戏。认知重点：planificacion_ejecutiva。建议每次 15 分钟。认知评分：87/100。",
-      "ja": "7447 (Lik Sang) は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：87/100。"
-    },
-    "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2F7447%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc&name=7447%20(Lik%20Sang)&platform=GBC&hideTouch=1",
-    "gameId": "gb-7447-lik-sang",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 87,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -558,29 +512,6 @@ window.appData = [
     },
     "category": "arcade",
     "link": "https://ifilex.github.io/WineBOX-Store/packs.html"
-  },
-  {
-    "name": "Adventure V0.2",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Super_Mario_Bros._Remastered_-_Beach_theme.png/960px-Super_Mario_Bros._Remastered_-_Beach_theme.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Adventure V0.2: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 81/100.",
-      "en": "Adventure V0.2 is a Game Boy homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 81/100.",
-      "fr": "Adventure V0.2 est un jeu homebrew Game Boy. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 81/100.",
-      "de": "Adventure V0.2 ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 81/100.",
-      "pt": "Adventure V0.2 é um jogo homebrew de Game Boy. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 81/100.",
-      "ru": "Adventure V0.2 — homebrew-игра для Game Boy. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 81/100.",
-      "zh": "Adventure V0.2 是一款 Game Boy homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：81/100。",
-      "ja": "Adventure V0.2 は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAdventure%2520V0.2%2520(PD).gb&name=Adventure%20V0.2&platform=GB&hideTouch=1",
-    "gameId": "gb-adventure-v0-2",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 81,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
   },
   {
     "name": "Adventure V0.3",
@@ -1556,98 +1487,6 @@ window.appData = [
     "platform": "GB",
     "retroClient": true,
     "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Apocalypse Now Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/apocalypse-now/APOCNOW-0.png",
-    "description": {
-      "es": "Apocalypse Now Demo: Entrena la capacidad de secuenciar estrategias a mediano plazo, anticipar movimientos adversos y optimizar recursos cognitivos. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: planificacion_ejecutiva. Sesión recomendada: 15 min. Puntuación cognitiva: 83/100.",
-      "en": "Apocalypse Now Demo is a Game Boy homebrew game. Cognitive focus: planificacion_ejecutiva. Recommended session: 15 minutes. Cognitive score: 83/100.",
-      "fr": "Apocalypse Now Demo est un jeu homebrew Game Boy. Axe cognitif : planificacion_ejecutiva. Session recommandée : 15 minutes. Score cognitif : 83/100.",
-      "de": "Apocalypse Now Demo ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: planificacion_ejecutiva. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Apocalypse Now Demo é um jogo homebrew de Game Boy. Foco cognitivo: planificacion_ejecutiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Apocalypse Now Demo — homebrew-игра для Game Boy. Когнитивный акцент: planificacion_ejecutiva. Рекомендуемая сессия: 15 минут. Когнитивный балл: 83/100.",
-      "zh": "Apocalypse Now Demo 是一款 Game Boy homebrew 游戏。认知重点：planificacion_ejecutiva。建议每次 15 分钟。认知评分：83/100。",
-      "ja": "Apocalypse Now Demo は Game Boy のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：83/100。"
-    },
-    "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FApocalypse%2520Now%2520Demo%2520(PD).gb&name=Apocalypse%20Now%20Demo&platform=GB&hideTouch=1",
-    "gameId": "gb-apocalypse-now-demo",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Apocalypse Now Demo [A1]",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/apocalypse-now/APOCNOW-0.png",
-    "description": {
-      "es": "Apocalypse Now Demo [A1]: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 87/100.",
-      "en": "Apocalypse Now Demo [A1] is a Game Boy homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 87/100.",
-      "fr": "Apocalypse Now Demo [A1] est un jeu homebrew Game Boy. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 87/100.",
-      "de": "Apocalypse Now Demo [A1] ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 87/100.",
-      "pt": "Apocalypse Now Demo [A1] é um jogo homebrew de Game Boy. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 87/100.",
-      "ru": "Apocalypse Now Demo [A1] — homebrew-игра для Game Boy. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 87/100.",
-      "zh": "Apocalypse Now Demo [A1] 是一款 Game Boy homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：87/100。",
-      "ja": "Apocalypse Now Demo [A1] は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FApocalypse%2520Now%2520Demo%2520(PD)%2520%255Ba1%255D.gb&name=Apocalypse%20Now%20Demo%20%5BA1%5D&platform=GB&hideTouch=1",
-    "gameId": "gb-apocalypse-now-demo-a1",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 87,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Apple Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/apple-demo/Apple%20Demo%20(PD).png",
-    "description": {
-      "es": "Apple Demo: Promueve la pausa reflexiva motora e inhibición de respuestas automáticas prepotentes, entrenando la paciencia y sincronización precisa. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 89/100.",
-      "en": "Apple Demo is a Game Boy homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 89/100.",
-      "fr": "Apple Demo est un jeu homebrew Game Boy. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 89/100.",
-      "de": "Apple Demo ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 89/100.",
-      "pt": "Apple Demo é um jogo homebrew de Game Boy. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 89/100.",
-      "ru": "Apple Demo — homebrew-игра для Game Boy. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 89/100.",
-      "zh": "Apple Demo 是一款 Game Boy homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：89/100。",
-      "ja": "Apple Demo は Game Boy のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：89/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FApple%2520Demo%2520(PD).gb&name=Apple%20Demo&platform=GB&hideTouch=1",
-    "gameId": "gb-apple-demo",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 89,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Aqueous Demo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Commodore_64.jpg/960px-Commodore_64.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Aqueous Demo: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 88/100.",
-      "en": "Aqueous Demo is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 88/100.",
-      "fr": "Aqueous Demo est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 88/100.",
-      "de": "Aqueous Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 88/100.",
-      "pt": "Aqueous Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 88/100.",
-      "ru": "Aqueous Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 88/100.",
-      "zh": "Aqueous Demo 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：88/100。",
-      "ja": "Aqueous Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAqueous%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=Aqueous%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-aqueous-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 88,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -2952,52 +2791,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/ba1.html"
   },
   {
-    "name": "Bg Put0 Demo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Game-Boy-FL.jpg/960px-Game-Boy-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Bg Put0 Demo: Promueve la pausa reflexiva motora e inhibición de respuestas automáticas prepotentes, entrenando la paciencia y sincronización precisa. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 90/100.",
-      "en": "Bg Put0 Demo is a Game Boy homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 90/100.",
-      "fr": "Bg Put0 Demo est un jeu homebrew Game Boy. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 90/100.",
-      "de": "Bg Put0 Demo ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 90/100.",
-      "pt": "Bg Put0 Demo é um jogo homebrew de Game Boy. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 90/100.",
-      "ru": "Bg Put0 Demo — homebrew-игра для Game Boy. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 90/100.",
-      "zh": "Bg Put0 Demo 是一款 Game Boy homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：90/100。",
-      "ja": "Bg Put0 Demo は Game Boy のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBG%2520Put0%2520Demo%2520(PD).gb&name=Bg%20Put0%20Demo&platform=GB&hideTouch=1",
-    "gameId": "gb-bg-put0-demo",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 90,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Bgdemo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg/960px-Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Bgdemo: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 89/100.",
-      "en": "Bgdemo is a GBA homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 89/100.",
-      "fr": "Bgdemo est un jeu homebrew GBA. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 89/100.",
-      "de": "Bgdemo ist ein GBA-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 89/100.",
-      "pt": "Bgdemo é um jogo homebrew de GBA. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 89/100.",
-      "ru": "Bgdemo — homebrew-игра для GBA. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 89/100.",
-      "zh": "Bgdemo 是一款 GBA homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：89/100。",
-      "ja": "Bgdemo は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
-    },
-    "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fbgdemo.gba&name=Bgdemo&platform=GBA&hideTouch=1",
-    "gameId": "gba-bgdemo",
-    "platform": "GBA",
-    "retroClient": true,
-    "score": 89,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Bhgos Multicart Menu",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/darkfader-demos/MacGB%20Demo%20by%20DarkFader%20(PD)%20%5BC%5D.png",
     "description": {
@@ -3876,29 +3669,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Bomber (Bung V4)",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/bomber/20110402_bomber.gif",
-    "description": {
-      "es": "Bomber (Bung V4): Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Bomber (Bung V4) is a Game Boy Color homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Bomber (Bung V4) est un jeu homebrew Game Boy Color. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Bomber (Bung V4) ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Bomber (Bung V4) é um jogo homebrew de Game Boy Color. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Bomber (Bung V4) — homebrew-игра для Game Boy Color. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Bomber (Bung V4) 是一款 Game Boy Color homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Bomber (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBomber%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Bomber%20(Bung%20V4)&platform=GBC&hideTouch=1",
-    "gameId": "gb-bomber-bung-v4",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Bomboaman",
     "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/NEC_-_PC_Engine_-_TurboGrafx_16@master/Named_Snaps/Bomberman%20(USA).png",
     "description": {
@@ -4317,29 +4087,6 @@ window.appData = [
     "platform": "GBC",
     "retroClient": true,
     "score": 92,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Breakout Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/breakout-demo/20110402_breakout_demo.png",
-    "description": {
-      "es": "Breakout Demo: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 89/100.",
-      "en": "Breakout Demo is a Game Boy Color homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 89/100.",
-      "fr": "Breakout Demo est un jeu homebrew Game Boy Color. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 89/100.",
-      "de": "Breakout Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 89/100.",
-      "pt": "Breakout Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 89/100.",
-      "ru": "Breakout Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 89/100.",
-      "zh": "Breakout Demo 是一款 Game Boy Color homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：89/100。",
-      "ja": "Breakout Demo は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
-    },
-    "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBreakout%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=Breakout%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-breakout-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 89,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -5094,29 +4841,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Chaos 89 Demo by Charles Doty",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sega_astro_city_candy_cab.jpg/960px-Sega_astro_city_candy_cab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Chaos 89 Demo\") programada por Charles Doty (1999), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Chaos 89 Demo by Charles Doty is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Chaos 89 Demo by Charles Doty est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Chaos 89 Demo by Charles Doty ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Chaos 89 Demo by Charles Doty é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Chaos 89 Demo by Charles Doty — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Chaos 89 Demo by Charles Doty 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Chaos 89 Demo by Charles Doty は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FChaos%252089%2520Demo%2520by%2520Charles%2520Doty%2520(PD).z64&name=Chaos%2089%20Demo%20by%20Charles%20Doty&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-chaos-89-demo-by-charles-doty",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Chaos Release 2E",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg/960px-Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -5158,29 +4882,6 @@ window.appData = [
     "platform": "GBA",
     "retroClient": true,
     "score": 90,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Chaos89",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/chaos89/Chaos89%20by%20Charles%20Doty%20(PD)%20%5BC%5D.png",
-    "description": {
-      "es": "Chaos89: Desarrolla la adaptabilidad mental frente a reglas dinámicas y contingencias lúdicas imprevistas sin generar sobrecarga sensorial. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: flexibilidad cognitiva. Sesión recomendada: 15 min. Puntuación cognitiva: 91/100.",
-      "en": "Chaos89 is a Game Boy Color homebrew game. Cognitive focus: cognitive flexibility. Recommended session: 15 minutes. Cognitive score: 91/100.",
-      "fr": "Chaos89 est un jeu homebrew Game Boy Color. Axe cognitif : flexibilité cognitive. Session recommandée : 15 minutes. Score cognitif : 91/100.",
-      "de": "Chaos89 ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: kognitive Flexibilität. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 91/100.",
-      "pt": "Chaos89 é um jogo homebrew de Game Boy Color. Foco cognitivo: flexibilidade cognitiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 91/100.",
-      "ru": "Chaos89 — homebrew-игра для Game Boy Color. Когнитивный акцент: когнитивная гибкость. Рекомендуемая сессия: 15 минут. Когнитивный балл: 91/100.",
-      "zh": "Chaos89 是一款 Game Boy Color homebrew 游戏。认知重点：认知灵活性。建议每次 15 分钟。认知评分：91/100。",
-      "ja": "Chaos89 は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：91/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FChaos89%2520by%2520Charles%2520Doty%2520(PD)%2520%255BC%255D.gbc&name=Chaos89&platform=GBC&hideTouch=1",
-    "gameId": "gb-chaos89",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 91,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -5812,52 +5513,6 @@ window.appData = [
     "link": "https://ellisonleao.github.io/clumsy-bird/"
   },
   {
-    "name": "Cmc80S",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Cmc80S: Promueve la pausa reflexiva motora e inhibición de respuestas automáticas prepotentes, entrenando la paciencia y sincronización precisa. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 92/100.",
-      "en": "Cmc80S is a NES homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 92/100.",
-      "fr": "Cmc80S est un jeu homebrew NES. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 92/100.",
-      "de": "Cmc80S ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 92/100.",
-      "pt": "Cmc80S é um jogo homebrew de NES. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 92/100.",
-      "ru": "Cmc80S — homebrew-игра для NES. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 92/100.",
-      "zh": "Cmc80S 是一款 NES homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：92/100。",
-      "ja": "Cmc80S は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：92/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FCMC80s.NES&name=Cmc80S&platform=NES&hideTouch=1",
-    "gameId": "nes-cmc80s",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 92,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Cmcwavy",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Cmcwavy: Desarrolla la adaptabilidad mental frente a reglas dinámicas y contingencias lúdicas imprevistas sin generar sobrecarga sensorial. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: flexibilidad cognitiva. Sesión recomendada: 15 min. Puntuación cognitiva: 90/100.",
-      "en": "Cmcwavy is a NES homebrew game. Cognitive focus: cognitive flexibility. Recommended session: 15 minutes. Cognitive score: 90/100.",
-      "fr": "Cmcwavy est un jeu homebrew NES. Axe cognitif : flexibilité cognitive. Session recommandée : 15 minutes. Score cognitif : 90/100.",
-      "de": "Cmcwavy ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: kognitive Flexibilität. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 90/100.",
-      "pt": "Cmcwavy é um jogo homebrew de NES. Foco cognitivo: flexibilidade cognitiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 90/100.",
-      "ru": "Cmcwavy — homebrew-игра для NES. Когнитивный акцент: когнитивная гибкость. Рекомендуемая сессия: 15 минут. Когнитивный балл: 90/100.",
-      "zh": "Cmcwavy 是一款 NES homebrew 游戏。认知重点：认知灵活性。建议每次 15 分钟。认知评分：90/100。",
-      "ja": "Cmcwavy は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：90/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FCMCWavy.NES&name=Cmcwavy&platform=NES&hideTouch=1",
-    "gameId": "nes-cmcwavy",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 90,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Cncd Alt'02 Demo",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/darkfader-demos/MacGB%20Demo%20by%20DarkFader%20(PD)%20%5BC%5D.png",
     "description": {
@@ -5900,29 +5555,6 @@ window.appData = [
     "retroClient": true,
     "score": 92,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Coco Demo",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Wireframe_3D_Model_by_Camille_Kleinman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "description": {
-      "es": "Demostración gráfica en tiempo real (\"Coco Demo\") creada por Comunidad N64 Public Domain (1999), preservado en la colección pública de Dextrose/N64, enfocada en rotaciones 3D, sombreado de partículas o transformaciones geométricas continuas en N64. Estimula: percepción visoespacial de volúmenes, atención visual sosegada y relajación perceptiva. Enfoque cognitivo: regulación emocional. Sesión recomendada: 10 min. Puntuación cognitiva: 83/100.",
-      "en": "Coco Demo is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 10 minutes. Cognitive score: 83/100.",
-      "fr": "Coco Demo est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 10 minutes. Score cognitif : 83/100.",
-      "de": "Coco Demo ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Coco Demo é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 10 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Coco Demo — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 10 минут. Когнитивный балл: 83/100.",
-      "zh": "Coco Demo 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 10 分钟。认知评分：83/100。",
-      "ja": "Coco Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：83/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FCoco%2520Demo%2520(PD).z64&name=Coco%20Demo&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-coco-demo",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
@@ -10262,52 +9894,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Game1",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/N64-Console-Set.png/960px-N64-Console-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Game1: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 79/100.",
-      "en": "Game1 is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 79/100.",
-      "fr": "Game1 est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 79/100.",
-      "de": "Game1 ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 79/100.",
-      "pt": "Game1 é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 79/100.",
-      "ru": "Game1 — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 79/100.",
-      "zh": "Game1 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：79/100。",
-      "ja": "Game1 は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FGAME1.V64&name=Game1&platform=N64&hideTouch=1",
-    "gameId": "n64-game1",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 79,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Game2008",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Game2008: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Game2008 is a NES homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Game2008 est un jeu homebrew NES. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Game2008 ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Game2008 é um jogo homebrew de NES. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Game2008 — homebrew-игра для NES. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Game2008 是一款 NES homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Game2008 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fgame2008.nes&name=Game2008&platform=NES&hideTouch=1",
-    "gameId": "nes-game2008",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Gameboy Asteroid Treasure Hunt (Bung V4)",
     "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Game_Boy@master/Named_Snaps/Asteroids%20(USA%2C%20Europe).png",
     "description": {
@@ -11527,52 +11113,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Gay (Tennis)",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/gay/20110402_gay.png",
-    "description": {
-      "es": "Gay (Tennis): Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 90/100.",
-      "en": "Gay (Tennis) is a Game Boy homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 90/100.",
-      "fr": "Gay (Tennis) est un jeu homebrew Game Boy. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 90/100.",
-      "de": "Gay (Tennis) ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 90/100.",
-      "pt": "Gay (Tennis) é um jogo homebrew de Game Boy. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 90/100.",
-      "ru": "Gay (Tennis) — homebrew-игра для Game Boy. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 90/100.",
-      "zh": "Gay (Tennis) 是一款 Game Boy homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：90/100。",
-      "ja": "Gay (Tennis) は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGAY%2520(Tennis)%2520(PD).gb&name=Gay%20(Tennis)&platform=GB&hideTouch=1",
-    "gameId": "gb-gay-tennis",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 90,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Gb Basic (Royal Davinci Version)",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/gb-basic/GBB108.png",
-    "description": {
-      "es": "Gb Basic (Royal Davinci Version): Entrena la capacidad de secuenciar estrategias a mediano plazo, anticipar movimientos adversos y optimizar recursos cognitivos. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: planificacion_ejecutiva. Sesión recomendada: 15 min. Puntuación cognitiva: 82/100.",
-      "en": "Gb Basic (Royal Davinci Version) is a Game Boy Color homebrew game. Cognitive focus: planificacion_ejecutiva. Recommended session: 15 minutes. Cognitive score: 82/100.",
-      "fr": "Gb Basic (Royal Davinci Version) est un jeu homebrew Game Boy Color. Axe cognitif : planificacion_ejecutiva. Session recommandée : 15 minutes. Score cognitif : 82/100.",
-      "de": "Gb Basic (Royal Davinci Version) ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: planificacion_ejecutiva. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Gb Basic (Royal Davinci Version) é um jogo homebrew de Game Boy Color. Foco cognitivo: planificacion_ejecutiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Gb Basic (Royal Davinci Version) — homebrew-игра для Game Boy Color. Когнитивный акцент: planificacion_ejecutiva. Рекомендуемая сессия: 15 минут. Когнитивный балл: 82/100.",
-      "zh": "Gb Basic (Royal Davinci Version) 是一款 Game Boy Color homebrew 游戏。认知重点：planificacion_ejecutiva。建议每次 15 分钟。认知评分：82/100。",
-      "ja": "Gb Basic (Royal Davinci Version) は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：82/100。"
-    },
-    "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Basic%2520(Royal%2520Davinci%2520version)%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Basic%20(Royal%20Davinci%20Version)&platform=GBC&hideTouch=1",
-    "gameId": "gb-gb-basic-royal-davinci-version",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Gb Basic V1.06",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/gb-basic/GBB108.png",
     "description": {
@@ -11585,7 +11125,7 @@ window.appData = [
       "zh": "Gb Basic V1.06 是一款 Game Boy homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：82/100。",
       "ja": "Gb Basic V1.06 は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
-    "category": "games",
+    "category": "utilities",
     "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Basic%2520V1.06%2520(PD).gb&name=Gb%20Basic%20V1.06&platform=GB&hideTouch=1",
     "gameId": "gb-gb-basic-v1-06",
     "platform": "GB",
@@ -11637,29 +11177,6 @@ window.appData = [
     "platform": "GBC",
     "retroClient": true,
     "score": 88,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Gb Clock V1.1",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/gb-clock/clock-0.png",
-    "description": {
-      "es": "Gb Clock V1.1: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "Gb Clock V1.1 is a Game Boy homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "Gb Clock V1.1 est un jeu homebrew Game Boy. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "Gb Clock V1.1 ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Gb Clock V1.1 é um jogo homebrew de Game Boy. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Gb Clock V1.1 — homebrew-игра для Game Boy. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "Gb Clock V1.1 是一款 Game Boy homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "Gb Clock V1.1 は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Clock%2520V1.1%2520(PD).gb&name=Gb%20Clock%20V1.1&platform=GB&hideTouch=1",
-    "gameId": "gb-gb-clock-v1-1",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 85,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -11798,75 +11315,6 @@ window.appData = [
     "platform": "GBC",
     "retroClient": true,
     "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Gb Pack V1.0",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/drymouth-v1-0/20110402_drymouth.png",
-    "description": {
-      "es": "Gb Pack V1.0: Promueve la pausa reflexiva motora e inhibición de respuestas automáticas prepotentes, entrenando la paciencia y sincronización precisa. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 87/100.",
-      "en": "Gb Pack V1.0 is a Game Boy Color homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 87/100.",
-      "fr": "Gb Pack V1.0 est un jeu homebrew Game Boy Color. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 87/100.",
-      "de": "Gb Pack V1.0 ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 87/100.",
-      "pt": "Gb Pack V1.0 é um jogo homebrew de Game Boy Color. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 87/100.",
-      "ru": "Gb Pack V1.0 — homebrew-игра для Game Boy Color. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 87/100.",
-      "zh": "Gb Pack V1.0 是一款 Game Boy Color homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：87/100。",
-      "ja": "Gb Pack V1.0 は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：87/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Pack%2520V1.0%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Pack%20V1.0&platform=GBC&hideTouch=1",
-    "gameId": "gb-gb-pack-v1-0",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 87,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Gb Pack V1.1",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/bounce-v1-1/20110402_bounce.png",
-    "description": {
-      "es": "Gb Pack V1.1: Promueve la pausa reflexiva motora e inhibición de respuestas automáticas prepotentes, entrenando la paciencia y sincronización precisa. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 87/100.",
-      "en": "Gb Pack V1.1 is a Game Boy Color homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 87/100.",
-      "fr": "Gb Pack V1.1 est un jeu homebrew Game Boy Color. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 87/100.",
-      "de": "Gb Pack V1.1 ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 87/100.",
-      "pt": "Gb Pack V1.1 é um jogo homebrew de Game Boy Color. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 87/100.",
-      "ru": "Gb Pack V1.1 — homebrew-игра для Game Boy Color. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 87/100.",
-      "zh": "Gb Pack V1.1 是一款 Game Boy Color homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：87/100。",
-      "ja": "Gb Pack V1.1 は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：87/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Pack%2520V1.1%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Pack%20V1.1&platform=GBC&hideTouch=1",
-    "gameId": "gb-gb-pack-v1-1",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 87,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Gb Pack V1.2",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/gbclock-v1-2/CLK-0.png",
-    "description": {
-      "es": "Gb Pack V1.2: Desarrolla la adaptabilidad mental frente a reglas dinámicas y contingencias lúdicas imprevistas sin generar sobrecarga sensorial. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: flexibilidad cognitiva. Sesión recomendada: 15 min. Puntuación cognitiva: 90/100.",
-      "en": "Gb Pack V1.2 is a Game Boy Color homebrew game. Cognitive focus: cognitive flexibility. Recommended session: 15 minutes. Cognitive score: 90/100.",
-      "fr": "Gb Pack V1.2 est un jeu homebrew Game Boy Color. Axe cognitif : flexibilité cognitive. Session recommandée : 15 minutes. Score cognitif : 90/100.",
-      "de": "Gb Pack V1.2 ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: kognitive Flexibilität. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 90/100.",
-      "pt": "Gb Pack V1.2 é um jogo homebrew de Game Boy Color. Foco cognitivo: flexibilidade cognitiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 90/100.",
-      "ru": "Gb Pack V1.2 — homebrew-игра для Game Boy Color. Когнитивный акцент: когнитивная гибкость. Рекомендуемая сессия: 15 минут. Когнитивный балл: 90/100.",
-      "zh": "Gb Pack V1.2 是一款 Game Boy Color homebrew 游戏。认知重点：认知灵活性。建议每次 15 分钟。认知评分：90/100。",
-      "ja": "Gb Pack V1.2 は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：90/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Pack%2520V1.2%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Pack%20V1.2&platform=GBC&hideTouch=1",
-    "gameId": "gb-gb-pack-v1-2",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 90,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
