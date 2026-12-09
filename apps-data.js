@@ -22028,29 +22028,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Project Future Quest Old Battle Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/rogue-lcd-v1-0/20110402_rogue_lcd.png",
-    "description": {
-      "es": "Project Future Quest Old Battle Demo: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 82/100.",
-      "en": "Project Future Quest Old Battle Demo is a GBA homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 82/100.",
-      "fr": "Project Future Quest Old Battle Demo est un jeu homebrew GBA. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 82/100.",
-      "de": "Project Future Quest Old Battle Demo ist ein GBA-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Project Future Quest Old Battle Demo é um jogo homebrew de GBA. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Project Future Quest Old Battle Demo — homebrew-игра для GBA. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 82/100.",
-      "zh": "Project Future Quest Old Battle Demo 是一款 GBA homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：82/100。",
-      "ja": "Project Future Quest Old Battle Demo は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
-    },
-    "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FProject_Future_Quest_Old_Battle_Demo.GBA&name=Project%20Future%20Quest%20Old%20Battle%20Demo&platform=GBA&hideTouch=1",
-    "gameId": "gba-project-future-quest-old-battle-demo",
-    "platform": "GBA",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Project Xstream",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/project-x-stream/20110402_project-x-stream.png",
     "description": {
@@ -22488,29 +22465,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Psychodelic Demo by Ste (POM '98)",
-    "image": "https://n64squid.com/wp-content/uploads/2023/03/psychodelic-4.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Psychodelic Demo\") programada por Ste (1998), presentado en la competencia Presence of Mind '98, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Psychodelic Demo by Ste (POM '98) is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Psychodelic Demo by Ste (POM '98) est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Psychodelic Demo by Ste (POM '98) ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Psychodelic Demo by Ste (POM '98) é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Psychodelic Demo by Ste (POM '98) — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Psychodelic Demo by Ste (POM '98) 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Psychodelic Demo by Ste (POM '98) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPsychodelic%2520Demo%2520by%2520Ste%2520(POM%2520'98)%2520(PD).z64&name=Psychodelic%20Demo%20by%20Ste%20(POM%20'98)&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-psychodelic-demo-by-ste-pom-98",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "PSYCHON (3 variants)",
     "image": "https://archive.org/download/psychon_collection/00cover_itemimage.JPG",
     "description": {
@@ -22598,29 +22552,6 @@ window.appData = [
     "platform": "NES",
     "retroClient": true,
     "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Putty Squad Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/darkfader-demos/MacGB%20Demo%20by%20DarkFader%20(PD)%20%5BC%5D.png",
-    "description": {
-      "es": "Putty Squad Demo: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 87/100.",
-      "en": "Putty Squad Demo is a Game Boy Color homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 87/100.",
-      "fr": "Putty Squad Demo est un jeu homebrew Game Boy Color. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 87/100.",
-      "de": "Putty Squad Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 87/100.",
-      "pt": "Putty Squad Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 87/100.",
-      "ru": "Putty Squad Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 87/100.",
-      "zh": "Putty Squad Demo 是一款 Game Boy Color homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：87/100。",
-      "ja": "Putty Squad Demo は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPutty%2520Squad%2520Demo%2520by%2520Thalamus%2520Interactive%2520(PD)%2520%255BC%255D.gbc&name=Putty%20Squad%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-putty-squad-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 87,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -22810,29 +22741,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Q Bert Demo",
-    "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Game_Boy_Color@master/Named_Snaps/Q-bert%20(USA).png",
-    "description": {
-      "es": "Q Bert Demo: Promueve la pausa reflexiva motora e inhibición de respuestas automáticas prepotentes, entrenando la paciencia y sincronización precisa. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 89/100.",
-      "en": "Q Bert Demo is a Game Boy Color homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 89/100.",
-      "fr": "Q Bert Demo est un jeu homebrew Game Boy Color. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 89/100.",
-      "de": "Q Bert Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 89/100.",
-      "pt": "Q Bert Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 89/100.",
-      "ru": "Q Bert Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 89/100.",
-      "zh": "Q Bert Demo 是一款 Game Boy Color homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：89/100。",
-      "ja": "Q Bert Demo は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：89/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FQ-bert%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=Q%20Bert%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-q-bert-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 89,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "QBasic 4.5",
     "image": "https://ifilex.github.io/WineBOX-Store/box/6a0c2580c730845b21f6f2d3b7505b50.webp",
     "description": {
@@ -23006,29 +22914,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "R.I.P. Jay Demo by Ste",
-    "image": "https://content.pouet.net/files/screenshots/00086/00086907.gif",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"R.I.P. Jay Demo\") programada por Ste (1999), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "R.I.P. Jay Demo by Ste is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "R.I.P. Jay Demo by Ste est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "R.I.P. Jay Demo by Ste ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "R.I.P. Jay Demo by Ste é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "R.I.P. Jay Demo by Ste — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "R.I.P. Jay Demo by Ste 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "R.I.P. Jay Demo by Ste は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FR.I.P.%2520Jay%2520Demo%2520by%2520Ste%2520(PD).z64&name=R.I.P.%20Jay%20Demo%20by%20Ste&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-r-i-p-jay-demo-by-ste",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Racer",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sega-Genesis-Mod2-Set.jpg/960px-Sega-Genesis-Mod2-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -23160,29 +23045,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FRAY.gba&name=Ray&platform=GBA&hideTouch=1",
     "gameId": "gba-ray",
     "platform": "GBA",
-    "retroClient": true,
-    "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Raycast Demo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/N64-Console-Set.png/960px-N64-Console-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Motor experimental de trazado de rayos (raycasting) en primera persona para N64 que permite recorrer corredores geométricos limpios. Estimula: orientación espacial egocéntrica, mapa mental de entornos cerrados y exploración tranquila. Enfoque cognitivo: planificacion_ejecutiva. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "Raycast Demo is a Nintendo 64 homebrew game. Cognitive focus: planificacion_ejecutiva. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "Raycast Demo est un jeu homebrew Nintendo 64. Axe cognitif : planificacion_ejecutiva. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "Raycast Demo ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: planificacion_ejecutiva. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Raycast Demo é um jogo homebrew de Nintendo 64. Foco cognitivo: planificacion_ejecutiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Raycast Demo — homebrew-игра для Nintendo 64. Когнитивный акцент: planificacion_ejecutiva. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "Raycast Demo 是一款 Nintendo 64 homebrew 游戏。认知重点：planificacion_ejecutiva。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "Raycast Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FRaycast%2520Demo%2520(PD).z64&name=Raycast%20Demo&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-raycast-demo",
-    "platform": "N64",
     "retroClient": true,
     "score": 85,
     "recommendedMinutes": 15,
@@ -23574,29 +23436,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/webapps/rivals/index.html"
   },
   {
-    "name": "RMGeom01 Demo by Acclaim & marshallh",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Wireframe_3D_Model_by_Camille_Kleinman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "description": {
-      "es": "Demostración técnica de hardware y gráficos de Nintendo 64 desarrollada por Acclaim & marshallh (1999), orientada a probar animaciones de vértices, búfer de vídeo, procesador VR4300 o coprocesador RCP en entorno open-source. Estimula: pensamiento analítico técnico, atención al detalle gráfico y comprensión espacial de geometría 3D. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 83/100.",
-      "en": "RMGeom01 Demo by Acclaim & marshallh is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 83/100.",
-      "fr": "RMGeom01 Demo by Acclaim & marshallh est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 83/100.",
-      "de": "RMGeom01 Demo by Acclaim & marshallh ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 83/100.",
-      "pt": "RMGeom01 Demo by Acclaim & marshallh é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "RMGeom01 Demo by Acclaim & marshallh — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 83/100.",
-      "zh": "RMGeom01 Demo by Acclaim & marshallh 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：83/100。",
-      "ja": "RMGeom01 Demo by Acclaim & marshallh は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：83/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FRMGeom01%2520Demo%2520by%2520Acclaim%2520%2526%2520marshallh%2520(PD).z64&name=RMGeom01%20Demo%20by%20Acclaim%20%26%20marshallh&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-rmgeom01-demo-by-acclaim-marshallh",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Rmosaic",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg/960px-Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -23968,29 +23807,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Rotating Demo USA by Rene",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Wireframe_3D_Model_by_Camille_Kleinman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "description": {
-      "es": "Demostración gráfica en tiempo real (\"Rotating Demo USA\") creada por Rene (1999), preservado en la colección pública de Dextrose/N64, enfocada en rotaciones 3D, sombreado de partículas o transformaciones geométricas continuas en N64. Estimula: percepción visoespacial de volúmenes, atención visual sosegada y relajación perceptiva. Enfoque cognitivo: regulación emocional. Sesión recomendada: 10 min. Puntuación cognitiva: 83/100.",
-      "en": "Rotating Demo USA by Rene is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 10 minutes. Cognitive score: 83/100.",
-      "fr": "Rotating Demo USA by Rene est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 10 minutes. Score cognitif : 83/100.",
-      "de": "Rotating Demo USA by Rene ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Rotating Demo USA by Rene é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 10 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Rotating Demo USA by Rene — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 10 минут. Когнитивный балл: 83/100.",
-      "zh": "Rotating Demo USA by Rene 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 10 分钟。认知评分：83/100。",
-      "ja": "Rotating Demo USA by Rene は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：83/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FRotating%2520Demo%2520USA%2520by%2520Rene%2520(PD).z64&name=Rotating%20Demo%20USA%20by%20Rene&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-rotating-demo-usa-by-rene",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Roulette",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -24233,29 +24049,6 @@ window.appData = [
     "retroClient": true,
     "score": 81,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Sample Demo by Florian",
-    "image": "https://n64squid.com/wp-content/uploads/2018/06/sample-demo-florian.png",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Sample Demo\") programada por Florian (1999), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Sample Demo by Florian is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Sample Demo by Florian est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Sample Demo by Florian ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Sample Demo by Florian é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Sample Demo by Florian — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Sample Demo by Florian 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Sample Demo by Florian は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FSample%2520Demo%2520by%2520Florian%2520(PD).z64&name=Sample%20Demo%20by%20Florian&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-sample-demo-by-florian",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
@@ -24733,29 +24526,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Sfdemo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Sfdemo: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 82/100.",
-      "en": "Sfdemo is a NES homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 82/100.",
-      "fr": "Sfdemo est un jeu homebrew NES. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 82/100.",
-      "de": "Sfdemo ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Sfdemo é um jogo homebrew de NES. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Sfdemo — homebrew-игра для NES. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 82/100.",
-      "zh": "Sfdemo 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：82/100。",
-      "ja": "Sfdemo は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsfdemo.nes&name=Sfdemo&platform=NES&hideTouch=1",
-    "gameId": "nes-sfdemo",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Sfight",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg/960px-Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -24862,29 +24632,6 @@ window.appData = [
     },
     "category": "games",
     "link": "https://ifilex.github.io/WineBOX-Store/shadow.html"
-  },
-  {
-    "name": "Shag'a'Delic Demo by Steve and NEP",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sega_astro_city_candy_cab.jpg/960px-Sega_astro_city_candy_cab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Shag'a'Delic Demo\") programada por Steve and NEP (1999), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Shag'a'Delic Demo by Steve and NEP is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Shag'a'Delic Demo by Steve and NEP est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Shag'a'Delic Demo by Steve and NEP ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Shag'a'Delic Demo by Steve and NEP é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Shag'a'Delic Demo by Steve and NEP — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Shag'a'Delic Demo by Steve and NEP 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Shag'a'Delic Demo by Steve and NEP は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FShag'a'Delic%2520Demo%2520by%2520Steve%2520and%2520NEP%2520(PD).z64&name=Shag'a'Delic%20Demo%20by%20Steve%20and%20NEP&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-shagadelic-demo-by-steve-and-nep",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
   },
   {
     "name": "Shao Lin'S Road",
@@ -25427,29 +25174,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Sinus Demo by Silo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Plasma-lamp.jpg/960px-Plasma-lamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Demostración gráfica en tiempo real (\"Sinus Demo\") creada por Silo (1999), preservado en la colección pública de Dextrose/N64, enfocada en rotaciones 3D, sombreado de partículas o transformaciones geométricas continuas en N64. Estimula: percepción visoespacial de volúmenes, atención visual sosegada y relajación perceptiva. Enfoque cognitivo: regulación emocional. Sesión recomendada: 10 min. Puntuación cognitiva: 83/100.",
-      "en": "Sinus Demo by Silo is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 10 minutes. Cognitive score: 83/100.",
-      "fr": "Sinus Demo by Silo est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 10 minutes. Score cognitif : 83/100.",
-      "de": "Sinus Demo by Silo ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Sinus Demo by Silo é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 10 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Sinus Demo by Silo — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 10 минут. Когнитивный балл: 83/100.",
-      "zh": "Sinus Demo by Silo 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 10 分钟。认知评分：83/100。",
-      "ja": "Sinus Demo by Silo は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：83/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FSinus%2520Demo%2520by%2520Silo%2520(PD).z64&name=Sinus%20Demo%20by%20Silo&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-sinus-demo-by-silo",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Sir Ababol (The Mojon Twins)",
     "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System@master/Named_Snaps/Sir%20Ababol%20(World)%20(Aftermarket)%20(Unl).png",
     "description": {
@@ -25492,29 +25216,6 @@ window.appData = [
     "retroClient": true,
     "score": 92,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Sitero Demo by Renderman",
-    "image": "https://n64squid.com/wp-content/uploads/2019/12/sitero-head.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Sitero Demo\") programada por Renderman (1999), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Sitero Demo by Renderman is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Sitero Demo by Renderman est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Sitero Demo by Renderman ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Sitero Demo by Renderman é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Sitero Demo by Renderman — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Sitero Demo by Renderman 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Sitero Demo by Renderman は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FSitero%2520Demo%2520by%2520Renderman%2520(PD).z64&name=Sitero%20Demo%20by%20Renderman&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-sitero-demo-by-renderman",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
@@ -25577,29 +25278,6 @@ window.appData = [
     "retroClient": true,
     "score": 81,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "SLiDeS Demo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/N64-Console-Set.png/960px-N64-Console-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Compilación gráfica e informativa (\"SLiDeS Demo\") publicada por Comunidad N64 Public Domain (1999), preservado en la colección pública de Dextrose/N64, con galerías visuales, notas históricas y arte pixelado de la comunidad Nintendo 64 de los años 90. Estimula: exploración visual metódica, lectura atenta y descanso cognitivo de baja exigencia. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 81/100.",
-      "en": "SLiDeS Demo is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 81/100.",
-      "fr": "SLiDeS Demo est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 81/100.",
-      "de": "SLiDeS Demo ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 81/100.",
-      "pt": "SLiDeS Demo é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 81/100.",
-      "ru": "SLiDeS Demo — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 81/100.",
-      "zh": "SLiDeS Demo 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：81/100。",
-      "ja": "SLiDeS Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：81/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FSLiDeS%2520Demo%2520(PD).z64&name=SLiDeS%20Demo&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-slides-demo",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 81,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
@@ -25669,29 +25347,6 @@ window.appData = [
     "retroClient": true,
     "score": 79,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "SMOS01 Demo by Acclaim & marshallh",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Wireframe_3D_Model_by_Camille_Kleinman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "description": {
-      "es": "Demostración técnica de hardware y gráficos de Nintendo 64 desarrollada por Acclaim & marshallh (1999), orientada a probar animaciones de vértices, búfer de vídeo, procesador VR4300 o coprocesador RCP en entorno open-source. Estimula: pensamiento analítico técnico, atención al detalle gráfico y comprensión espacial de geometría 3D. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 83/100.",
-      "en": "SMOS01 Demo by Acclaim & marshallh is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 83/100.",
-      "fr": "SMOS01 Demo by Acclaim & marshallh est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 83/100.",
-      "de": "SMOS01 Demo by Acclaim & marshallh ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 83/100.",
-      "pt": "SMOS01 Demo by Acclaim & marshallh é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "SMOS01 Demo by Acclaim & marshallh — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 83/100.",
-      "zh": "SMOS01 Demo by Acclaim & marshallh 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：83/100。",
-      "ja": "SMOS01 Demo by Acclaim & marshallh は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：83/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FSMOS01%2520Demo%2520by%2520Acclaim%2520%2526%2520marshallh%2520(PD).z64&name=SMOS01%20Demo%20by%20Acclaim%20%26%20marshallh&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-smos01-demo-by-acclaim-marshallh",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
@@ -26073,29 +25728,6 @@ window.appData = [
     },
     "category": "arcade",
     "link": "https://ugbontop.github.io/Sonic-Mania-InYourBrowser/"
-  },
-  {
-    "name": "Sonic The Hedgehog Demo",
-    "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis@master/Named_Snaps/Sonic%20The%20Hedgehog%20(USA%2C%20Europe).png",
-    "description": {
-      "es": "Sonic The Hedgehog Demo: Promueve la pausa reflexiva motora e inhibición de respuestas automáticas prepotentes, entrenando la paciencia y sincronización precisa. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 90/100.",
-      "en": "Sonic The Hedgehog Demo is a Game Boy Color homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 90/100.",
-      "fr": "Sonic The Hedgehog Demo est un jeu homebrew Game Boy Color. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 90/100.",
-      "de": "Sonic The Hedgehog Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 90/100.",
-      "pt": "Sonic The Hedgehog Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 90/100.",
-      "ru": "Sonic The Hedgehog Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 90/100.",
-      "zh": "Sonic The Hedgehog Demo 是一款 Game Boy Color homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：90/100。",
-      "ja": "Sonic The Hedgehog Demo は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSonic%2520the%2520Hedgehog%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=Sonic%20The%20Hedgehog%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-sonic-the-hedgehog-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 90,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
   },
   {
     "name": "Sopa de letras",
@@ -26524,29 +26156,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Spice Girls Rotator Demo by RedboX",
-    "image": "https://n64squid.com/wp-content/uploads/2026/08/spice-rotation-4.jpg",
-    "description": {
-      "es": "Demostración gráfica en tiempo real (\"Spice Girls Rotator Demo\") creada por RedboX (1997), preservado en la colección pública de Dextrose/N64, enfocada en rotaciones 3D, sombreado de partículas o transformaciones geométricas continuas en N64. Estimula: percepción visoespacial de volúmenes, atención visual sosegada y relajación perceptiva. Enfoque cognitivo: regulación emocional. Sesión recomendada: 10 min. Puntuación cognitiva: 83/100.",
-      "en": "Spice Girls Rotator Demo by RedboX is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 10 minutes. Cognitive score: 83/100.",
-      "fr": "Spice Girls Rotator Demo by RedboX est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 10 minutes. Score cognitif : 83/100.",
-      "de": "Spice Girls Rotator Demo by RedboX ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Spice Girls Rotator Demo by RedboX é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 10 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Spice Girls Rotator Demo by RedboX — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 10 минут. Когнитивный балл: 83/100.",
-      "zh": "Spice Girls Rotator Demo by RedboX 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 10 分钟。认知评分：83/100。",
-      "ja": "Spice Girls Rotator Demo by RedboX は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：83/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FSpice%2520Girls%2520Rotator%2520Demo%2520by%2520RedboX%2520(PD).z64&name=Spice%20Girls%20Rotator%20Demo%20by%20RedboX&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-spice-girls-rotator-demo-by-redbox",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Spider Solitaire",
     "image": "https://ifilex.github.io/WineBOX-Store/box/spider.jpg",
     "description": {
@@ -26562,29 +26171,6 @@ window.appData = [
     },
     "category": "rts",
     "link": "https://ifilex.github.io/WineBOX-Store/spider.html"
-  },
-  {
-    "name": "Split! 3D Demo by Lem",
-    "image": "https://n64squid.com/wp-content/uploads/2020/07/split-nintro-64-telephone.jpg",
-    "description": {
-      "es": "Demostración gráfica en tiempo real (\"Split! 3D Demo\") creada por Lem (1999), preservado en la colección pública de Dextrose/N64, enfocada en rotaciones 3D, sombreado de partículas o transformaciones geométricas continuas en N64. Estimula: percepción visoespacial de volúmenes, atención visual sosegada y relajación perceptiva. Enfoque cognitivo: regulación emocional. Sesión recomendada: 10 min. Puntuación cognitiva: 83/100.",
-      "en": "Split! 3D Demo by Lem is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 10 minutes. Cognitive score: 83/100.",
-      "fr": "Split! 3D Demo by Lem est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 10 minutes. Score cognitif : 83/100.",
-      "de": "Split! 3D Demo by Lem ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Split! 3D Demo by Lem é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 10 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Split! 3D Demo by Lem — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 10 минут. Когнитивный балл: 83/100.",
-      "zh": "Split! 3D Demo by Lem 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 10 分钟。认知评分：83/100。",
-      "ja": "Split! 3D Demo by Lem は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：83/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FSplit!%25203D%2520Demo%2520by%2520Lem%2520(PD).z64&name=Split!%203D%20Demo%20by%20Lem&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-split-3d-demo-by-lem",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
   },
   {
     "name": "Spong",
@@ -26605,29 +26191,6 @@ window.appData = [
     "platform": "GBC",
     "retroClient": true,
     "score": 90,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Spookotrondemo1.1",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Spookotrondemo1.1: Desarrolla la adaptabilidad mental frente a reglas dinámicas y contingencias lúdicas imprevistas sin generar sobrecarga sensorial. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: flexibilidad cognitiva. Sesión recomendada: 15 min. Puntuación cognitiva: 91/100.",
-      "en": "Spookotrondemo1.1 is a NES homebrew game. Cognitive focus: cognitive flexibility. Recommended session: 15 minutes. Cognitive score: 91/100.",
-      "fr": "Spookotrondemo1.1 est un jeu homebrew NES. Axe cognitif : flexibilité cognitive. Session recommandée : 15 minutes. Score cognitif : 91/100.",
-      "de": "Spookotrondemo1.1 ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: kognitive Flexibilität. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 91/100.",
-      "pt": "Spookotrondemo1.1 é um jogo homebrew de NES. Foco cognitivo: flexibilidade cognitiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 91/100.",
-      "ru": "Spookotrondemo1.1 — homebrew-игра для NES. Когнитивный акцент: когнитивная гибкость. Рекомендуемая сессия: 15 минут. Когнитивный балл: 91/100.",
-      "zh": "Spookotrondemo1.1 是一款 NES homebrew 游戏。认知重点：认知灵活性。建议每次 15 分钟。认知评分：91/100。",
-      "ja": "Spookotrondemo1.1 は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：91/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSpookotronDemo1.1.nes&name=Spookotrondemo1.1&platform=NES&hideTouch=1",
-    "gameId": "nes-spookotrondemo1-1",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 91,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -26858,29 +26421,6 @@ window.appData = [
     "platform": "GBC",
     "retroClient": true,
     "score": 88,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Star Heritage Demo Version",
-    "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Game_Boy_Color@master/Named_Snaps/Space%20Invaders%20(USA%2C%20Europe)%20(GB%20Compatible).png",
-    "description": {
-      "es": "Star Heritage Demo Version: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 80/100.",
-      "en": "Star Heritage Demo Version is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 80/100.",
-      "fr": "Star Heritage Demo Version est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 80/100.",
-      "de": "Star Heritage Demo Version ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 80/100.",
-      "pt": "Star Heritage Demo Version é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 80/100.",
-      "ru": "Star Heritage Demo Version — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 80/100.",
-      "zh": "Star Heritage Demo Version 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：80/100。",
-      "ja": "Star Heritage Demo Version は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
-    },
-    "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FStar%2520Heritage%2520Demo%2520Version%2520by%2520R-Lab%2520(PD)%2520%255BC%255D.gbc&name=Star%20Heritage%20Demo%20Version&platform=GBC&hideTouch=1",
-    "gameId": "gb-star-heritage-demo-version",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 80,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -27381,52 +26921,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Summer64 Demo by Lem",
-    "image": "https://n64squid.com/wp-content/uploads/2019/06/sp-summer64-1.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Summer64 Demo\") programada por Lem (1998), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Summer64 Demo by Lem is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Summer64 Demo by Lem est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Summer64 Demo by Lem ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Summer64 Demo by Lem é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Summer64 Demo by Lem — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Summer64 Demo by Lem 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Summer64 Demo by Lem は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FSummer64%2520Demo%2520by%2520Lem%2520(PD).z64&name=Summer64%20Demo%20by%20Lem&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-summer64-demo-by-lem",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Super Bat Puncher Demo",
-    "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System@master/Named_Snaps/Super%20Bat%20Puncher%20(World)%20(Demo)%20(Aftermarket)%20(Unl).png",
-    "description": {
-      "es": "Super Bat Puncher Demo: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 92/100.",
-      "en": "Super Bat Puncher Demo is a NES homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 92/100.",
-      "fr": "Super Bat Puncher Demo est un jeu homebrew NES. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 92/100.",
-      "de": "Super Bat Puncher Demo ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 92/100.",
-      "pt": "Super Bat Puncher Demo é um jogo homebrew de NES. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 92/100.",
-      "ru": "Super Bat Puncher Demo — homebrew-игра для NES. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 92/100.",
-      "zh": "Super Bat Puncher Demo 是一款 NES homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：92/100。",
-      "ja": "Super Bat Puncher Demo は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
-    },
-    "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSuper%2520Bat%2520Puncher%2520Demo.nes&name=Super%20Bat%20Puncher%20Demo&platform=NES&hideTouch=1",
-    "gameId": "nes-super-bat-puncher-demo",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 92,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Super Bomberman 2 by Rider (POM '99)",
     "image": "https://n64squid.com/wp-content/uploads/2024/03/super-bomberman-2-intro-1.png",
     "description": {
@@ -27469,29 +26963,6 @@ window.appData = [
     "retroClient": true,
     "score": 81,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Super Fighter Demo Halley's Comet Software",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sega_astro_city_candy_cab.jpg/960px-Sega_astro_city_candy_cab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Producción homebrew / cracktro temática (Super Fighter Demo Halley's Comet Software) programada por Halley's Comet Software (1999) y preservado en la colección pública de Dextrose/N64, con homenaje visual y animaciones 2D/3D clásicas en Nintendo 64. Estimula: foco atencional visual sostenido, seguimiento de textos en movimiento y transición cognitiva entre secuencias. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 84/100.",
-      "en": "Super Fighter Demo Halley's Comet Software is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 84/100.",
-      "fr": "Super Fighter Demo Halley's Comet Software est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 84/100.",
-      "de": "Super Fighter Demo Halley's Comet Software ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 84/100.",
-      "pt": "Super Fighter Demo Halley's Comet Software é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 84/100.",
-      "ru": "Super Fighter Demo Halley's Comet Software — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 84/100.",
-      "zh": "Super Fighter Demo Halley's Comet Software 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：84/100。",
-      "ja": "Super Fighter Demo Halley's Comet Software は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：84/100。"
-    },
-    "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FSuper%2520Fighter%2520Demo%2520Halley's%2520Comet%2520Software%2520(PD).z64&name=Super%20Fighter%20Demo%20Halley's%20Comet%20Software&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-super-fighter-demo-halleys-comet-software",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 84,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
@@ -27889,52 +27360,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/syndicate.html"
   },
   {
-    "name": "T-Shirt Demo by Neptune and Steve (POM '98)",
-    "image": "https://n64squid.com/wp-content/uploads/2019/10/t-shirt-1.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"T-Shirt Demo\") programada por Neptune and Steve (1998), presentado en la competencia Presence of Mind '98, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "T-Shirt Demo by Neptune and Steve (POM '98) is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "T-Shirt Demo by Neptune and Steve (POM '98) est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "T-Shirt Demo by Neptune and Steve (POM '98) ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "T-Shirt Demo by Neptune and Steve (POM '98) é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "T-Shirt Demo by Neptune and Steve (POM '98) — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "T-Shirt Demo by Neptune and Steve (POM '98) 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "T-Shirt Demo by Neptune and Steve (POM '98) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FT-Shirt%2520Demo%2520by%2520Neptune%2520and%2520Steve%2520(POM%2520'98)%2520(PD).z64&name=T-Shirt%20Demo%20by%20Neptune%20and%20Steve%20(POM%20'98)&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-t-shirt-demo-by-neptune-and-steve-pom-98",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "T700C",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/SNES-Mod1-Console-Set.jpg/960px-SNES-Mod1-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "T700C: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 84/100.",
-      "en": "T700C is a Super Nintendo homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 84/100.",
-      "fr": "T700C est un jeu homebrew Super Nintendo. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 84/100.",
-      "de": "T700C ist ein Super Nintendo-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 84/100.",
-      "pt": "T700C é um jogo homebrew de Super Nintendo. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 84/100.",
-      "ru": "T700C — homebrew-игра для Super Nintendo. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 84/100.",
-      "zh": "T700C 是一款 Super Nintendo homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：84/100。",
-      "ja": "T700C は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
-    },
-    "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Ft700c.smc&name=T700C&platform=SNES&hideTouch=1",
-    "gameId": "snes-t700c",
-    "platform": "SNES",
-    "retroClient": true,
-    "score": 84,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Tank Rush",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/tank-rush/20110402_tank_rush.png",
     "description": {
@@ -28315,29 +27740,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Tetris Beta Demo by FusionMan (POM '98)",
-    "image": "https://n64squid.com/wp-content/uploads/2017/05/tetris-demo-beta-n64-head.png",
-    "description": {
-      "es": "Implementación temprana de Tetris para Nintendo 64 desarrollada por FusionMan para la competencia Presence of Mind '98. Estimula: rotación mental espacial de tetrominós, toma rápida de decisiones, flexibilidad cognitiva y reducción de rumiación intrusiva. Enfoque cognitivo: flexibilidad cognitiva. Sesión recomendada: 15 min. Puntuación cognitiva: 94/100.",
-      "en": "Tetris Beta Demo by FusionMan (POM '98) is a Nintendo 64 homebrew game. Cognitive focus: cognitive flexibility. Recommended session: 15 minutes. Cognitive score: 94/100.",
-      "fr": "Tetris Beta Demo by FusionMan (POM '98) est un jeu homebrew Nintendo 64. Axe cognitif : flexibilité cognitive. Session recommandée : 15 minutes. Score cognitif : 94/100.",
-      "de": "Tetris Beta Demo by FusionMan (POM '98) ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: kognitive Flexibilität. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 94/100.",
-      "pt": "Tetris Beta Demo by FusionMan (POM '98) é um jogo homebrew de Nintendo 64. Foco cognitivo: flexibilidade cognitiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 94/100.",
-      "ru": "Tetris Beta Demo by FusionMan (POM '98) — homebrew-игра для Nintendo 64. Когнитивный акцент: когнитивная гибкость. Рекомендуемая сессия: 15 минут. Когнитивный балл: 94/100.",
-      "zh": "Tetris Beta Demo by FusionMan (POM '98) 是一款 Nintendo 64 homebrew 游戏。认知重点：认知灵活性。建议每次 15 分钟。认知评分：94/100。",
-      "ja": "Tetris Beta Demo by FusionMan (POM '98) は Nintendo 64 のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：94/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FTetris%2520Beta%2520Demo%2520by%2520FusionMan%2520(POM%2520'98)%2520(PD).z64&name=Tetris%20Beta%20Demo%20by%20FusionMan%20(POM%20'98)&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-tetris-beta-demo-by-fusionman-pom-98",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 94,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Textlight Demo by Horizon64",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/f1-racing-2000-demo/F-1%20Racing%202000%20Demo%20(PD).png",
     "description": {
@@ -28481,29 +27883,6 @@ window.appData = [
     "retroClient": true,
     "score": 86,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "The Demo",
-    "image": "https://archive.org/download/bad-demo/Unbenannt-2.PNG",
-    "description": {
-      "es": "The Demo es una demo técnica y producción audiovisual demoscene en 3D para PlayStation creado por Best Amiga Dominators (2001), verificado en formato .ZIP compatible. (Cracktro for PlayStation.) Impacto cognitivo: favorece pausas breves de descompresión y anclaje perceptivo sostenido mediante gráficos poligonales retro de cadencia estable. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 80/100.",
-      "en": "The Demo is a PlayStation homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 80/100.",
-      "fr": "The Demo est un jeu homebrew PlayStation. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 80/100.",
-      "de": "The Demo ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 80/100.",
-      "pt": "The Demo é um jogo homebrew de PlayStation. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 80/100.",
-      "ru": "The Demo — homebrew-игра для PlayStation. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 80/100.",
-      "zh": "The Demo 是一款 PlayStation homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：80/100。",
-      "ja": "The Demo は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fbad-demo%2Fbad-demo.zip&name=The%20Demo&platform=PSX&hideTouch=1",
-    "gameId": "psx-ia-the-demo",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 80,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
@@ -28742,29 +28121,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/themepark.html"
   },
   {
-    "name": "TheMuscularDemo by megahawks",
-    "image": "https://content.pouet.net/files/screenshots/00024/00024886.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"TheMuscularDemo\") programada por megahawks (1999), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "TheMuscularDemo by megahawks is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "TheMuscularDemo by megahawks est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "TheMuscularDemo by megahawks ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "TheMuscularDemo by megahawks é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "TheMuscularDemo by megahawks — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "TheMuscularDemo by megahawks 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "TheMuscularDemo by megahawks は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FTheMuscularDemo%2520by%2520megahawks%2520(PD).z64&name=TheMuscularDemo%20by%20megahawks&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-themusculardemo-by-megahawks",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Theonewiththewalls",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -28949,29 +28305,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Tic Tac Toe Demo",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/demiforce-demo/Demiforce%20Demo%20(PD)%20%5BC%5D.png",
-    "description": {
-      "es": "Tic Tac Toe Demo: Entrena la capacidad de secuenciar estrategias a mediano plazo, anticipar movimientos adversos y optimizar recursos cognitivos. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: planificacion_ejecutiva. Sesión recomendada: 15 min. Puntuación cognitiva: 91/100.",
-      "en": "Tic Tac Toe Demo is a Game Boy Color homebrew game. Cognitive focus: planificacion_ejecutiva. Recommended session: 15 minutes. Cognitive score: 91/100.",
-      "fr": "Tic Tac Toe Demo est un jeu homebrew Game Boy Color. Axe cognitif : planificacion_ejecutiva. Session recommandée : 15 minutes. Score cognitif : 91/100.",
-      "de": "Tic Tac Toe Demo ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: planificacion_ejecutiva. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 91/100.",
-      "pt": "Tic Tac Toe Demo é um jogo homebrew de Game Boy Color. Foco cognitivo: planificacion_ejecutiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 91/100.",
-      "ru": "Tic Tac Toe Demo — homebrew-игра для Game Boy Color. Когнитивный акцент: planificacion_ejecutiva. Рекомендуемая сессия: 15 минут. Когнитивный балл: 91/100.",
-      "zh": "Tic Tac Toe Demo 是一款 Game Boy Color homebrew 游戏。认知重点：planificacion_ejecutiva。建议每次 15 分钟。认知评分：91/100。",
-      "ja": "Tic Tac Toe Demo は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
-    },
-    "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTic-Tac-Toe%2520Demo%2520by%2520Johnny13%2520(PD)%2520%255BC%255D.gbc&name=Tic%20Tac%20Toe%20Demo&platform=GBC&hideTouch=1",
-    "gameId": "gb-tic-tac-toe-demo",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 91,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Tictactwop",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -29096,29 +28429,6 @@ window.appData = [
     "link": "https://copy.sh/v86/?profile=tinyaros"
   },
   {
-    "name": "Tmntdemo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Tmntdemo: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 87/100.",
-      "en": "Tmntdemo is a NES homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 87/100.",
-      "fr": "Tmntdemo est un jeu homebrew NES. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 87/100.",
-      "de": "Tmntdemo ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 87/100.",
-      "pt": "Tmntdemo é um jogo homebrew de NES. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 87/100.",
-      "ru": "Tmntdemo — homebrew-игра для NES. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 87/100.",
-      "zh": "Tmntdemo 是一款 NES homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：87/100。",
-      "ja": "Tmntdemo は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
-    },
-    "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FTMNTDEMO.NES&name=Tmntdemo&platform=NES&hideTouch=1",
-    "gameId": "nes-tmntdemo",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 87,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Tochi (Quang2000)",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/tochi/20110402_tochi.png",
     "description": {
@@ -29158,29 +28468,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/todo.html"
   },
   {
-    "name": "Tom Demo",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Wireframe_3D_Model_by_Camille_Kleinman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Tom Demo\") programada por Comunidad N64 Public Domain (1999), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Tom Demo is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Tom Demo est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Tom Demo ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Tom Demo é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Tom Demo — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Tom Demo 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Tom Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FTom%2520Demo%2520(PD).z64&name=Tom%20Demo&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-tom-demo",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Tomb Rider",
     "image": "https://ifilex.github.io/WineBOX-Store/box/d44c441b8ff939af74625c8375f4c8c1.webp",
     "description": {
@@ -29216,52 +28503,6 @@ window.appData = [
     "retroClient": true,
     "score": 92,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "TopGun Demo by Horizon64",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/F-14A_Tomcat_cockpit.JPG/960px-F-14A_Tomcat_cockpit.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Producción homebrew / cracktro temática (TopGun Demo) programada por Horizon64 (1999) y preservado en la colección pública de Dextrose/N64, con homenaje visual y animaciones 2D/3D clásicas en Nintendo 64. Estimula: foco atencional visual sostenido, seguimiento de textos en movimiento y transición cognitiva entre secuencias. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 84/100.",
-      "en": "TopGun Demo by Horizon64 is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 84/100.",
-      "fr": "TopGun Demo by Horizon64 est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 84/100.",
-      "de": "TopGun Demo by Horizon64 ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 84/100.",
-      "pt": "TopGun Demo by Horizon64 é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 84/100.",
-      "ru": "TopGun Demo by Horizon64 — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 84/100.",
-      "zh": "TopGun Demo by Horizon64 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：84/100。",
-      "ja": "TopGun Demo by Horizon64 は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：84/100。"
-    },
-    "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FTopGun%2520Demo%2520by%2520Horizon64%2520(PD).z64&name=TopGun%20Demo%20by%20Horizon64&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-topgun-demo-by-horizon64",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 84,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "TR64 Demo by FIres and Icepir8",
-    "image": "https://n64squid.com/wp-content/uploads/2024/11/tr64-demo-1.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"TR64 Demo\") programada por FIres and Icepir8 (2000), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "TR64 Demo by FIres and Icepir8 is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "TR64 Demo by FIres and Icepir8 est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "TR64 Demo by FIres and Icepir8 ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "TR64 Demo by FIres and Icepir8 é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "TR64 Demo by FIres and Icepir8 — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "TR64 Demo by FIres and Icepir8 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "TR64 Demo by FIres and Icepir8 は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FTR64%2520Demo%2520by%2520FIres%2520and%2520Icepir8%2520(PD).z64&name=TR64%20Demo%20by%20FIres%20and%20Icepir8&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-tr64-demo-by-fires-and-icepir8",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
@@ -29344,29 +28585,6 @@ window.appData = [
     "category": "arcade",
     "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FTristar%2520and%2520Lightforce%2520Quake%2520Intro%2520by%2520Ayatollah%2520%2526%2520Mike%2520(PD).z64&name=Tristar%20and%20Lightforce%20Quake%20Intro%20by%20Ayatollah%20%26%20Mike&platform=N64&hideTouch=1",
     "gameId": "n64-pd-tristar-and-lightforce-quake-intro-by-ayatollah-mike",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 84,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "TRON Demo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sega_astro_city_candy_cab.jpg/960px-Sega_astro_city_candy_cab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Producción homebrew / cracktro temática (TRON Demo) programada por Comunidad N64 Public Domain (1999) y preservado en la colección pública de Dextrose/N64, con homenaje visual y animaciones 2D/3D clásicas en Nintendo 64. Estimula: foco atencional visual sostenido, seguimiento de textos en movimiento y transición cognitiva entre secuencias. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 84/100.",
-      "en": "TRON Demo is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 84/100.",
-      "fr": "TRON Demo est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 84/100.",
-      "de": "TRON Demo ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 84/100.",
-      "pt": "TRON Demo é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 84/100.",
-      "ru": "TRON Demo — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 84/100.",
-      "zh": "TRON Demo 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：84/100。",
-      "ja": "TRON Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：84/100。"
-    },
-    "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FTRON%2520Demo%2520(PD).z64&name=TRON%20Demo&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-tron-demo",
     "platform": "N64",
     "retroClient": true,
     "score": 84,
@@ -29520,29 +28738,6 @@ window.appData = [
     },
     "category": "utilities",
     "link": "https://ifilex.github.io/WineBOX-Store/turboc.html"
-  },
-  {
-    "name": "Turkeydemo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg/960px-Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Turkeydemo: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 90/100.",
-      "en": "Turkeydemo is a GBA homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 90/100.",
-      "fr": "Turkeydemo est un jeu homebrew GBA. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 90/100.",
-      "de": "Turkeydemo ist ein GBA-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 90/100.",
-      "pt": "Turkeydemo é um jogo homebrew de GBA. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 90/100.",
-      "ru": "Turkeydemo — homebrew-игра для GBA. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 90/100.",
-      "zh": "Turkeydemo 是一款 GBA homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：90/100。",
-      "ja": "Turkeydemo は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FTurkeyDemo.gba&name=Turkeydemo&platform=GBA&hideTouch=1",
-    "gameId": "gba-turkeydemo",
-    "platform": "GBA",
-    "retroClient": true,
-    "score": 90,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
   },
   {
     "name": "Turret Duty",
@@ -29745,52 +28940,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "U64 (Chrome) Demo by Horizon64",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sega_astro_city_candy_cab.jpg/960px-Sega_astro_city_candy_cab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Demostración gráfica en tiempo real (\"U64 (Chrome) Demo\") creada por Horizon64 (1999), preservado en la colección pública de Dextrose/N64, enfocada en rotaciones 3D, sombreado de partículas o transformaciones geométricas continuas en N64. Estimula: percepción visoespacial de volúmenes, atención visual sosegada y relajación perceptiva. Enfoque cognitivo: regulación emocional. Sesión recomendada: 10 min. Puntuación cognitiva: 83/100.",
-      "en": "U64 (Chrome) Demo by Horizon64 is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 10 minutes. Cognitive score: 83/100.",
-      "fr": "U64 (Chrome) Demo by Horizon64 est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 10 minutes. Score cognitif : 83/100.",
-      "de": "U64 (Chrome) Demo by Horizon64 ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 83/100.",
-      "pt": "U64 (Chrome) Demo by Horizon64 é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 10 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "U64 (Chrome) Demo by Horizon64 — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 10 минут. Когнитивный балл: 83/100.",
-      "zh": "U64 (Chrome) Demo by Horizon64 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 10 分钟。认知评分：83/100。",
-      "ja": "U64 (Chrome) Demo by Horizon64 は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：83/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FU64%2520(Chrome)%2520Demo%2520by%2520Horizon64%2520(PD).z64&name=U64%20(Chrome)%20Demo%20by%20Horizon64&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-u64-chrome-demo-by-horizon64",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "U64 (Chrome) Demo by Horizon64 (Older)",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Wireframe_3D_Model_by_Camille_Kleinman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "description": {
-      "es": "Demostración gráfica en tiempo real (\"U64 (Chrome) Demo\") creada por Horizon64 (1999), preservado en la colección pública de Dextrose/N64, enfocada en rotaciones 3D, sombreado de partículas o transformaciones geométricas continuas en N64. Estimula: percepción visoespacial de volúmenes, atención visual sosegada y relajación perceptiva. Enfoque cognitivo: regulación emocional. Sesión recomendada: 10 min. Puntuación cognitiva: 83/100.",
-      "en": "U64 (Chrome) Demo by Horizon64 (Older) is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 10 minutes. Cognitive score: 83/100.",
-      "fr": "U64 (Chrome) Demo by Horizon64 (Older) est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 10 minutes. Score cognitif : 83/100.",
-      "de": "U64 (Chrome) Demo by Horizon64 (Older) ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 83/100.",
-      "pt": "U64 (Chrome) Demo by Horizon64 (Older) é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 10 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "U64 (Chrome) Demo by Horizon64 (Older) — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 10 минут. Когнитивный балл: 83/100.",
-      "zh": "U64 (Chrome) Demo by Horizon64 (Older) 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 10 分钟。认知评分：83/100。",
-      "ja": "U64 (Chrome) Demo by Horizon64 (Older) は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：83/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FU64%2520(Chrome)%2520Demo%2520by%2520Horizon64%2520(PD)%2520(Older).z64&name=U64%20(Chrome)%20Demo%20by%20Horizon64%20(Older)&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-u64-chrome-demo-by-horizon64-older",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Ujn Wiggles",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg/960px-Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -29925,52 +29074,6 @@ window.appData = [
     "retroClient": true,
     "score": 84,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Ultra Demo Bootcode by Locke^",
-    "image": "https://n64squid.com/wp-content/uploads/2025/07/ultra-1-4.jpg",
-    "description": {
-      "es": "Demostración técnica de hardware y gráficos de Nintendo 64 desarrollada por Locke^ (1997), orientada a probar animaciones de vértices, búfer de vídeo, procesador VR4300 o coprocesador RCP en entorno open-source. Estimula: pensamiento analítico técnico, atención al detalle gráfico y comprensión espacial de geometría 3D. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 83/100.",
-      "en": "Ultra Demo Bootcode by Locke^ is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 83/100.",
-      "fr": "Ultra Demo Bootcode by Locke^ est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 83/100.",
-      "de": "Ultra Demo Bootcode by Locke^ ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Ultra Demo Bootcode by Locke^ é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Ultra Demo Bootcode by Locke^ — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 83/100.",
-      "zh": "Ultra Demo Bootcode by Locke^ 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：83/100。",
-      "ja": "Ultra Demo Bootcode by Locke^ は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：83/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FUltra%2520Demo%2520Bootcode%2520by%2520Locke%255E%2520(PD).z64&name=Ultra%20Demo%20Bootcode%20by%20Locke%5E&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-ultra-demo-bootcode-by-locke",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Ultra Demo by Locke^",
-    "image": "https://n64squid.com/wp-content/uploads/2025/07/ultra-1-4.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Ultra Demo\") programada por Locke^ (1997), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Ultra Demo by Locke^ is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Ultra Demo by Locke^ est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Ultra Demo by Locke^ ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Ultra Demo by Locke^ é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Ultra Demo by Locke^ — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Ultra Demo by Locke^ 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Ultra Demo by Locke^ は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FUltra%2520Demo%2520by%2520Locke%255E%2520(PD).z64&name=Ultra%20Demo%20by%20Locke%5E&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-ultra-demo-by-locke",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
@@ -30148,29 +29251,6 @@ window.appData = [
     "retroClient": true,
     "score": 80,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Vector Demo by Destop (POM '99)",
-    "image": "https://n64squid.com/wp-content/uploads/2024/07/vector-demo-01.jpg",
-    "description": {
-      "es": "Demostración gráfica en tiempo real (\"Vector Demo\") creada por Destop (1999), presentado en la competencia Presence of Mind '99, enfocada en rotaciones 3D, sombreado de partículas o transformaciones geométricas continuas en N64. Estimula: percepción visoespacial de volúmenes, atención visual sosegada y relajación perceptiva. Enfoque cognitivo: regulación emocional. Sesión recomendada: 10 min. Puntuación cognitiva: 83/100.",
-      "en": "Vector Demo by Destop (POM '99) is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 10 minutes. Cognitive score: 83/100.",
-      "fr": "Vector Demo by Destop (POM '99) est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 10 minutes. Score cognitif : 83/100.",
-      "de": "Vector Demo by Destop (POM '99) ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Vector Demo by Destop (POM '99) é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 10 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Vector Demo by Destop (POM '99) — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 10 минут. Когнитивный балл: 83/100.",
-      "zh": "Vector Demo by Destop (POM '99) 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 10 分钟。认知评分：83/100。",
-      "ja": "Vector Demo by Destop (POM '99) は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：83/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FVector%2520Demo%2520by%2520Destop%2520(POM%2520'99)%2520(PD).z64&name=Vector%20Demo%20by%20Destop%20(POM%20'99)&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-vector-demo-by-destop-pom-99",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
@@ -30640,29 +29720,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "VRMl2vtx Demo",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Wireframe_3D_Model_by_Camille_Kleinman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "description": {
-      "es": "Demostración gráfica en tiempo real (\"VRMl2vtx Demo\") creada por Comunidad N64 Public Domain (1999), preservado en la colección pública de Dextrose/N64, enfocada en rotaciones 3D, sombreado de partículas o transformaciones geométricas continuas en N64. Estimula: percepción visoespacial de volúmenes, atención visual sosegada y relajación perceptiva. Enfoque cognitivo: regulación emocional. Sesión recomendada: 10 min. Puntuación cognitiva: 83/100.",
-      "en": "VRMl2vtx Demo is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 10 minutes. Cognitive score: 83/100.",
-      "fr": "VRMl2vtx Demo est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 10 minutes. Score cognitif : 83/100.",
-      "de": "VRMl2vtx Demo ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 83/100.",
-      "pt": "VRMl2vtx Demo é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 10 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "VRMl2vtx Demo — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 10 минут. Когнитивный балл: 83/100.",
-      "zh": "VRMl2vtx Demo 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 10 分钟。认知评分：83/100。",
-      "ja": "VRMl2vtx Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：83/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FVRMl2vtx%2520Demo%2520(PD).z64&name=VRMl2vtx%20Demo&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-vrml2vtx-demo",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Vulkan/Metal Breakout",
     "image": "https://ifilex.github.io/WineBOX-Store/box/breakout.jpg",
     "description": {
@@ -30951,75 +30008,6 @@ window.appData = [
     },
     "category": "apps",
     "link": "https://ifilex.github.io/WineBOX-Store/edge.html"
-  },
-  {
-    "name": "Wet Dreams Can Beta Demo by Immortal (POM '99)",
-    "image": "https://n64squid.com/wp-content/uploads/2024/05/wet-dreams-1-2.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Wet Dreams Can Beta Demo\") programada por Immortal (1999), presentado en la competencia Presence of Mind '99, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Wet Dreams Can Beta Demo by Immortal (POM '99) is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Wet Dreams Can Beta Demo by Immortal (POM '99) est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Wet Dreams Can Beta Demo by Immortal (POM '99) ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Wet Dreams Can Beta Demo by Immortal (POM '99) é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Wet Dreams Can Beta Demo by Immortal (POM '99) — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Wet Dreams Can Beta Demo by Immortal (POM '99) 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Wet Dreams Can Beta Demo by Immortal (POM '99) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FWet%2520Dreams%2520Can%2520Beta%2520Demo%2520by%2520Immortal%2520(POM%2520'99)%2520(PD).z64&name=Wet%20Dreams%20Can%20Beta%20Demo%20by%20Immortal%20(POM%20'99)&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-wet-dreams-can-beta-demo-by-immortal-pom-99",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Wet Dreams Madeiragames Demo by Immortal (POM '99)",
-    "image": "https://n64squid.com/wp-content/uploads/2024/05/wet-dreams-1-2.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Wet Dreams Madeiragames Demo\") programada por Immortal (1999), presentado en la competencia Presence of Mind '99, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Wet Dreams Madeiragames Demo by Immortal (POM '99) is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Wet Dreams Madeiragames Demo by Immortal (POM '99) est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Wet Dreams Madeiragames Demo by Immortal (POM '99) ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Wet Dreams Madeiragames Demo by Immortal (POM '99) é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Wet Dreams Madeiragames Demo by Immortal (POM '99) — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Wet Dreams Madeiragames Demo by Immortal (POM '99) 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Wet Dreams Madeiragames Demo by Immortal (POM '99) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FWet%2520Dreams%2520Madeiragames%2520Demo%2520by%2520Immortal%2520(POM%2520'99)%2520(PD).z64&name=Wet%20Dreams%20Madeiragames%20Demo%20by%20Immortal%20(POM%20'99)&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-wet-dreams-madeiragames-demo-by-immortal-pom-99",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Wet Dreams Main Demo by Immortal (POM '99)",
-    "image": "https://n64squid.com/wp-content/uploads/2024/05/wet-dreams-1-2.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Wet Dreams Main Demo\") programada por Immortal (1999), presentado en la competencia Presence of Mind '99, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Wet Dreams Main Demo by Immortal (POM '99) is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Wet Dreams Main Demo by Immortal (POM '99) est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Wet Dreams Main Demo by Immortal (POM '99) ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Wet Dreams Main Demo by Immortal (POM '99) é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Wet Dreams Main Demo by Immortal (POM '99) — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Wet Dreams Main Demo by Immortal (POM '99) 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Wet Dreams Main Demo by Immortal (POM '99) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FWet%2520Dreams%2520Main%2520Demo%2520by%2520Immortal%2520(POM%2520'99)%2520(PD).z64&name=Wet%20Dreams%20Main%20Demo%20by%20Immortal%20(POM%20'99)&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-wet-dreams-main-demo-by-immortal-pom-99",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
   },
   {
     "name": "Wet Dreams Readme by Immortal (POM '99)",
@@ -31862,29 +30850,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/xox.html"
   },
   {
-    "name": "XtraLife Dextrose Demo by RedboX",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Wireframe_3D_Model_by_Camille_Kleinman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"XtraLife Dextrose Demo\") programada por RedboX (1999), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "XtraLife Dextrose Demo by RedboX is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "XtraLife Dextrose Demo by RedboX est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "XtraLife Dextrose Demo by RedboX ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "XtraLife Dextrose Demo by RedboX é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "XtraLife Dextrose Demo by RedboX — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "XtraLife Dextrose Demo by RedboX 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "XtraLife Dextrose Demo by RedboX は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FXtraLife%2520Dextrose%2520Demo%2520by%2520RedboX%2520(PD).z64&name=XtraLife%20Dextrose%20Demo%20by%20RedboX&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-xtralife-dextrose-demo-by-redbox",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Xump2",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sega-Genesis-Mod2-Set.jpg/960px-Sega-Genesis-Mod2-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -31904,29 +30869,6 @@ window.appData = [
     "retroClient": true,
     "score": 89,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Y2K Demo by WT_Riker",
-    "image": "https://content.pouet.net/files/screenshots/00030/00030679.jpg",
-    "description": {
-      "es": "Intro y demo clásica de la escena open-source de Nintendo 64 (\"Y2K Demo\") programada por WT_Riker (2000), preservado en la colección pública de Dextrose/N64, con gráficos bitmap, efectos 3D tempranos y marquesina de texto interactivo. Estimula: seguimiento visual sostenido, lectura continua sin sobrecarga y regulación emocional con estética retro. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 82/100.",
-      "en": "Y2K Demo by WT_Riker is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 82/100.",
-      "fr": "Y2K Demo by WT_Riker est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 82/100.",
-      "de": "Y2K Demo by WT_Riker ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Y2K Demo by WT_Riker é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Y2K Demo by WT_Riker — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 82/100.",
-      "zh": "Y2K Demo by WT_Riker 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：82/100。",
-      "ja": "Y2K Demo by WT_Riker は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
-    },
-    "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FY2K%2520Demo%2520by%2520WT_Riker%2520(PD).z64&name=Y2K%20Demo%20by%20WT_Riker&platform=N64&hideTouch=1",
-    "gameId": "n64-pd-y2k-demo-by-wt-riker",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
