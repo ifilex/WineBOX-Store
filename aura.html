@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0a0f" />
+    <title>Aura - Tu Acompañante Terapéutico</title>
+
+    <script>
+      // Mensaje de diagnóstico si falta la carpeta assets.
+      window.__auraLoadError = function () {
+        var root = document.getElementById('root');
+        if (!root || root.childElementCount > 0) return;
+        root.innerHTML = '<div style="font-family:Segoe UI,Arial,sans-serif;color:#eee;background:#0a0a0f;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center">' +
+          '<div><h1 style="color:#00b7c3">Aura no pudo cargarse</h1>' +
+          '<p>No se encontró la carpeta <strong>assets</strong> junto a <strong>aura.html</strong>.</p>' +
+          '<p style="color:#888">Copia la carpeta assets completa para usar Aura sin conexión.</p></div></div>';
+      };
+
+      // Sincroniza el idioma elegido en la configuración de WineBOX (si existe).
+      try {
+        var saved = JSON.parse(localStorage.getItem('wineboxSettings') || 'null');
+        if (saved && saved.language) document.documentElement.lang = saved.language;
+      } catch (e) { /* localStorage no disponible: se mantiene el idioma por defecto */ }
+    </script>
+
+    <!-- Rutas relativas y script clásico con defer: permiten ejecutar Aura sin
+         conexión e incluso abriendo aura.html directamente (file://). Los
+         módulos ES no cargan desde file:// por la política CORS del navegador. -->
+    <script defer src="assets/index-jAaQKi6P.js" onerror="window.__auraLoadError()"></script>
+    <link rel="stylesheet" href="assets/index-Cy_VAyL1.css" />
+  </head>
+  <body>
+    <div id="root">
+      <noscript>Activa JavaScript para usar Aura.</noscript>
+    </div>
+  </body>
+</html>
