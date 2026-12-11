@@ -1,0 +1,282 @@
+ El volumen de la unidad C es WINDOWS
+ El n£mero de serie del volumen es: FA23-B59F
+
+ Directorio de C:\Users\mrwad\OneDrive\Documentos\WineBOX-Store\assets
+
+10/12/2026  00:44    <DIR>          .
+10/12/2026  00:44    <DIR>          ..
+15/03/2026  14:09        12.757.906 Adreno_805_adpkg.zip
+15/03/2026  14:09        13.082.749 Adreno_819.2_adpkg.zip
+15/03/2026  14:09           558.954 arm64ec_input_dlls.tzst
+15/03/2026  14:09             1.216 box64_env_vars.json
+05/12/2026  01:04    <DIR>          box86_64
+15/03/2026  14:09               949 box86_env_vars.json
+15/03/2026  14:09            20.078 common_dlls.json
+15/03/2026  14:09        41.560.575 container_pattern_common.tzst
+15/03/2026  14:09         9.932.192 container_pattern_gamenative.tzst
+05/12/2026  01:04    <DIR>          dxwrapper
+15/03/2026  14:09        84.503.365 extras.tzst
+05/12/2026  01:04    <DIR>          fexcore
+15/03/2026  14:09             1.570 fexcore_env_vars.json
+19/10/2026  22:14                 2 file_id.diz
+15/03/2026  14:09            19.642 gpu_cards.json
+05/12/2026  01:04    <DIR>          graphics_driver
+10/08/2026  00:13           361.282 index-CBT_nKPg.js
+19/10/2026  22:14             6.617 index-Cy_VAyL1.css
+10/08/2026  00:13            60.155 index-DX_4RMRj.css
+19/10/2026  22:14           970.908 index-jAaQKi6P.js
+05/12/2026  01:04    <DIR>          inputcontrols
+10/12/2026  00:44                 0 list.txt
+15/03/2026  14:09        10.309.411 proton-9.0-arm64ec_container_pattern.tzst
+15/03/2026  14:09         8.698.674 proton-9.0-x86_64_container_pattern.tzst
+15/03/2026  14:09            76.211 pulseaudio-gamenative.tzst
+15/03/2026  14:09            17.041 redirect.tzst
+15/03/2026  14:09        13.253.104 SD8Elite_2-842.6.zip
+15/03/2026  14:09        16.559.176 SD8Elite_800.35.zip
+15/03/2026  14:09        15.935.994 SD8Elite_800.51.zip
+10/12/2026  00:35                14 shell.bat
+05/12/2026  01:04    <DIR>          steaminput
+05/12/2026  01:04    <DIR>          steampipe
+15/03/2026  14:09             5.106 steam_regions.json
+05/12/2026  01:04    <DIR>          wincomponents
+15/03/2026  14:09             4.910 wine_debug_channels.json
+15/03/2026  14:09             2.292 wine_startmenu.json
+05/12/2026  01:04    <DIR>          wowbox64
+15/03/2026  14:09           415.584 x86_64_input_dlls.tzst
+              29 archivos    229.115.677 bytes
+
+ Directorio de C:\Users\mrwad\OneDrive\Documentos\WineBOX-Store\assets\box86_64
+
+05/12/2026  01:04    <DIR>          .
+05/12/2026  01:04    <DIR>          ..
+15/03/2026  14:09         2.961.195 box64-0.3.2-bionic.tzst
+15/03/2026  14:09         4.008.431 box64-0.3.4.tzst
+15/03/2026  14:09         3.123.675 box64-0.3.6-bionic.tzst
+15/03/2026  14:09         4.591.893 box64-0.3.6.tzst
+15/03/2026  14:09         2.971.992 box64-0.3.7-bionic.tzst
+15/03/2026  14:09         3.646.823 box64-0.3.8-bionic.tzst
+15/03/2026  14:09         4.234.635 box64-0.3.8.tzst
+15/03/2026  14:09         4.179.699 box64-0.4.0-bionic.tzst
+15/03/2026  14:09             1.226 default.box64rc
+15/03/2026  14:09             1.260 lightsteam.box64rc
+05/12/2026  01:04    <DIR>          rcfiles
+15/03/2026  14:09             1.289 ultralightsteam.box64rc
+              11 archivos     29.722.118 bytes
+
+ Directorio de C:\Users\mrwad\OneDrive\Documentos\WineBOX-Store\assets\box86_64\rcfiles
+
+05/12/2026  01:04    <DIR>          .
+05/12/2026  01:04    <DIR>          ..
+15/03/2026  14:09               712 box86_64rc-1.rcp
+               1 archivos            712 bytes
+
+ Directorio de C:\Users\mrwad\OneDrive\Documentos\WineBOX-Store\assets\dxwrapper
+
+05/12/2026  01:04    <DIR>          .
+05/12/2026  01:04    <DIR>          ..
+05/12/2026  01:04    <DIR>          cnc-ddraw-6.6
+15/03/2026  14:09         1.128.672 d8vk-1.0.tzst
+15/03/2026  14:09         6.724.726 dxvk-1.10.1.tzst
+15/03/2026  14:09         7.544.894 dxvk-1.10.3.tzst
+15/03/2026  14:09         3.696.389 dxvk-1.10.9-sarek.tzst
+15/03/2026  14:09         3.645.431 dxvk-1.11.1-sarek.tzst
+15/03/2026  14:09         3.338.221 dxvk-1.9.2.tzst
+15/03/2026  14:09         9.131.308 dxvk-2.4.1-gplasync.tzst
+15/03/2026  14:09         9.121.924 dxvk-2.4.1.tzst
+15/03/2026  14:09         4.740.600 dxvk-2.6.1-gplasync.tzst
+15/03/2026  14:09         4.768.366 dxvk-2.7.1.tzst
+15/03/2026  14:09        10.075.341 dxvk-async-1.10.3.tzst
+15/03/2026  14:09         2.140.490 vkd3d-2.12.tzst
+15/03/2026  14:09         2.134.905 vkd3d-2.13.tzst
+15/03/2026  14:09         2.352.920 vkd3d-2.14.1.tzst
+15/03/2026  14:09         1.805.143 vkd3d-2.6.tzst
+15/03/2026  14:09         3.978.975 vkd3d-3.0b.tzst
+              16 archivos     76.328.305 bytes
+
+ Directorio de C:\Users\mrwad\OneDrive\Documentos\WineBOX-Store\assets\dxwrapper\cnc-ddraw-6.6
+
+05/12/2026  01:04    <DIR>          .
+05/12/2026  01:04    <DIR>          ..
+15/03/2026  14:09            21.342 ddraw.ini
+15/03/2026  14:09           166.133 ddraw.tzst
+05/12/2026  01:04    <DIR>          Shaders
+               2 archivos        187.475 bytes
+
+ Directorio de C:\Users\mrwad\OneDrive\Documentos\WineBOX-Store\assets\dxwrapper\cnc-ddraw-6.6\Shaders
+
+05/12/2026  01:04    <DIR>          .
+05/12/2026  01:04    <DIR>          ..
+05/12/2026  01:04    <DIR>          interpolation
+15/03/2026  14:09             1.654 nearest-neighbor.glsl
+               1 archivos          1.654 bytes
+
+ Directorio de C:\Users\mrwad\OneDrive\Documentos\WineBOX-Store\assets\dxwrapper\cnc-ddraw-6.6\Shaders\interpolation
+
+05/12/2026  01:04    <DIR>          .
+05/12/2026  01:04    <DIR>          ..
+15/03/2026  14:09             1.654 bilinear.glsl
+15/03/2026  14:09             4.478 catmull-rom-bilinear.glsl
+15/03/2026  14:09            11.177 fsr.glsl
+15/03/2026  14:09             4.613 fsr.glsl.pass1
+15/03/2026  14:09             6.569 jinc2-dedither.glsl
+15/03/2026  14:09             6.760 lanczos2-sharp.glsl
+               6 archivos         35.251 bytes
+
+ Directorio de C:\Users\mrwad\OneDrive\Documentos\WineBOX-Store\assets\fexcore
+
+05/12/2026  01:04    <DIR>          .
+05/12/2026  01:04    <DIR>          ..
+15/03/2026  14:09         1.467.636 fexcore-2507.tzst
+15/03/2026  14:09         3.143.123 fexcore-2508.tzst
+15/03/2026  14:09         3.444.135 fexcore-2511.tzst
+15/03/2026  14:09         3.468.615 fexcore-2512.tzst
+15/03/2026  14:09         3.483.343 fexcore-2601.tzst
+15/03/2026  14:09         1.532.911 fexcore-2603.tzst
+               6 archivos     16.539.763 bytes
+
+ Directorio de C:\Users\mrwad\OneDrive\Documentos\WineBOX-Store\assets\graphics_driver
+
+05/12/2026  01:04    <DIR>          .
+05/12/2026  01:04    <DIR>          ..
+15/03/2026  14:09         2.593.869 adrenotools-turnip25.1.0.tzst
+15/03/2026  14:09         3.137.612 adrenotools-turnip25.3.0_R11.tzst
+15/03/2026  14:09         2.394.849 adrenotools-turnip25.3.0_R3_Auto.tzst
+15/03/2026  14:09         2.392.378 adrenotools-turnip25.3.0_R3_Gmem.tzst
+15/03/2026  14:09         2.402.808 adrenotools-turnip25.3.0_R6_Gmem.tzst
+15/03/2026  14:09         3.211.505 adrenotools-turnip26.0.0_R4.tzst
+15/03/2026  14:09         2.618.849 adrenotools-turnip26.0.0_R8.tzst
+15/03/2026  14:09         2.529.392 adrenotools-Turnip_Gen8_V25.tzst
+15/03/2026  14:09        16.492.574 adrenotools-v762.tzst
+15/03/2026  14:09        12.237.321 adrenotools-v805.tzst
+15/03/2026  14:09        21.229.475 extra_libs.tzst
+15/03/2026  14:09         3.103.336 libvulkan_wrapper.tar.xz
+15/03/2026  14:09         1.656.806 turnip-24.1.0.tzst
+15/03/2026  14:09         1.923.236 turnip-25.0.0.tzst
+15/03/2026  14:09         1.948.462 turnip-25.1.0.tzst
+15/03/2026  14:09         2.184.899 turnip-25.2.0.tzst
+15/03/2026  14:09         2.221.157 turnip-25.3.0.tzst
+15/03/2026  14:09         3.324.475 virgl-23.1.9.tzst
+15/03/2026  14:09           115.516 vortek-2.0.tzst
+15/03/2026  14:09           120.123 vortek-2.1.tzst
+15/03/2026  14:09         2.365.265 wrapper-leegao.tzst
+15/03/2026  14:09         5.725.821 wrapper-legacy.tzst
+15/03/2026  14:09         5.435.191 wrapper-v2.tzst
+15/03/2026  14:09         3.815.106 wrapper.tzst
+15/03/2026  14:09         3.701.982 zink-22.2.5.tzst
+15/03/2026  14:09         8.170.693 zink_dlls.tzst
+              26 archivos    117.052.700 bytes
+
+ Directorio de C:\Users\mrwad\OneDrive\Documentos\WineBOX-Store\assets\inputcontrols
+
+05/12/2026  01:04    <DIR>          .
+05/12/2026  01:04    <DIR>          ..
+05/12/2026  01:04    <DIR>          icons
+05/12/2026  01:04    <DIR>          profiles
+               0 archivos              0 bytes
+
+ Directorio de C:\Users\mrwad\OneDrive\Documentos\WineBOX-Store\assets\inputcontrols\icons
+
+05/12/2026  01:04    <DIR>          .
+05/12/2026  01:04    <DIR>          ..
+15/03/2026  14:09             1.210 0.png
+15/03/2026  14:09               367 1.png
+15/03/2026  14:09               558 10.png
+15/03/2026  14:09               755 11.png
+15/03/2026  14:09               879 12.png
+15/03/2026  14:09               874 13.png
+15/03/2026  14:09               785 14.png
+15/03/2026  14:09               295 15.png
+15/03/2026  14:09               354 16.png
+15/03/2026  14:09            39.220 17.png
+15/03/2026  14:09            27.806 18.png
+15/03/2026  14:09            40.013 19.png
+15/03/2026  14:09               465 2.png
+15/03/2026  14:09            23.209 20.png
+15/03/2026  14:09            13.543 21.png
+15/03/2026  14:09            29.777 22.png
+15/03/2026  14:09            24.647 23.png
+15/03/2026  14:09            27.623 24.png
+15/03/2026  14:09            40.283 25.png
+15/03/2026  14:09            49.249 26.png
+15/03/2026  14:09            42.735 27.png
+15/03/2026  14:09            34.338 28.png
+15/03/2026  14:09            21.192 29.png
+15/03/2026  14:09               418 3.png
+15/03/2026  14:09            39.220 30.png
+15/03/2026  14:09            24.495 31.png
+15/03/2026  14:09            23.367 32.png
+15/03/2026  14:09            25.224 33.png
+15/03/2026  14:09            40.545 34.png
+15/03/2026  14:09            12.749 35.png
+15/03/2026  14:09            11.838 36.png
+15/03/2026  14:09             3.886 37.png
+15/03/2026  14:09             3.900 38.png
+15/03/2026  14:09             7.846 39.png
+15/03/2026  14:09               396 4.png
+15/03/2026  14:09               411 5.png
+15/03/2026  14:09             1.004 6.png
+15/03/2026  14:09               961 7.png
+15/03/2026  14:09               639 8.png
+15/03/2026  14:09               761 9.png
+              40 archivos        617.837 bytes
+
+ Directorio de C:\Users\mrwad\OneDrive\Documentos\WineBOX-Store\assets\inputcontrols\profiles
+
+05/12/2026  01:04    <DIR>          .
+05/12/2026  01:04    <DIR>          ..
+15/03/2026  14:09             4.153 controls-0.icp
+15/03/2026  14:09             2.979 controls-1.icp
+15/03/2026  14:09             2.351 controls-2.icp
+15/03/2026  14:09             2.872 controls-3.icp
+15/03/2026  14:09             2.986 controls-4.icp
+15/03/2026  14:09             4.096 controls-5.icp
+               6 archivos         19.437 bytes
+
+ Directorio de C:\Users\mrwad\OneDrive\Documentos\WineBOX-Store\assets\steaminput
+
+05/12/2026  01:04    <DIR>          .
+05/12/2026  01:04    <DIR>          ..
+15/03/2026  14:09            13.168 controller_xboxone_gamepad_fps.vdf
+15/03/2026  14:09            20.515 controller_xboxone_wasd.vdf
+15/03/2026  14:09            13.178 gamepad+mouse.vdf
+15/03/2026  14:09             8.708 gamepad_joystick.vdf
+               4 archivos         55.569 bytes
+
+ Directorio de C:\Users\mrwad\OneDrive\Documentos\WineBOX-Store\assets\steampipe
+
+05/12/2026  01:04    <DIR>          .
+05/12/2026  01:04    <DIR>          ..
+15/03/2026  14:09         5.888.936 steam_api.dll
+15/03/2026  14:09         7.305.128 steam_api64.dll
+               2 archivos     13.194.064 bytes
+
+ Directorio de C:\Users\mrwad\OneDrive\Documentos\WineBOX-Store\assets\wincomponents
+
+05/12/2026  01:04    <DIR>          .
+05/12/2026  01:04    <DIR>          ..
+15/03/2026  14:09           166.133 ddraw.tzst
+15/03/2026  14:09        31.207.067 direct3d.tzst
+15/03/2026  14:09           337.109 directmusic.tzst
+15/03/2026  14:09           429.728 directplay.tzst
+15/03/2026  14:09         2.209.278 directshow.tzst
+15/03/2026  14:09           434.853 directsound.tzst
+15/03/2026  14:09         8.170.693 opengl.tzst
+15/03/2026  14:09         1.038.731 vcrun2010.tzst
+15/03/2026  14:09             1.877 wincomponents.json
+15/03/2026  14:09         1.717.472 wmdecoder.tzst
+15/03/2026  14:09         2.329.991 xaudio.tzst
+              11 archivos     48.042.932 bytes
+
+ Directorio de C:\Users\mrwad\OneDrive\Documentos\WineBOX-Store\assets\wowbox64
+
+05/12/2026  01:04    <DIR>          .
+05/12/2026  01:04    <DIR>          ..
+15/03/2026  14:09         1.056.369 wowbox64-0.3.4.tzst
+15/03/2026  14:09                 0 wowbox64-0.3.6.tzst
+15/03/2026  14:09         1.031.045 wowbox64-0.3.7.tzst
+15/03/2026  14:09         1.194.148 wowbox64-0.4.0.tzst
+               4 archivos      3.281.562 bytes
+
+     Total de archivos en la lista:
+             165 archivos    534.195.056 bytes
+              47 dirs  58.132.381.696 bytes libres
