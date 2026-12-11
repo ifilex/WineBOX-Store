@@ -13,7 +13,7 @@ window.appData = [
       "ja": "1Kfrog は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2F1kfrog.nes&name=1Kfrog&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2F1kfrog.nes",
     "gameId": "nes-1kfrog",
     "platform": "NES",
     "retroClient": true,
@@ -36,7 +36,7 @@ window.appData = [
       "ja": "3In1 Playpower は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2F3in1_playpower.nes&name=3In1%20Playpower&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2F3in1_playpower.nes",
     "gameId": "nes-3in1-playpower",
     "platform": "NES",
     "retroClient": true,
@@ -59,7 +59,7 @@ window.appData = [
       "ja": "3In12Ppak は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2F3in12ppak.nes&name=3In12Ppak&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2F3in12ppak.nes",
     "gameId": "nes-3in12ppak",
     "platform": "NES",
     "retroClient": true,
@@ -132,7 +132,7 @@ window.appData = [
     },
     "category": "rts",
     "link": "https://ifilex.github.io/WineBOX-Store/webapps/war/index.html"
-  }, 
+  },
   {
     "name": "31In1Realgame Multicart",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -147,7 +147,7 @@ window.appData = [
       "ja": "31In1Realgame Multicart は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2F31in1realgame-multicart.nes&name=31In1Realgame%20Multicart&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2F31in1realgame-multicart.nes",
     "gameId": "nes-31in1realgame-multicart",
     "platform": "NES",
     "retroClient": true,
@@ -170,7 +170,7 @@ window.appData = [
       "ja": "99 Demo は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2F99%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=99%20Demo&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2F99%2520Demo%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-99-demo",
     "platform": "GBC",
     "retroClient": true,
@@ -210,7 +210,7 @@ window.appData = [
       "ja": "1080 Snowboarding Intro by Soncrap は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：84/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2F1080%2520Snowboarding%2520Intro%2520by%2520Soncrap%2520(PD).z64&name=1080%20Snowboarding%20Intro%20by%20Soncrap&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2F1080%2520Snowboarding%2520Intro%2520by%2520Soncrap%2520(PD).z64",
     "gameId": "n64-pd-1080-snowboarding-intro-by-soncrap",
     "platform": "N64",
     "retroClient": true,
@@ -233,7 +233,7 @@ window.appData = [
       "ja": "2048 は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2F2048.nes&name=2048&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2F2048.nes",
     "gameId": "nes-2048",
     "platform": "NES",
     "retroClient": true,
@@ -256,7 +256,7 @@ window.appData = [
       "ja": "2048 64 は Nintendo 64 のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2F2048-64.z64&name=2048%2064&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2F2048-64.z64",
     "gameId": "n64-2048-64",
     "platform": "N64",
     "retroClient": true,
@@ -279,7 +279,7 @@ window.appData = [
       "ja": "A Small Journey は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fasj-1.0%2Fasj-1.0.zip&name=A%20Small%20Journey&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fasj-1.0%2Fasj-1.0.zip",
     "gameId": "psx-ia-a-small-journey",
     "platform": "PSX",
     "retroClient": true,
@@ -302,7 +302,7 @@ window.appData = [
       "ja": "A53Games は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fa53games.nes&name=A53Games&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fa53games.nes",
     "gameId": "nes-a53games",
     "platform": "NES",
     "retroClient": true,
@@ -325,7 +325,7 @@ window.appData = [
       "ja": "A53Games Mgc2012 4Mbit は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fa53games_MGC2012_4Mbit.nes&name=A53Games%20Mgc2012%204Mbit&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fa53games_MGC2012_4Mbit.nes",
     "gameId": "nes-a53games-mgc2012-4mbit",
     "platform": "NES",
     "retroClient": true,
@@ -348,7 +348,7 @@ window.appData = [
       "ja": "Abbaye Des Morts は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FAbbaye%2520des%2520morts.nes&name=Abbaye%20Des%20Morts&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FAbbaye%2520des%2520morts.nes",
     "gameId": "nes-abbaye-des-morts",
     "platform": "NES",
     "retroClient": true,
@@ -403,7 +403,7 @@ window.appData = [
       "ja": "Absolute Crap #2 by Lem は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FAbsolute%2520Crap%2520%25232%2520by%2520Lem%2520(PD).z64&name=Absolute%20Crap%20%232%20by%20Lem&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FAbsolute%2520Crap%2520%25232%2520by%2520Lem%2520(PD).z64",
     "gameId": "n64-pd-absolute-crap-2-by-lem",
     "platform": "N64",
     "retroClient": true,
@@ -426,7 +426,7 @@ window.appData = [
       "ja": "Absolute Crap Intro #1 by Kid Stardust は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FAbsolute%2520Crap%2520Intro%2520%25231%2520by%2520Kid%2520Stardust%2520(PD).z64&name=Absolute%20Crap%20Intro%20%231%20by%20Kid%20Stardust&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FAbsolute%2520Crap%2520Intro%2520%25231%2520by%2520Kid%2520Stardust%2520(PD).z64",
     "gameId": "n64-pd-absolute-crap-intro-1-by-kid-stardust",
     "platform": "N64",
     "retroClient": true,
@@ -465,7 +465,7 @@ window.appData = [
       "ja": "Abyss Less Is More Demo は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAbyss%2520-%2520Less%2520is%2520More%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=Abyss%20Less%20Is%20More%20Demo&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAbyss%2520-%2520Less%2520is%2520More%2520Demo%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-abyss-less-is-more-demo",
     "platform": "GBC",
     "retroClient": true,
@@ -488,7 +488,7 @@ window.appData = [
       "ja": "Abyssal Infants は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fabyssal_infants_psx%2Fabyssal_infants_psx.zip&name=Abyssal%20Infants&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fabyssal_infants_psx%2Fabyssal_infants_psx.zip",
     "gameId": "psx-ia-abyssal-infants",
     "platform": "PSX",
     "retroClient": true,
@@ -527,7 +527,7 @@ window.appData = [
       "ja": "Adventure V0.3 は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAdventure%2520V0.3%2520(PD).gb&name=Adventure%20V0.3&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAdventure%2520V0.3%2520(PD).gb",
     "gameId": "gb-adventure-v0-3",
     "platform": "GB",
     "retroClient": true,
@@ -550,7 +550,7 @@ window.appData = [
       "ja": "Agb は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fagb.gba&name=Agb&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fagb.gba",
     "gameId": "gba-agb",
     "platform": "GBA",
     "retroClient": true,
@@ -573,7 +573,7 @@ window.appData = [
       "ja": "Agb Rogue は GBA のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FAGB_Rogue.gba&name=Agb%20Rogue&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FAGB_Rogue.gba",
     "gameId": "gba-agb-rogue",
     "platform": "GBA",
     "retroClient": true,
@@ -596,7 +596,7 @@ window.appData = [
       "ja": "Agentq は GBA のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fagentq.gba&name=Agentq&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fagentq.gba",
     "gameId": "gba-agentq",
     "platform": "GBA",
     "retroClient": true,
@@ -619,7 +619,7 @@ window.appData = [
       "ja": "Ago Realtime Demo は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAGO%2520Realtime%2520Demo%2520(LCP2000)%2520(PD)%2520%255BC%255D.gbc&name=Ago%20Realtime%20Demo&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAGO%2520Realtime%2520Demo%2520(LCP2000)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-ago-realtime-demo",
     "platform": "GBC",
     "retroClient": true,
@@ -642,7 +642,7 @@ window.appData = [
       "ja": "Ahawk は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fahawk.gba&name=Ahawk&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fahawk.gba",
     "gameId": "gba-ahawk",
     "platform": "GBA",
     "retroClient": true,
@@ -665,7 +665,7 @@ window.appData = [
       "ja": "Ahawk は Super Nintendo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FAHAWK.SMC&name=Ahawk&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FAHAWK.SMC",
     "gameId": "snes-ahawk",
     "platform": "SNES",
     "retroClient": true,
@@ -705,7 +705,7 @@ window.appData = [
       "ja": "Air Pocket Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAIR%2520Pocket%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=Air%20Pocket%20Demo&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAIR%2520Pocket%2520Demo%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-air-pocket-demo",
     "platform": "GBC",
     "retroClient": true,
@@ -728,7 +728,7 @@ window.appData = [
       "ja": "Air Pocket Sound は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAIR%2520Pocket%2520Sound%2520(PD)%2520%255BC%255D.gbc&name=Air%20Pocket%20Sound&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAIR%2520Pocket%2520Sound%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-air-pocket-sound",
     "platform": "GBC",
     "retroClient": true,
@@ -751,7 +751,7 @@ window.appData = [
       "ja": "Airport は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fairport-v-0.1%2FAirport%2520v0.1.zip&name=Airport&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fairport-v-0.1%2FAirport%2520v0.1.zip",
     "gameId": "psx-ia-airport",
     "platform": "PSX",
     "retroClient": true,
@@ -774,7 +774,7 @@ window.appData = [
       "ja": "Airwolf は Super Nintendo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FAIRWOLF.SMC&name=Airwolf&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FAIRWOLF.SMC",
     "gameId": "snes-airwolf",
     "platform": "SNES",
     "retroClient": true,
@@ -797,7 +797,7 @@ window.appData = [
       "ja": "Akademia Pana Kleksa は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAkademia%2520Pana%2520Kleksa%2520by%2520Jan%2520Brzechwa%2520(Polish)%2520(PD)%2520%255BC%255D.gb&name=Akademia%20Pana%20Kleksa&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAkademia%2520Pana%2520Kleksa%2520by%2520Jan%2520Brzechwa%2520(Polish)%2520(PD)%2520%255BC%255D.gb",
     "gameId": "gb-akademia-pana-kleksa",
     "platform": "GBC",
     "retroClient": true,
@@ -820,7 +820,7 @@ window.appData = [
       "ja": "Akino Hitoshi Demo は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAkino%2520Hitoshi%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=Akino%20Hitoshi%20Demo&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAkino%2520Hitoshi%2520Demo%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-akino-hitoshi-demo",
     "platform": "GBC",
     "retroClient": true,
@@ -843,7 +843,7 @@ window.appData = [
       "ja": "Akiretris/PSX は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fakiretris_psx_demo1%2Fakiretris_psx_demo1.zip&name=Akiretris%2FPSX&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fakiretris_psx_demo1%2Fakiretris_psx_demo1.zip",
     "gameId": "psx-ia-akiretris-psx",
     "platform": "PSX",
     "retroClient": true,
@@ -866,7 +866,7 @@ window.appData = [
       "ja": "Aladdin は GBA のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Faladdin.gba&name=Aladdin&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Faladdin.gba",
     "gameId": "gba-aladdin",
     "platform": "GBA",
     "retroClient": true,
@@ -905,7 +905,7 @@ window.appData = [
       "ja": "Alien Planet [A1] は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAlien%2520Planet%2520(PD)%2520%255BC%255D%255Ba1%255D.gbc&name=Alien%20Planet%20%5BA1%5D&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAlien%2520Planet%2520(PD)%2520%255BC%255D%255Ba1%255D.gbc",
     "gameId": "gb-alien-planet-a1",
     "platform": "GBC",
     "retroClient": true,
@@ -944,7 +944,7 @@ window.appData = [
       "ja": "Alienstyle Intro by Renderman は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FAlienstyle%2520Intro%2520by%2520Renderman%2520(PD).z64&name=Alienstyle%20Intro%20by%20Renderman&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FAlienstyle%2520Intro%2520by%2520Renderman%2520(PD).z64",
     "gameId": "n64-pd-alienstyle-intro-by-renderman",
     "platform": "N64",
     "retroClient": true,
@@ -967,7 +967,7 @@ window.appData = [
       "ja": "Aliensun は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Faliensun.z64&name=Aliensun&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Faliensun.z64",
     "gameId": "n64-aliensun",
     "platform": "N64",
     "retroClient": true,
@@ -990,7 +990,7 @@ window.appData = [
       "ja": "All7 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAll7%2520(PD)%2520%255BC%255D.gbc&name=All7&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAll7%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-all7",
     "platform": "GBC",
     "retroClient": true,
@@ -1013,7 +1013,7 @@ window.appData = [
       "ja": "Alleycat 64 by Dosin (POM '99) は Nintendo 64 のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FAlleycat%252064%2520by%2520Dosin%2520(POM%2520'99)%2520(PD).z64&name=Alleycat%2064%20by%20Dosin%20(POM%20'99)&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FAlleycat%252064%2520by%2520Dosin%2520(POM%2520'99)%2520(PD).z64",
     "gameId": "n64-pd-alleycat-64-by-dosin-pom-99",
     "platform": "N64",
     "retroClient": true,
@@ -1036,7 +1036,7 @@ window.appData = [
       "ja": "Alpha Wing は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAlpha%2520Wing%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Alpha%20Wing&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAlpha%2520Wing%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-alpha-wing",
     "platform": "GBC",
     "retroClient": true,
@@ -1059,7 +1059,7 @@ window.appData = [
       "ja": "Alter Ego は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FAlter_Ego.nes&name=Alter%20Ego&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FAlter_Ego.nes",
     "gameId": "nes-alter-ego",
     "platform": "NES",
     "retroClient": true,
@@ -1082,7 +1082,7 @@ window.appData = [
       "ja": "Ama Wars (Net Yaroze PSX) は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnet-yaroze-games-by-nick-ferguson%2Fama_SCEE-CUE-BIN.zip&name=Ama%20Wars%20(Net%20Yaroze%20PSX)&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnet-yaroze-games-by-nick-ferguson%2Fama_SCEE-CUE-BIN.zip",
     "gameId": "psx-ia-ama-wars-net-yaroze-psx",
     "platform": "PSX",
     "retroClient": true,
@@ -1105,7 +1105,7 @@ window.appData = [
       "ja": "Ama Wars Special (Net Yaroze PSX) は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnet-yaroze-games-by-nick-ferguson%2Faw_special_SCEE-CUE-BIN.zip&name=Ama%20Wars%20Special%20(Net%20Yaroze%20PSX)&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnet-yaroze-games-by-nick-ferguson%2Faw_special_SCEE-CUE-BIN.zip",
     "gameId": "psx-ia-ama-wars-special-net-yaroze-psx",
     "platform": "PSX",
     "retroClient": true,
@@ -1128,7 +1128,7 @@ window.appData = [
       "ja": "Ambushed は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FAmbushed.nes&name=Ambushed&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FAmbushed.nes",
     "gameId": "nes-ambushed",
     "platform": "NES",
     "retroClient": true,
@@ -1151,7 +1151,7 @@ window.appData = [
       "ja": "American Jesus は Game Boy のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAmerican%2520Jesus%2520(PD).gb&name=American%20Jesus&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAmerican%2520Jesus%2520(PD).gb",
     "gameId": "gb-american-jesus",
     "platform": "GB",
     "retroClient": true,
@@ -1174,7 +1174,7 @@ window.appData = [
       "ja": "Amingo'S Wild Journey (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAmingo's%2520Wild%2520Journey%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Amingo'S%20Wild%20Journey%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAmingo's%2520Wild%2520Journey%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-amingo-s-wild-journey-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -1229,7 +1229,7 @@ window.appData = [
       "ja": "Anim01 Demo by Acclaim & marshallh は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：83/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FAnim01%2520Demo%2520by%2520Acclaim%2520%2526%2520marshallh%2520(PD).z64&name=Anim01%20Demo%20by%20Acclaim%20%26%20marshallh&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FAnim01%2520Demo%2520by%2520Acclaim%2520%2526%2520marshallh%2520(PD).z64",
     "gameId": "n64-pd-anim01-demo-by-acclaim-marshallh",
     "platform": "N64",
     "retroClient": true,
@@ -1252,7 +1252,7 @@ window.appData = [
       "ja": "Animation Demo 1 は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAnimation%2520Demo%25201%2520(PD)%2520%255BC%255D.gbc&name=Animation%20Demo%201&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAnimation%2520Demo%25201%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-animation-demo-1",
     "platform": "GBC",
     "retroClient": true,
@@ -1275,7 +1275,7 @@ window.appData = [
       "ja": "Animation Demo 2 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAnimation%2520Demo%25202%2520(PD)%2520%255BC%255D.gbc&name=Animation%20Demo%202&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAnimation%2520Demo%25202%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-animation-demo-2",
     "platform": "GBC",
     "retroClient": true,
@@ -1298,7 +1298,7 @@ window.appData = [
       "ja": "Another World / Out of this World (rawpsx) は PlayStation のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Frawpsx_demo%2Frawpsx_demo.zip&name=Another%20World%20%2F%20Out%20of%20this%20World%20(rawpsx)&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Frawpsx_demo%2Frawpsx_demo.zip",
     "gameId": "psx-ia-another-world-out-of-this-world-rawpsx",
     "platform": "PSX",
     "retroClient": true,
@@ -1321,7 +1321,7 @@ window.appData = [
       "ja": "Ant Hill は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAnt%2520Hill%2520(Bung)%2520(PD).gb&name=Ant%20Hill&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAnt%2520Hill%2520(Bung)%2520(PD).gb",
     "gameId": "gb-ant-hill",
     "platform": "GB",
     "retroClient": true,
@@ -1344,7 +1344,7 @@ window.appData = [
       "ja": "Ant Hill [A1] は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAnt%2520Hill%2520(Bung)%2520(PD)%2520%255Ba1%255D.gb&name=Ant%20Hill%20%5BA1%5D&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAnt%2520Hill%2520(Bung)%2520(PD)%2520%255Ba1%255D.gb",
     "gameId": "gb-ant-hill-a1",
     "platform": "GB",
     "retroClient": true,
@@ -1367,7 +1367,7 @@ window.appData = [
       "ja": "Ant Soldiers (Demo) は Game Boy のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAnt%2520Soldiers%2520(Demo)%2520(PD).gb&name=Ant%20Soldiers%20(Demo)&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAnt%2520Soldiers%2520(Demo)%2520(PD).gb",
     "gameId": "gb-ant-soldiers-demo",
     "platform": "GB",
     "retroClient": true,
@@ -1390,7 +1390,7 @@ window.appData = [
       "ja": "Antygona は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAntygona%2520by%2520Sofokles%2520(PD)%255BC%255D.gbc&name=Antygona&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAntygona%2520by%2520Sofokles%2520(PD)%255BC%255D.gbc",
     "gameId": "gb-antygona",
     "platform": "GBC",
     "retroClient": true,
@@ -1413,7 +1413,7 @@ window.appData = [
       "ja": "Apa Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAPA%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=Apa%20Demo&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAPA%2520Demo%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-apa-demo",
     "platform": "GBC",
     "retroClient": true,
@@ -1436,7 +1436,7 @@ window.appData = [
       "ja": "Apa Demo 2 は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAPA%2520Demo%25202%2520(PD)%2520%255BC%255D.gbc&name=Apa%20Demo%202&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAPA%2520Demo%25202%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-apa-demo-2",
     "platform": "GBC",
     "retroClient": true,
@@ -1459,7 +1459,7 @@ window.appData = [
       "ja": "Apache は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FApache%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Apache&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FApache%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-apache",
     "platform": "GBC",
     "retroClient": true,
@@ -1482,7 +1482,7 @@ window.appData = [
       "ja": "Aplanet は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2Faplanet.gb&name=Aplanet&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2Faplanet.gb",
     "gameId": "gb-aplanet",
     "platform": "GB",
     "retroClient": true,
@@ -1553,7 +1553,7 @@ window.appData = [
       "ja": "Arkanoid は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FArkanoid%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Arkanoid&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FArkanoid%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-arkanoid",
     "platform": "GBC",
     "retroClient": true,
@@ -1592,7 +1592,7 @@ window.appData = [
       "ja": "Ascii Wars (V1.1) は Game Boy のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FASCII%2520Wars%2520(V1.1)%2520(PD).gb&name=Ascii%20Wars%20(V1.1)&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FASCII%2520Wars%2520(V1.1)%2520(PD).gb",
     "gameId": "gb-ascii-wars-v1-1",
     "platform": "GB",
     "retroClient": true,
@@ -1615,7 +1615,7 @@ window.appData = [
       "ja": "Asciiwar は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fasciiwar.smd&name=Asciiwar&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fasciiwar.smd",
     "gameId": "gen-asciiwar",
     "platform": "GEN",
     "retroClient": true,
@@ -1638,7 +1638,7 @@ window.appData = [
       "ja": "Ash Demo は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAsh%2520Demo%2520(PD).gb&name=Ash%20Demo&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAsh%2520Demo%2520(PD).gb",
     "gameId": "gb-ash-demo",
     "platform": "GB",
     "retroClient": true,
@@ -1661,7 +1661,7 @@ window.appData = [
       "ja": "Assimilate は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fassimilate.nes&name=Assimilate&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fassimilate.nes",
     "gameId": "nes-assimilate",
     "platform": "NES",
     "retroClient": true,
@@ -1684,7 +1684,7 @@ window.appData = [
       "ja": "Assimilate Full Dl は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fassimilate_full_dl.nes&name=Assimilate%20Full%20Dl&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fassimilate_full_dl.nes",
     "gameId": "nes-assimilate-full-dl",
     "platform": "NES",
     "retroClient": true,
@@ -1707,7 +1707,7 @@ window.appData = [
       "ja": "Asteroid は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fasteroid.gba&name=Asteroid&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fasteroid.gba",
     "gameId": "gba-asteroid",
     "platform": "GBA",
     "retroClient": true,
@@ -1730,7 +1730,7 @@ window.appData = [
       "ja": "Asteroid は Neo Geo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=fbneo&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FASTEROID.NGP&name=Asteroid&platform=NEO&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=neocd&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FASTEROID.NGP",
     "gameId": "neo-asteroid",
     "platform": "NEO",
     "retroClient": true,
@@ -1769,7 +1769,7 @@ window.appData = [
       "ja": "Astroid は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fastroid.nes&name=Astroid&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fastroid.nes",
     "gameId": "nes-astroid",
     "platform": "NES",
     "retroClient": true,
@@ -1792,7 +1792,7 @@ window.appData = [
       "ja": "Astroperdido は Sega Genesis のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fastroperdido.smd&name=Astroperdido&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fastroperdido.smd",
     "gameId": "gen-astroperdido",
     "platform": "GEN",
     "retroClient": true,
@@ -1815,7 +1815,7 @@ window.appData = [
       "ja": "Asukatti Slide Show は Game Boy のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAsukatti%2520Slide%2520Show%2520(PD).gb&name=Asukatti%20Slide%20Show&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAsukatti%2520Slide%2520Show%2520(PD).gb",
     "gameId": "gb-asukatti-slide-show",
     "platform": "GB",
     "retroClient": true,
@@ -1838,7 +1838,7 @@ window.appData = [
       "ja": "Atari 2600 Boxing は Game Boy のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAtari%25202600%2520Boxing%2520(PD).gb&name=Atari%202600%20Boxing&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAtari%25202600%2520Boxing%2520(PD).gb",
     "gameId": "gb-atari-2600-boxing",
     "platform": "GB",
     "retroClient": true,
@@ -1861,7 +1861,7 @@ window.appData = [
       "ja": "Atc Air Traffic Control Simulation は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FATC%2520-%2520Air%2520Traffic%2520Control%2520Simulation%2520(PD)%2520%255BC%255D.gbc&name=Atc%20Air%20Traffic%20Control%20Simulation&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FATC%2520-%2520Air%2520Traffic%2520Control%2520Simulation%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-atc-air-traffic-control-simulation",
     "platform": "GBC",
     "retroClient": true,
@@ -1884,7 +1884,7 @@ window.appData = [
       "ja": "Attax64 by Pookae (POM '99) は Nintendo 64 のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FAttax64%2520by%2520Pookae%2520(POM%2520'99)%2520(PD).z64&name=Attax64%20by%20Pookae%20(POM%20'99)&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FAttax64%2520by%2520Pookae%2520(POM%2520'99)%2520(PD).z64",
     "gameId": "n64-pd-attax64-by-pookae-pom-99",
     "platform": "N64",
     "retroClient": true,
@@ -1955,7 +1955,7 @@ window.appData = [
       "ja": "B Day は Nintendo 64 のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fb-day.v64&name=B%20Day&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fb-day.v64",
     "gameId": "n64-b-day",
     "platform": "N64",
     "retroClient": true,
@@ -1978,7 +1978,7 @@ window.appData = [
       "ja": "Babel Blox は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FBabel%2520Blox.nes&name=Babel%20Blox&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FBabel%2520Blox.nes",
     "gameId": "nes-babel-blox",
     "platform": "NES",
     "retroClient": true,
@@ -2001,7 +2001,7 @@ window.appData = [
       "ja": "Babelblox は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbabelblox.nes&name=Babelblox&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbabelblox.nes",
     "gameId": "nes-babelblox",
     "platform": "NES",
     "retroClient": true,
@@ -2024,7 +2024,7 @@ window.appData = [
       "ja": "Back To Earth 3D は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBack%2520to%2520Earth%25203D%2520(PD)%2520%255BC%255D.gbc&name=Back%20To%20Earth%203D&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBack%2520to%2520Earth%25203D%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-back-to-earth-3d",
     "platform": "GBC",
     "retroClient": true,
@@ -2047,7 +2047,7 @@ window.appData = [
       "ja": "Bad Apple 2 5 は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbad_apple_2_5.nes&name=Bad%20Apple%202%205&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbad_apple_2_5.nes",
     "gameId": "nes-bad-apple-2-5",
     "platform": "NES",
     "retroClient": true,
@@ -2070,7 +2070,7 @@ window.appData = [
       "ja": "Ball は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBall%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Ball&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBall%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-ball",
     "platform": "GBC",
     "retroClient": true,
@@ -2093,7 +2093,7 @@ window.appData = [
       "ja": "Ballbounce は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FBALLBOUNCE.NES&name=Ballbounce&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FBALLBOUNCE.NES",
     "gameId": "nes-ballbounce",
     "platform": "NES",
     "retroClient": true,
@@ -2116,7 +2116,7 @@ window.appData = [
       "ja": "Ballgame Dx Demo (Oxyd Clone) は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBallgame%2520DX%2520Demo%2520(Oxyd%2520clone)%2520(PD)%2520%255BC%255D.gbc&name=Ballgame%20Dx%20Demo%20(Oxyd%20Clone)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBallgame%2520DX%2520Demo%2520(Oxyd%2520clone)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-ballgame-dx-demo-oxyd-clone-626",
     "platform": "GBC",
     "retroClient": true,
@@ -2139,7 +2139,7 @@ window.appData = [
       "ja": "Ballgame Dx Demo (Oxyd Clone) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBallgame%2520DX%2520Demo%2520(Oxyd%2520clone)%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Ballgame%20Dx%20Demo%20(Oxyd%20Clone)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBallgame%2520DX%2520Demo%2520(Oxyd%2520clone)%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-ballgame-dx-demo-oxyd-clone",
     "platform": "GBC",
     "retroClient": true,
@@ -2162,7 +2162,7 @@ window.appData = [
       "ja": "Ballnflag は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fballnflag.nes&name=Ballnflag&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fballnflag.nes",
     "gameId": "nes-ballnflag",
     "platform": "NES",
     "retroClient": true,
@@ -2185,7 +2185,7 @@ window.appData = [
       "ja": "Balloon Balloon は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBalloon%2520Balloon%2520(PD)%2520%255BC%255D.gbc&name=Balloon%20Balloon&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBalloon%2520Balloon%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-balloon-balloon",
     "platform": "GBC",
     "retroClient": true,
@@ -2208,7 +2208,7 @@ window.appData = [
       "ja": "Balloon Man は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBalloon%2520Man%2520(PD).gb&name=Balloon%20Man&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBalloon%2520Man%2520(PD).gb",
     "gameId": "gb-balloon-man",
     "platform": "GB",
     "retroClient": true,
@@ -2231,7 +2231,7 @@ window.appData = [
       "ja": "Ballpark Title Screen は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBallpark%2520Title%2520Screen%2520(PD)%2520%255BC%255D.gbc&name=Ballpark%20Title%20Screen&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBallpark%2520Title%2520Screen%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-ballpark-title-screen",
     "platform": "GBC",
     "retroClient": true,
@@ -2254,7 +2254,7 @@ window.appData = [
       "ja": "Barbarian は Sega Genesis のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fbarbarian.smd&name=Barbarian&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fbarbarian.smd",
     "gameId": "gen-barbarian",
     "platform": "GEN",
     "retroClient": true,
@@ -2277,7 +2277,7 @@ window.appData = [
       "ja": "Bareknuckleprincesss は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fbareknuckleprincesss.smd&name=Bareknuckleprincesss&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fbareknuckleprincesss.smd",
     "gameId": "gen-bareknuckleprincesss",
     "platform": "GEN",
     "retroClient": true,
@@ -2349,7 +2349,7 @@ window.appData = [
       "ja": "Bb Eur は Nintendo 64 のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fbb-eur.v64&name=Bb%20Eur&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fbb-eur.v64",
     "gameId": "n64-bb-eur",
     "platform": "N64",
     "retroClient": true,
@@ -2372,7 +2372,7 @@ window.appData = [
       "ja": "Bbs Demo (Quang2000) は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBBS%2520Demo%2520(Quang2000)%2520(PD).gb&name=Bbs%20Demo%20(Quang2000)&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBBS%2520Demo%2520(Quang2000)%2520(PD).gb",
     "gameId": "gb-bbs-demo-quang2000",
     "platform": "GB",
     "retroClient": true,
@@ -2395,7 +2395,7 @@ window.appData = [
       "ja": "Bcw Final は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbcw_final.nes&name=Bcw%20Final&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbcw_final.nes",
     "gameId": "nes-bcw-final",
     "platform": "NES",
     "retroClient": true,
@@ -2418,7 +2418,7 @@ window.appData = [
       "ja": "Beach は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBeach%2520(PD)%2520%255BC%255D.gbc&name=Beach&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBeach%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-beach",
     "platform": "GBC",
     "retroClient": true,
@@ -2426,7 +2426,7 @@ window.appData = [
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
-  },  
+  },
   {
     "name": "Beats Of Rage",
     "image": "https://ifilex.github.io/WineBOX-Store/box/beatsofrage.gif",
@@ -2457,7 +2457,7 @@ window.appData = [
       "ja": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.0) は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBeauty%2520Girls%2520Volume%25201%2520(Anna%2520Kurnikova)%2520(V1.0)%2520(PD)%2520%255BC%255D.gbc&name=Beauty%20Girls%20Volume%201%20(Anna%20Kurnikova)%20(V1.0)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBeauty%2520Girls%2520Volume%25201%2520(Anna%2520Kurnikova)%2520(V1.0)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-beauty-girls-volume-1-anna-kurnikova-v1-0",
     "platform": "GBC",
     "retroClient": true,
@@ -2480,7 +2480,7 @@ window.appData = [
       "ja": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.01) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBeauty%2520Girls%2520Volume%25201%2520(Anna%2520Kurnikova)%2520(V1.01)%2520(PD)%2520%255BC%255D.gbc&name=Beauty%20Girls%20Volume%201%20(Anna%20Kurnikova)%20(V1.01)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBeauty%2520Girls%2520Volume%25201%2520(Anna%2520Kurnikova)%2520(V1.01)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-beauty-girls-volume-1-anna-kurnikova-v1-01",
     "platform": "GBC",
     "retroClient": true,
@@ -2503,7 +2503,7 @@ window.appData = [
       "ja": "Ben Hur は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBen%2520Hur%2520(Polish)%2520(PD)%2520%255BC%255D.gb&name=Ben%20Hur&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBen%2520Hur%2520(Polish)%2520(PD)%2520%255BC%255D.gb",
     "gameId": "gb-ben-hur",
     "platform": "GBC",
     "retroClient": true,
@@ -2558,7 +2558,7 @@ window.appData = [
       "ja": "Berlin 50 Levels Playable Preview は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBerlin%252050%2520Levels%2520Playable%2520Preview%2520(PD)%2520%255BC%255D.gbc&name=Berlin%2050%20Levels%20Playable%20Preview&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBerlin%252050%2520Levels%2520Playable%2520Preview%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-berlin-50-levels-playable-preview",
     "platform": "GBC",
     "retroClient": true,
@@ -2581,7 +2581,7 @@ window.appData = [
       "ja": "Berlin Hotball Paranoid Preview 1 は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBerlin-Hotball-Paranoid%2520Preview%25201%2520by%2520Aleksi%2520Eeben%2520(PD)%2520%255BC%255D.gbc&name=Berlin%20Hotball%20Paranoid%20Preview%201&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBerlin-Hotball-Paranoid%2520Preview%25201%2520by%2520Aleksi%2520Eeben%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-berlin-hotball-paranoid-preview-1",
     "platform": "GBC",
     "retroClient": true,
@@ -2604,7 +2604,7 @@ window.appData = [
       "ja": "Berlin Hotball Paranoid Preview 2 は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBerlin-Hotball-Paranoid%2520Preview%25202%2520by%2520Aleksi%2520Eeben%2520(PD)%2520%255BC%255D.gbc&name=Berlin%20Hotball%20Paranoid%20Preview%202&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBerlin-Hotball-Paranoid%2520Preview%25202%2520by%2520Aleksi%2520Eeben%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-berlin-hotball-paranoid-preview-2",
     "platform": "GBC",
     "retroClient": true,
@@ -2627,7 +2627,7 @@ window.appData = [
       "ja": "Berlin Hotball Paranoid Preview 3 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBerlin-Hotball-Paranoid%2520Preview%25203%2520by%2520Aleksi%2520Eeben%2520(PD)%2520%255BC%255D.gbc&name=Berlin%20Hotball%20Paranoid%20Preview%203&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBerlin-Hotball-Paranoid%2520Preview%25203%2520by%2520Aleksi%2520Eeben%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-berlin-hotball-paranoid-preview-3",
     "platform": "GBC",
     "retroClient": true,
@@ -2650,7 +2650,7 @@ window.appData = [
       "ja": "Berlin Hotball Paranoid Preview 4 は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBerlin-Hotball-Paranoid%2520Preview%25204%2520by%2520Aleksi%2520Eeben%2520(PD)%2520%255BC%255D.gbc&name=Berlin%20Hotball%20Paranoid%20Preview%204&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBerlin-Hotball-Paranoid%2520Preview%25204%2520by%2520Aleksi%2520Eeben%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-berlin-hotball-paranoid-preview-4",
     "platform": "GBC",
     "retroClient": true,
@@ -2673,7 +2673,7 @@ window.appData = [
       "ja": "Berlin Hotball Paranoid Preview 5 は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBerlin-Hotball-Paranoid%2520Preview%25205%2520by%2520Aleksi%2520Eeben%2520(PD)%2520%255BC%255D.gbc&name=Berlin%20Hotball%20Paranoid%20Preview%205&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBerlin-Hotball-Paranoid%2520Preview%25205%2520by%2520Aleksi%2520Eeben%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-berlin-hotball-paranoid-preview-5",
     "platform": "GBC",
     "retroClient": true,
@@ -2696,7 +2696,7 @@ window.appData = [
       "ja": "Berney Must Die! by Nop_ (POM '99) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FBerney%2520Must%2520Die!%2520by%2520Nop_%2520(POM%2520'99)%2520(PD).z64&name=Berney%20Must%20Die!%20by%20Nop_%20(POM%20'99)&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FBerney%2520Must%2520Die!%2520by%2520Nop_%2520(POM%2520'99)%2520(PD).z64",
     "gameId": "n64-pd-berney-must-die-by-nop-pom-99",
     "platform": "N64",
     "retroClient": true,
@@ -2719,7 +2719,7 @@ window.appData = [
       "ja": "Berzerk は Sega Genesis のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2FBerzerk.smd&name=Berzerk&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2FBerzerk.smd",
     "gameId": "gen-berzerk",
     "platform": "GEN",
     "retroClient": true,
@@ -2742,7 +2742,7 @@ window.appData = [
       "ja": "Berzerk Legends は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBerzerk%2520Legends%2520(PD)%2520%255BC%255D.gbc&name=Berzerk%20Legends&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBerzerk%2520Legends%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-berzerk-legends",
     "platform": "GBC",
     "retroClient": true,
@@ -2765,7 +2765,7 @@ window.appData = [
       "ja": "Betelgeuse 0.1.1 は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbetelgeuse_0.1.1.nes&name=Betelgeuse%200.1.1&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbetelgeuse_0.1.1.nes",
     "gameId": "nes-betelgeuse-0-1-1",
     "platform": "NES",
     "retroClient": true,
@@ -2804,7 +2804,7 @@ window.appData = [
       "ja": "Bhgos Multicart Menu は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBHGOS%2520-%2520Multicart%2520Menu%2520(PD)%255BC%255D.gb&name=Bhgos%20Multicart%20Menu&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBHGOS%2520-%2520Multicart%2520Menu%2520(PD)%255BC%255D.gb",
     "gameId": "gb-bhgos-multicart-menu",
     "platform": "GBC",
     "retroClient": true,
@@ -2827,7 +2827,7 @@ window.appData = [
       "ja": "Bhgos Overclocked Combo は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBHGOS%2520-%2520Overclocked%2520Combo%2520(PD)%2520%255BC%255D.gb&name=Bhgos%20Overclocked%20Combo&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBHGOS%2520-%2520Overclocked%2520Combo%2520(PD)%2520%255BC%255D.gb",
     "gameId": "gb-bhgos-overclocked-combo",
     "platform": "GBC",
     "retroClient": true,
@@ -2850,7 +2850,7 @@ window.appData = [
       "ja": "Bible, The New Testament Books は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBible%252C%2520The%2520-%2520New%2520Testament%2520Books%2520(Polish)%2520(PD)%2520%255BC%255D.gb&name=Bible%2C%20The%20New%20Testament%20Books&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBible%252C%2520The%2520-%2520New%2520Testament%2520Books%2520(Polish)%2520(PD)%2520%255BC%255D.gb",
     "gameId": "gb-bible-the-new-testament-books",
     "platform": "GBC",
     "retroClient": true,
@@ -2873,7 +2873,7 @@ window.appData = [
       "ja": "Bible, The Old Testament Books 01 08 は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBible%252C%2520The%2520-%2520Old%2520Testament%2520Books%252001-08%2520(Polish)%2520(PD)%2520%255BC%255D.gb&name=Bible%2C%20The%20Old%20Testament%20Books%2001%2008&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBible%252C%2520The%2520-%2520Old%2520Testament%2520Books%252001-08%2520(Polish)%2520(PD)%2520%255BC%255D.gb",
     "gameId": "gb-bible-the-old-testament-books-01-08",
     "platform": "GBC",
     "retroClient": true,
@@ -2896,7 +2896,7 @@ window.appData = [
       "ja": "Bible, The Old Testament Books 09 18 は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBible%252C%2520The%2520-%2520Old%2520Testament%2520Books%252009-18%2520(Polish)%2520(PD)%2520%255BC%255D.gb&name=Bible%2C%20The%20Old%20Testament%20Books%2009%2018&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBible%252C%2520The%2520-%2520Old%2520Testament%2520Books%252009-18%2520(Polish)%2520(PD)%2520%255BC%255D.gb",
     "gameId": "gb-bible-the-old-testament-books-09-18",
     "platform": "GBC",
     "retroClient": true,
@@ -2919,7 +2919,7 @@ window.appData = [
       "ja": "Bible, The Old Testament Books 19 23 は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBible%252C%2520The%2520-%2520Old%2520Testament%2520Books%252019-23%2520(Polish)%2520(PD)%2520%255BC%255D.gb&name=Bible%2C%20The%20Old%20Testament%20Books%2019%2023&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBible%252C%2520The%2520-%2520Old%2520Testament%2520Books%252019-23%2520(Polish)%2520(PD)%2520%255BC%255D.gb",
     "gameId": "gb-bible-the-old-testament-books-19-23",
     "platform": "GBC",
     "retroClient": true,
@@ -2942,7 +2942,7 @@ window.appData = [
       "ja": "Bible, The Old Testament Books 24 39 は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBible%252C%2520The%2520-%2520Old%2520Testament%2520Books%252024-39%2520(Polish)%2520(PD)%2520%255BC%255D.gb&name=Bible%2C%20The%20Old%20Testament%20Books%2024%2039&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBible%252C%2520The%2520-%2520Old%2520Testament%2520Books%252024-39%2520(Polish)%2520(PD)%2520%255BC%255D.gb",
     "gameId": "gb-bible-the-old-testament-books-24-39",
     "platform": "GBC",
     "retroClient": true,
@@ -2965,7 +2965,7 @@ window.appData = [
       "ja": "Big Scroller Demo は Game Boy のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBig%2520Scroller%2520Demo%2520(PD).gb&name=Big%20Scroller%20Demo&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBig%2520Scroller%2520Demo%2520(PD).gb",
     "gameId": "gb-big-scroller-demo",
     "platform": "GB",
     "retroClient": true,
@@ -2988,7 +2988,7 @@ window.appData = [
       "ja": "Bike Race '98 V1.0 by NAN は Nintendo 64 のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FBike%2520Race%2520'98%2520V1.0%2520by%2520NAN%2520(PD).z64&name=Bike%20Race%20'98%20V1.0%20by%20NAN&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FBike%2520Race%2520'98%2520V1.0%2520by%2520NAN%2520(PD).z64",
     "gameId": "n64-pd-bike-race-98-v1-0-by-nan",
     "platform": "N64",
     "retroClient": true,
@@ -3011,7 +3011,7 @@ window.appData = [
       "ja": "Bike Race '98 V1.2 by NAN は Nintendo 64 のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FBike%2520Race%2520'98%2520V1.2%2520by%2520NAN%2520(PD).z64&name=Bike%20Race%20'98%20V1.2%20by%20NAN&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FBike%2520Race%2520'98%2520V1.2%2520by%2520NAN%2520(PD).z64",
     "gameId": "n64-pd-bike-race-98-v1-2-by-nan",
     "platform": "N64",
     "retroClient": true,
@@ -3034,7 +3034,7 @@ window.appData = [
       "ja": "Bike98 は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fbike98.v64&name=Bike98&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fbike98.v64",
     "gameId": "n64-bike98",
     "platform": "N64",
     "retroClient": true,
@@ -3057,7 +3057,7 @@ window.appData = [
       "ja": "Binary Chaos は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBinary%2520Chaos%2520(PD)%2520%255BC%255D.gbc&name=Binary%20Chaos&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBinary%2520Chaos%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-binary-chaos",
     "platform": "GBC",
     "retroClient": true,
@@ -3080,7 +3080,7 @@ window.appData = [
       "ja": "Bingo は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbingo.nes&name=Bingo&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbingo.nes",
     "gameId": "nes-bingo",
     "platform": "NES",
     "retroClient": true,
@@ -3119,7 +3119,7 @@ window.appData = [
       "ja": "Bioworm は Super Nintendo のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FBIOWORM.SMC&name=Bioworm&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FBIOWORM.SMC",
     "gameId": "snes-bioworm",
     "platform": "SNES",
     "retroClient": true,
@@ -3142,7 +3142,7 @@ window.appData = [
       "ja": "Birthday Demo for Steve by Nep は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FBirthday%2520Demo%2520for%2520Steve%2520by%2520Nep%2520(PD).z64&name=Birthday%20Demo%20for%20Steve%20by%20Nep&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FBirthday%2520Demo%2520for%2520Steve%2520by%2520Nep%2520(PD).z64",
     "gameId": "n64-pd-birthday-demo-for-steve-by-nep",
     "platform": "N64",
     "retroClient": true,
@@ -3165,7 +3165,7 @@ window.appData = [
       "ja": "Bitte 8 Bit Demo は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBitte%25208%2520Bit%2520Demo%2520by%2520HITMEN%2520(PD)%2520%255BC%255D.gbc&name=Bitte%208%20Bit%20Demo&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBitte%25208%2520Bit%2520Demo%2520by%2520HITMEN%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-bitte-8-bit-demo",
     "platform": "GBC",
     "retroClient": true,
@@ -3204,7 +3204,7 @@ window.appData = [
       "ja": "Blackboxchallenge は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fblackboxchallenge.nes&name=Blackboxchallenge&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fblackboxchallenge.nes",
     "gameId": "nes-blackboxchallenge",
     "platform": "NES",
     "retroClient": true,
@@ -3227,7 +3227,7 @@ window.appData = [
       "ja": "Blackjack は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBlackJack%2520(PD)%2520%255BC%255D.gbc&name=Blackjack&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBlackJack%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-blackjack",
     "platform": "GBC",
     "retroClient": true,
@@ -3250,7 +3250,7 @@ window.appData = [
       "ja": "Bladebuster は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FBladeBuster.nes&name=Bladebuster&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FBladeBuster.nes",
     "gameId": "nes-bladebuster",
     "platform": "NES",
     "retroClient": true,
@@ -3289,7 +3289,7 @@ window.appData = [
       "ja": "Blastah は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBlastah%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Blastah&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBlastah%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-blastah",
     "platform": "GBC",
     "retroClient": true,
@@ -3312,7 +3312,7 @@ window.appData = [
       "ja": "Blastah は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBlastah%2520(PD)%2520%255BC%255D.gbc&name=Blastah&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBlastah%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-blastah-655",
     "platform": "GBC",
     "retroClient": true,
@@ -3351,7 +3351,7 @@ window.appData = [
       "ja": "Blaster は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fblaster.nes&name=Blaster&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fblaster.nes",
     "gameId": "nes-blaster",
     "platform": "NES",
     "retroClient": true,
@@ -3374,7 +3374,7 @@ window.appData = [
       "ja": "Blastroids は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBlastroids%2520(PD).gb&name=Blastroids&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBlastroids%2520(PD).gb",
     "gameId": "gb-blastroids",
     "platform": "GB",
     "retroClient": true,
@@ -3397,7 +3397,7 @@ window.appData = [
       "ja": "Blem! は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBLEM!%2520(PD).gb&name=Blem!&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBLEM!%2520(PD).gb",
     "gameId": "gb-blem",
     "platform": "GB",
     "retroClient": true,
@@ -3420,7 +3420,7 @@ window.appData = [
       "ja": "Blobz は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBlobz%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Blobz&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBlobz%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-blobz",
     "platform": "GBC",
     "retroClient": true,
@@ -3443,7 +3443,7 @@ window.appData = [
       "ja": "Block Badger は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBlock%2520Badger%2520(PD)%2520%255BC%255D.gbc&name=Block%20Badger&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBlock%2520Badger%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-block-badger",
     "platform": "GBC",
     "retroClient": true,
@@ -3466,7 +3466,7 @@ window.appData = [
       "ja": "Blockdude は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FBlockDude.nes&name=Blockdude&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FBlockDude.nes",
     "gameId": "nes-blockdude",
     "platform": "NES",
     "retroClient": true,
@@ -3521,7 +3521,7 @@ window.appData = [
       "ja": "Blt は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FBLT.sfc&name=Blt&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FBLT.sfc",
     "gameId": "snes-blt",
     "platform": "SNES",
     "retroClient": true,
@@ -3544,7 +3544,7 @@ window.appData = [
       "ja": "Bluesbrs は GBA のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fbluesbrs.gba&name=Bluesbrs&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fbluesbrs.gba",
     "gameId": "gba-bluesbrs",
     "platform": "GBA",
     "retroClient": true,
@@ -3567,7 +3567,7 @@ window.appData = [
       "ja": "Blurredlines2048 は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FBlurredLines2048.nes&name=Blurredlines2048&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FBlurredLines2048.nes",
     "gameId": "nes-blurredlines2048",
     "platform": "NES",
     "retroClient": true,
@@ -3590,7 +3590,7 @@ window.appData = [
       "ja": "Bng Demo は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBNG%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=Bng%20Demo&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBNG%2520Demo%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-bng-demo",
     "platform": "GBC",
     "retroClient": true,
@@ -3613,7 +3613,7 @@ window.appData = [
       "ja": "Bobbletris は GBA のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fbobbletris.gba&name=Bobbletris&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fbobbletris.gba",
     "gameId": "gba-bobbletris",
     "platform": "GBA",
     "retroClient": true,
@@ -3636,7 +3636,7 @@ window.appData = [
       "ja": "Bombarray は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbombarray.nes&name=Bombarray&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbombarray.nes",
     "gameId": "nes-bombarray",
     "platform": "NES",
     "retroClient": true,
@@ -3659,7 +3659,7 @@ window.appData = [
       "ja": "Bomber は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FBOMBER.NES&name=Bomber&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FBOMBER.NES",
     "gameId": "nes-bomber",
     "platform": "NES",
     "retroClient": true,
@@ -3682,7 +3682,7 @@ window.appData = [
       "ja": "Bomboaman は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FBombOAMan.gba&name=Bomboaman&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FBombOAMan.gba",
     "gameId": "gba-bomboaman",
     "platform": "GBA",
     "retroClient": true,
@@ -3705,7 +3705,7 @@ window.appData = [
       "ja": "Bombonbasiccity は Sega Genesis のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fbombonbasiccity.smd&name=Bombonbasiccity&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fbombonbasiccity.smd",
     "gameId": "gen-bombonbasiccity",
     "platform": "GEN",
     "retroClient": true,
@@ -3728,7 +3728,7 @@ window.appData = [
       "ja": "Bombsweeper は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FBombSweeper.nes&name=Bombsweeper&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FBombSweeper.nes",
     "gameId": "nes-bombsweeper",
     "platform": "NES",
     "retroClient": true,
@@ -3751,7 +3751,7 @@ window.appData = [
       "ja": "Bombx は Sega Genesis のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fbombx.smd&name=Bombx&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fbombx.smd",
     "gameId": "gen-bombx",
     "platform": "GEN",
     "retroClient": true,
@@ -3774,7 +3774,7 @@ window.appData = [
       "ja": "Bootee は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbootee.nes&name=Bootee&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbootee.nes",
     "gameId": "nes-bootee",
     "platform": "NES",
     "retroClient": true,
@@ -3797,7 +3797,7 @@ window.appData = [
       "ja": "Botbfgb 14 は Game Boy のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBotBfGB_14.gb&name=Botbfgb%2014&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBotBfGB_14.gb",
     "gameId": "gb-botbfgb-14",
     "platform": "GB",
     "retroClient": true,
@@ -3820,7 +3820,7 @@ window.appData = [
       "ja": "Boulder Dash は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBoulder%2520Dash%2520(PD)%2520%255BC%255D.gbc&name=Boulder%20Dash&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBoulder%2520Dash%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-boulder-dash",
     "platform": "GBC",
     "retroClient": true,
@@ -3843,7 +3843,7 @@ window.appData = [
       "ja": "Boulder Dash Dx は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBoulder%2520Dash%2520DX%2520by%2520DarkFader%2520(PD)%2520%255BC%255D.gbc&name=Boulder%20Dash%20Dx&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBoulder%2520Dash%2520DX%2520by%2520DarkFader%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-boulder-dash-dx",
     "platform": "GBC",
     "retroClient": true,
@@ -3866,7 +3866,7 @@ window.appData = [
       "ja": "Boulder Dash Dx Demo は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBoulder%2520Dash%2520DX%2520Demo%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Boulder%20Dash%20Dx%20Demo&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBoulder%2520Dash%2520DX%2520Demo%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-boulder-dash-dx-demo",
     "platform": "GBC",
     "retroClient": true,
@@ -3889,7 +3889,7 @@ window.appData = [
       "ja": "Bounce は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBounce%2520by%2520Jarvik7%2520(Bung)%2520(PD).gb&name=Bounce&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBounce%2520by%2520Jarvik7%2520(Bung)%2520(PD).gb",
     "gameId": "gb-bounce",
     "platform": "GB",
     "retroClient": true,
@@ -3912,7 +3912,7 @@ window.appData = [
       "ja": "Bounce (Quang2000) は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBounce%2520(Quang2000)%2520(PD).gb&name=Bounce%20(Quang2000)&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBounce%2520(Quang2000)%2520(PD).gb",
     "gameId": "gb-bounce-quang2000",
     "platform": "GB",
     "retroClient": true,
@@ -3935,7 +3935,7 @@ window.appData = [
       "ja": "Bow and Arrow PSX は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fbow_and_arrow_iso%2Fbow_and_arrow_iso.zip&name=Bow%20and%20Arrow%20PSX&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fbow_and_arrow_iso%2Fbow_and_arrow_iso.zip",
     "gameId": "psx-ia-bow-and-arrow-psx",
     "platform": "PSX",
     "retroClient": true,
@@ -3974,7 +3974,7 @@ window.appData = [
       "ja": "Boxboy は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FBOXBOY.NES&name=Boxboy&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FBOXBOY.NES",
     "gameId": "nes-boxboy",
     "platform": "NES",
     "retroClient": true,
@@ -3997,7 +3997,7 @@ window.appData = [
       "ja": "Boxes は Game Boy のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBoxes%2520(PD).gb&name=Boxes&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBoxes%2520(PD).gb",
     "gameId": "gb-boxes-669",
     "platform": "GB",
     "retroClient": true,
@@ -4020,7 +4020,7 @@ window.appData = [
       "ja": "Boxes は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBoxes%2520(Bung)%2520(PD).gb&name=Boxes&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBoxes%2520(Bung)%2520(PD).gb",
     "gameId": "gb-boxes",
     "platform": "GB",
     "retroClient": true,
@@ -4043,7 +4043,7 @@ window.appData = [
       "ja": "Breakanegg は Sega Genesis のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fbreakanegg.smd&name=Breakanegg&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fbreakanegg.smd",
     "gameId": "gen-breakanegg",
     "platform": "GEN",
     "retroClient": true,
@@ -4082,7 +4082,7 @@ window.appData = [
       "ja": "Breakout は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBreakout%2520(PD)%2520%255BC%255D.gbc&name=Breakout&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBreakout%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-breakout",
     "platform": "GBC",
     "retroClient": true,
@@ -4105,7 +4105,7 @@ window.appData = [
       "ja": "Brick Breaker Dx は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBrick%2520Breaker%2520DX%2520(PD)%2520%255BC%255D.gbc&name=Brick%20Breaker%20Dx&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBrick%2520Breaker%2520DX%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-brick-breaker-dx",
     "platform": "GBC",
     "retroClient": true,
@@ -4128,7 +4128,7 @@ window.appData = [
       "ja": "Brickster は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBrickster%2520(PD)%2520%255BC%255D.gbc&name=Brickster&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBrickster%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-brickster",
     "platform": "GBC",
     "retroClient": true,
@@ -4151,7 +4151,7 @@ window.appData = [
       "ja": "Britneyadvance は GBA のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FBritneyAdvance.gba&name=Britneyadvance&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FBritneyAdvance.gba",
     "gameId": "gba-britneyadvance",
     "platform": "GBA",
     "retroClient": true,
@@ -4190,7 +4190,7 @@ window.appData = [
       "ja": "Bronyblaster は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbronyblaster.nes&name=Bronyblaster&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbronyblaster.nes",
     "gameId": "nes-bronyblaster",
     "platform": "NES",
     "retroClient": true,
@@ -4229,7 +4229,7 @@ window.appData = [
       "ja": "Bsides は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbsides.nes&name=Bsides&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbsides.nes",
     "gameId": "nes-bsides",
     "platform": "NES",
     "retroClient": true,
@@ -4252,7 +4252,7 @@ window.appData = [
       "ja": "Bubbles は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBubbles%2520(PD)%2520%255BC%255D.gbc&name=Bubbles&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBubbles%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-bubbles",
     "platform": "GBC",
     "retroClient": true,
@@ -4275,7 +4275,7 @@ window.appData = [
       "ja": "Bucket は Super Nintendo のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Fbucket.smc&name=Bucket&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Fbucket.smc",
     "gameId": "snes-bucket",
     "platform": "SNES",
     "retroClient": true,
@@ -4298,7 +4298,7 @@ window.appData = [
       "ja": "Bump Demo は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBump%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=Bump%20Demo&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBump%2520Demo%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-bump-demo",
     "platform": "GBC",
     "retroClient": true,
@@ -4321,7 +4321,7 @@ window.appData = [
       "ja": "Bung Trivia 1 は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBung%2520Trivia%25201%2520(PD).gb&name=Bung%20Trivia%201&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBung%2520Trivia%25201%2520(PD).gb",
     "gameId": "gb-bung-trivia-1",
     "platform": "GB",
     "retroClient": true,
@@ -4344,7 +4344,7 @@ window.appData = [
       "ja": "Bung Trivia 2 は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBung%2520Trivia%25202%2520(PD).gb&name=Bung%20Trivia%202&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBung%2520Trivia%25202%2520(PD).gb",
     "gameId": "gb-bung-trivia-2",
     "platform": "GB",
     "retroClient": true,
@@ -4383,7 +4383,7 @@ window.appData = [
       "ja": "Buzzy Bee は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fbuzzy-bee-v-1.1-image%2FBuzzyBee_v1.1_image.zip&name=Buzzy%20Bee&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fbuzzy-bee-v-1.1-image%2FBuzzyBee_v1.1_image.zip",
     "gameId": "psx-ia-buzzy-bee",
     "platform": "PSX",
     "retroClient": true,
@@ -4406,7 +4406,7 @@ window.appData = [
       "ja": "C64Ish は GBA のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FC64ish.gba&name=C64Ish&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FC64ish.gba",
     "gameId": "gba-c64ish",
     "platform": "GBA",
     "retroClient": true,
@@ -4461,7 +4461,7 @@ window.appData = [
       "ja": "Capcom Pics V3.0 は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FCapcom%2520Pics%2520V3.0%2520by%2520Brian%2520Flanagan%2520(PD).smc&name=Capcom%20Pics%20V3.0&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FCapcom%2520Pics%2520V3.0%2520by%2520Brian%2520Flanagan%2520(PD).smc",
     "gameId": "snes-capcom-pics-v3-0",
     "platform": "SNES",
     "retroClient": true,
@@ -4484,7 +4484,7 @@ window.appData = [
       "ja": "Capman (Lik Sang) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCapman%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc&name=Capman%20(Lik%20Sang)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCapman%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-capman-lik-sang",
     "platform": "GBC",
     "retroClient": true,
@@ -4523,7 +4523,7 @@ window.appData = [
       "ja": "Car は Game Boy のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCar%2520(Bung)%2520(PD).gb&name=Car&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCar%2520(Bung)%2520(PD).gb",
     "gameId": "gb-car",
     "platform": "GB",
     "retroClient": true,
@@ -4546,7 +4546,7 @@ window.appData = [
       "ja": "Car Project は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fcar-project%2FCar%2520Project.zip&name=Car%20Project&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fcar-project%2FCar%2520Project.zip",
     "gameId": "psx-ia-car-project",
     "platform": "PSX",
     "retroClient": true,
@@ -4569,7 +4569,7 @@ window.appData = [
       "ja": "Card Shuffle は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCard%2520Shuffle%2520(PD).gb&name=Card%20Shuffle&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCard%2520Shuffle%2520(PD).gb",
     "gameId": "gb-card-shuffle",
     "platform": "GB",
     "retroClient": true,
@@ -4592,7 +4592,7 @@ window.appData = [
       "ja": "Caribbeannights は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FCaribbeanNights.v64&name=Caribbeannights&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FCaribbeanNights.v64",
     "gameId": "n64-caribbeannights",
     "platform": "N64",
     "retroClient": true,
@@ -4615,7 +4615,7 @@ window.appData = [
       "ja": "Carillon Editor V1.2 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCarillon%2520Editor%2520V1.2%2520by%2520Alexsi%2520Eeben%2520(PD)%2520%255BC%255D.gbc&name=Carillon%20Editor%20V1.2&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCarillon%2520Editor%2520V1.2%2520by%2520Alexsi%2520Eeben%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-carillon-editor-v1-2",
     "platform": "GBC",
     "retroClient": true,
@@ -4638,7 +4638,7 @@ window.appData = [
       "ja": "Cars (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCARS%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Cars%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCARS%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-cars-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -4661,7 +4661,7 @@ window.appData = [
       "ja": "Cat And Dog は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCat%2520and%2520Dog%2520(PD)%2520%255BC%255D.gbc&name=Cat%20And%20Dog&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCat%2520and%2520Dog%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-cat-and-dog",
     "platform": "GBC",
     "retroClient": true,
@@ -4684,7 +4684,7 @@ window.appData = [
       "ja": "Cat Killer は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FCat%2520Killer.nes&name=Cat%20Killer&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FCat%2520Killer.nes",
     "gameId": "nes-cat-killer",
     "platform": "NES",
     "retroClient": true,
@@ -4707,7 +4707,7 @@ window.appData = [
       "ja": "Cats は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fcats.nes&name=Cats&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fcats.nes",
     "gameId": "nes-cats",
     "platform": "NES",
     "retroClient": true,
@@ -4730,7 +4730,7 @@ window.appData = [
       "ja": "Cavestory は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fcavestory.smd&name=Cavestory&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fcavestory.smd",
     "gameId": "gen-cavestory",
     "platform": "GEN",
     "retroClient": true,
@@ -4753,7 +4753,7 @@ window.appData = [
       "ja": "CD CodePatch は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：10 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fgnu_gameshark%2Fgnu_gameshark.zip&name=CD%20CodePatch&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fgnu_gameshark%2Fgnu_gameshark.zip",
     "gameId": "psx-ia-cd-codepatch",
     "platform": "PSX",
     "retroClient": true,
@@ -4792,7 +4792,7 @@ window.appData = [
       "ja": "Censor Smiley Face Demo (Uje) [X] は Sega Genesis のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2FCensor%2520Smiley%2520Face%2520Demo%2520(PD)%2520(UJE)%2520%255Bx%255D.smd&name=Censor%20Smiley%20Face%20Demo%20(Uje)%20%5BX%5D&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2FCensor%2520Smiley%2520Face%2520Demo%2520(PD)%2520(UJE)%2520%255Bx%255D.smd",
     "gameId": "gen-censor-smiley-face-demo-uje-x",
     "platform": "GEN",
     "retroClient": true,
@@ -4831,7 +4831,7 @@ window.appData = [
       "ja": "Channel 49 First Strike (Freedom Gb Contest 2001) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FChannel%252049%2520-%2520First%2520Strike%2520(Freedom%2520GB%2520Contest%25202001)%2520(PD)%2520%255BC%255D.gbc&name=Channel%2049%20First%20Strike%20(Freedom%20Gb%20Contest%202001)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FChannel%252049%2520-%2520First%2520Strike%2520(Freedom%2520GB%2520Contest%25202001)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-channel-49-first-strike-freedom-gb-contest-2001",
     "platform": "GBC",
     "retroClient": true,
@@ -4854,7 +4854,7 @@ window.appData = [
       "ja": "Chaos Release 2E は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fchaos_release_2e.gba&name=Chaos%20Release%202E&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fchaos_release_2e.gba",
     "gameId": "gba-chaos-release-2e",
     "platform": "GBA",
     "retroClient": true,
@@ -4877,7 +4877,7 @@ window.appData = [
       "ja": "Chaos89 は GBA のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FChaos89.gba&name=Chaos89&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FChaos89.gba",
     "gameId": "gba-chaos89",
     "platform": "GBA",
     "retroClient": true,
@@ -4900,7 +4900,7 @@ window.appData = [
       "ja": "Chase は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FChase.nes&name=Chase&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FChase.nes",
     "gameId": "nes-chase",
     "platform": "NES",
     "retroClient": true,
@@ -4923,7 +4923,7 @@ window.appData = [
       "ja": "Cheril The Goddess は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fcheril-the-goddess.nes&name=Cheril%20The%20Goddess&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fcheril-the-goddess.nes",
     "gameId": "nes-cheril-the-goddess",
     "platform": "NES",
     "retroClient": true,
@@ -4962,7 +4962,7 @@ window.appData = [
       "ja": "Chickenofthefarm は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FChickenOfTheFarm.nes&name=Chickenofthefarm&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FChickenOfTheFarm.nes",
     "gameId": "nes-chickenofthefarm",
     "platform": "NES",
     "retroClient": true,
@@ -5002,7 +5002,7 @@ window.appData = [
       "ja": "Chip The Chick は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FChip%2520the%2520Chick%2520(PD).gb&name=Chip%20The%20Chick&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FChip%2520the%2520Chick%2520(PD).gb",
     "gameId": "gb-chip-the-chick",
     "platform": "GB",
     "retroClient": true,
@@ -5025,7 +5025,7 @@ window.appData = [
       "ja": "Chip-84 PSX は PlayStation のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fchip-84.-psx.-edition%2FChip-84.PSX.Edition.zip&name=Chip-84%20PSX&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fchip-84.-psx.-edition%2FChip-84.PSX.Edition.zip",
     "gameId": "psx-ia-chip-84-psx",
     "platform": "PSX",
     "retroClient": true,
@@ -5064,7 +5064,7 @@ window.appData = [
       "ja": "Chopper は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fchopper.nes&name=Chopper&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fchopper.nes",
     "gameId": "nes-chopper",
     "platform": "NES",
     "retroClient": true,
@@ -5087,7 +5087,7 @@ window.appData = [
       "ja": "Christmas Advance は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FChristmas%2520Advance.gba&name=Christmas%20Advance&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FChristmas%2520Advance.gba",
     "gameId": "gba-christmas-advance",
     "platform": "GBA",
     "retroClient": true,
@@ -5110,7 +5110,7 @@ window.appData = [
       "ja": "Christmas Card 2005 は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fchristmas-card-2005-2005-12-24-echelon-pd%2FChristmas%2520Card%25202005%2520(2005-12-24)(Echelon)(PD).zip&name=Christmas%20Card%202005&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fchristmas-card-2005-2005-12-24-echelon-pd%2FChristmas%2520Card%25202005%2520(2005-12-24)(Echelon)(PD).zip",
     "gameId": "psx-ia-christmas-card-2005",
     "platform": "PSX",
     "retroClient": true,
@@ -5133,7 +5133,7 @@ window.appData = [
       "ja": "Christmas Craze は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FChristmas_Craze.smc&name=Christmas%20Craze&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FChristmas_Craze.smc",
     "gameId": "snes-christmas-craze",
     "platform": "SNES",
     "retroClient": true,
@@ -5156,7 +5156,7 @@ window.appData = [
       "ja": "Christmas Flame Demo by Halley's Comet Software は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：83/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FChristmas%2520Flame%2520Demo%2520by%2520Halley's%2520Comet%2520Software%2520(PD).z64&name=Christmas%20Flame%20Demo%20by%20Halley's%20Comet%20Software&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FChristmas%2520Flame%2520Demo%2520by%2520Halley's%2520Comet%2520Software%2520(PD).z64",
     "gameId": "n64-pd-christmas-flame-demo-by-halleys-comet-software",
     "platform": "N64",
     "retroClient": true,
@@ -5179,7 +5179,7 @@ window.appData = [
       "ja": "Christmas Greetings は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FChristmas%2520Greetings%2520(PD)%2520%255BC%255D.gbc&name=Christmas%20Greetings&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FChristmas%2520Greetings%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-christmas-greetings",
     "platform": "GBC",
     "retroClient": true,
@@ -5218,7 +5218,7 @@ window.appData = [
       "ja": "Chuckie Dx V0.33 (Y2Kode) は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FChuckie%2520DX%2520V0.33%2520(Y2kode)%2520(PD)%2520%255BC%255D.gbc&name=Chuckie%20Dx%20V0.33%20(Y2Kode)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FChuckie%2520DX%2520V0.33%2520(Y2kode)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-chuckie-dx-v0-33-y2kode",
     "platform": "GBC",
     "retroClient": true,
@@ -5241,7 +5241,7 @@ window.appData = [
       "ja": "Chunk Out は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FChunk%2520Out%2520(PD)%2520%255BC%255D.gbc&name=Chunk%20Out&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FChunk%2520Out%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-chunk-out",
     "platform": "GBC",
     "retroClient": true,
@@ -5264,7 +5264,7 @@ window.appData = [
       "ja": "Circuit Breaker は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCircuit%2520Breaker%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Circuit%20Breaker&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCircuit%2520Breaker%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-circuit-breaker",
     "platform": "GBC",
     "retroClient": true,
@@ -5287,7 +5287,7 @@ window.appData = [
       "ja": "Circular Canon は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCircular%2520Canon%2520(PD)%2520%255BC%255D.gbc&name=Circular%20Canon&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCircular%2520Canon%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-circular-canon",
     "platform": "GBC",
     "retroClient": true,
@@ -5310,7 +5310,7 @@ window.appData = [
       "ja": "Cl1K は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fcl1k.nes&name=Cl1K&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fcl1k.nes",
     "gameId": "nes-cl1k",
     "platform": "NES",
     "retroClient": true,
@@ -5333,7 +5333,7 @@ window.appData = [
       "ja": "Classic Kong Complete (U) V2 01 は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FClassic%2520Kong%2520Complete%2520(U)%2520V2-01.smc&name=Classic%20Kong%20Complete%20(U)%20V2%2001&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FClassic%2520Kong%2520Complete%2520(U)%2520V2-01.smc",
     "gameId": "snes-classic-kong-complete-u-v2-01",
     "platform": "SNES",
     "retroClient": true,
@@ -5356,7 +5356,7 @@ window.appData = [
       "ja": "Classickong は Super Nintendo のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Fclassickong.smc&name=Classickong&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Fclassickong.smc",
     "gameId": "snes-classickong",
     "platform": "SNES",
     "retroClient": true,
@@ -5379,7 +5379,7 @@ window.appData = [
       "ja": "Clay Pidgeon Shooting は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FClay%2520Pidgeon%2520Shooting%2520by%2520Jim%2520Bagley%2520(PD)%2520%255BC%255D.gbc&name=Clay%20Pidgeon%20Shooting&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FClay%2520Pidgeon%2520Shooting%2520by%2520Jim%2520Bagley%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-clay-pidgeon-shooting",
     "platform": "GBC",
     "retroClient": true,
@@ -5402,7 +5402,7 @@ window.appData = [
       "ja": "Clickomania は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FClickomania%2520by%2520Ph0x%2520(PD)%2520%255BC%255D.gbc&name=Clickomania&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FClickomania%2520by%2520Ph0x%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-clickomania",
     "platform": "GBC",
     "retroClient": true,
@@ -5425,7 +5425,7 @@ window.appData = [
       "ja": "Cliffi's Little Intro by Cliffi (POM '99) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FCliffi's%2520Little%2520Intro%2520by%2520Cliffi%2520(POM%2520'99)%2520(PD).z64&name=Cliffi's%20Little%20Intro%20by%20Cliffi%20(POM%20'99)&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FCliffi's%2520Little%2520Intro%2520by%2520Cliffi%2520(POM%2520'99)%2520(PD).z64",
     "gameId": "n64-pd-cliffis-little-intro-by-cliffi-pom-99",
     "platform": "N64",
     "retroClient": true,
@@ -5464,7 +5464,7 @@ window.appData = [
       "ja": "Clock は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FClock%2520(PD).gb&name=Clock&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FClock%2520(PD).gb",
     "gameId": "gb-clock",
     "platform": "GB",
     "retroClient": true,
@@ -5487,7 +5487,7 @@ window.appData = [
       "ja": "Clockworks は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FClockworks%2520(PD)%2520%255BC%255D.gbc&name=Clockworks&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FClockworks%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-clockworks",
     "platform": "GBC",
     "retroClient": true,
@@ -5526,7 +5526,7 @@ window.appData = [
       "ja": "Cncd Alt'02 Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCNCD%2520Alt'02%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=Cncd%20Alt'02%20Demo&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCNCD%2520Alt'02%2520Demo%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-cncd-alt-02-demo",
     "platform": "GBC",
     "retroClient": true,
@@ -5549,7 +5549,7 @@ window.appData = [
       "ja": "Cncd Circle 1886 Demo は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCNCD%2520Circle%25201886%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=Cncd%20Circle%201886%20Demo&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCNCD%2520Circle%25201886%2520Demo%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-cncd-circle-1886-demo",
     "platform": "GBC",
     "retroClient": true,
@@ -5572,7 +5572,7 @@ window.appData = [
       "ja": "Codemaster Main は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FCodeMaster_Main.nes&name=Codemaster%20Main&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FCodeMaster_Main.nes",
     "gameId": "nes-codemaster-main",
     "platform": "NES",
     "retroClient": true,
@@ -5595,7 +5595,7 @@ window.appData = [
       "ja": "Coffee Drop は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCoffee%2520Drop%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Coffee%20Drop&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCoffee%2520Drop%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-coffee-drop",
     "platform": "GBC",
     "retroClient": true,
@@ -5618,7 +5618,7 @@ window.appData = [
       "ja": "Color Collapse は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FColor%2520Collapse%2520(PD).gb&name=Color%20Collapse&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FColor%2520Collapse%2520(PD).gb",
     "gameId": "gb-color-collapse",
     "platform": "GBC",
     "retroClient": true,
@@ -5641,7 +5641,7 @@ window.appData = [
       "ja": "Color Lines は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FColor%2520Lines%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Color%20Lines&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FColor%2520Lines%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-color-lines",
     "platform": "GBC",
     "retroClient": true,
@@ -5664,7 +5664,7 @@ window.appData = [
       "ja": "Color Mines は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FColor%2520Mines%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Color%20Mines&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FColor%2520Mines%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-color-mines",
     "platform": "GBC",
     "retroClient": true,
@@ -5687,7 +5687,7 @@ window.appData = [
       "ja": "Color Tuner V1.0 は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FColor%2520Tuner%2520V1.0%2520(PD)%2520%255BC%255D.gbc&name=Color%20Tuner%20V1.0&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FColor%2520Tuner%2520V1.0%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-color-tuner-v1-0",
     "platform": "GBC",
     "retroClient": true,
@@ -5710,7 +5710,7 @@ window.appData = [
       "ja": "Colors は Super Nintendo のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FCOLORS.SMC&name=Colors&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FCOLORS.SMC",
     "gameId": "snes-colors",
     "platform": "SNES",
     "retroClient": true,
@@ -5733,7 +5733,7 @@ window.appData = [
       "ja": "Columns Dx は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FColumns%2520DX%2520(PD)%2520%255BC%255D.gbc&name=Columns%20Dx&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FColumns%2520DX%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-columns-dx",
     "platform": "GBC",
     "retroClient": true,
@@ -5756,7 +5756,7 @@ window.appData = [
       "ja": "Combat Soccer は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCombat%2520Soccer%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Combat%20Soccer&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCombat%2520Soccer%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-combat-soccer",
     "platform": "GBC",
     "retroClient": true,
@@ -5811,7 +5811,7 @@ window.appData = [
       "ja": "Commando は Game Boy のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCommando%2520(PD).gb&name=Commando&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCommando%2520(PD).gb",
     "gameId": "gb-commando",
     "platform": "GB",
     "retroClient": true,
@@ -5834,7 +5834,7 @@ window.appData = [
       "ja": "Congratulations Demo for SPLiT! by Widget & Immortal は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FCongratulations%2520Demo%2520for%2520SPLiT!%2520by%2520Widget%2520%2526%2520Immortal%2520(PD).z64&name=Congratulations%20Demo%20for%20SPLiT!%20by%20Widget%20%26%20Immortal&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FCongratulations%2520Demo%2520for%2520SPLiT!%2520by%2520Widget%2520%2526%2520Immortal%2520(PD).z64",
     "gameId": "n64-pd-congratulations-demo-for-split-by-widget-immortal",
     "platform": "N64",
     "retroClient": true,
@@ -5857,7 +5857,7 @@ window.appData = [
       "ja": "Connect 4(Alpha 5 4 17) は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FConnect%25204(alpha_5-4-17).nes&name=Connect%204(Alpha%205%204%2017)&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FConnect%25204(alpha_5-4-17).nes",
     "gameId": "nes-connect-4-alpha-5-4-17",
     "platform": "NES",
     "retroClient": true,
@@ -5896,7 +5896,7 @@ window.appData = [
       "ja": "Copper は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fcopper.gba&name=Copper&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fcopper.gba",
     "gameId": "gba-copper",
     "platform": "GBA",
     "retroClient": true,
@@ -5919,7 +5919,7 @@ window.appData = [
       "ja": "Corporation 1st Intro, The by i_savant は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FCorporation%25201st%2520Intro%252C%2520The%2520by%2520i_savant%2520(PD).z64&name=Corporation%201st%20Intro%2C%20The%20by%20i_savant&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FCorporation%25201st%2520Intro%252C%2520The%2520by%2520i_savant%2520(PD).z64",
     "gameId": "n64-pd-corporation-1st-intro-the-by-i-savant",
     "platform": "N64",
     "retroClient": true,
@@ -5942,7 +5942,7 @@ window.appData = [
       "ja": "Corporation 2nd Intro, The by TS_Garp は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FCorporation%25202nd%2520Intro%252C%2520The%2520by%2520TS_Garp%2520(PD).z64&name=Corporation%202nd%20Intro%2C%20The%20by%20TS_Garp&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FCorporation%25202nd%2520Intro%252C%2520The%2520by%2520TS_Garp%2520(PD).z64",
     "gameId": "n64-pd-corporation-2nd-intro-the-by-ts-garp",
     "platform": "N64",
     "retroClient": true,
@@ -5965,7 +5965,7 @@ window.appData = [
       "ja": "Corporation XMAS Demo '99, The by TS_Garp は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FCorporation%2520XMAS%2520Demo%2520'99%252C%2520The%2520by%2520TS_Garp%2520(PD).z64&name=Corporation%20XMAS%20Demo%20'99%2C%20The%20by%20TS_Garp&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FCorporation%2520XMAS%2520Demo%2520'99%252C%2520The%2520by%2520TS_Garp%2520(PD).z64",
     "gameId": "n64-pd-corporation-xmas-demo-99-the-by-ts-garp",
     "platform": "N64",
     "retroClient": true,
@@ -6004,7 +6004,7 @@ window.appData = [
       "ja": "Cosmic Attack (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCosmic%2520Attack%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Cosmic%20Attack%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCosmic%2520Attack%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-cosmic-attack-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -6027,7 +6027,7 @@ window.appData = [
       "ja": "Crash は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCrash%2520(PD).gb&name=Crash&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCrash%2520(PD).gb",
     "gameId": "gb-crash",
     "platform": "GB",
     "retroClient": true,
@@ -6050,7 +6050,7 @@ window.appData = [
       "ja": "Crayon Battles は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fcrayon%2520battles.gba&name=Crayon%20Battles&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fcrayon%2520battles.gba",
     "gameId": "gba-crayon-battles",
     "platform": "GBA",
     "retroClient": true,
@@ -6089,7 +6089,7 @@ window.appData = [
       "ja": "Crazy Zone (1) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCrazy%2520Zone%2520(1)%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Crazy%20Zone%20(1)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCrazy%2520Zone%2520(1)%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-crazy-zone-1",
     "platform": "GBC",
     "retroClient": true,
@@ -6112,7 +6112,7 @@ window.appData = [
       "ja": "Crazy Zone (2) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCrazy%2520Zone%2520(2)%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Crazy%20Zone%20(2)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCrazy%2520Zone%2520(2)%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-crazy-zone-2",
     "platform": "GBC",
     "retroClient": true,
@@ -6135,7 +6135,7 @@ window.appData = [
       "ja": "Crazycars は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fcrazycars.smd&name=Crazycars&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fcrazycars.smd",
     "gameId": "gen-crazycars",
     "platform": "GEN",
     "retroClient": true,
@@ -6158,7 +6158,7 @@ window.appData = [
       "ja": "Crazydriver は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fcrazydriver.smd&name=Crazydriver&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fcrazydriver.smd",
     "gameId": "gen-crazydriver",
     "platform": "GEN",
     "retroClient": true,
@@ -6181,7 +6181,7 @@ window.appData = [
       "ja": "Cricket は Game Boy のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCricket%2520(PD).gb&name=Cricket&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCricket%2520(PD).gb",
     "gameId": "gb-cricket",
     "platform": "GB",
     "retroClient": true,
@@ -6220,7 +6220,7 @@ window.appData = [
       "ja": "Croom は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fcroom.nes&name=Croom&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fcroom.nes",
     "gameId": "nes-croom",
     "platform": "NES",
     "retroClient": true,
@@ -6243,7 +6243,7 @@ window.appData = [
       "ja": "Crypto は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fcrypto.nes&name=Crypto&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fcrypto.nes",
     "gameId": "nes-crypto",
     "platform": "NES",
     "retroClient": true,
@@ -6266,7 +6266,7 @@ window.appData = [
       "ja": "Cube Demo by MSFTUG は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：83/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FCube%2520Demo%2520by%2520MSFTUG%2520(PD).z64&name=Cube%20Demo%20by%20MSFTUG&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FCube%2520Demo%2520by%2520MSFTUG%2520(PD).z64",
     "gameId": "n64-pd-cube-demo-by-msftug",
     "platform": "N64",
     "retroClient": true,
@@ -6289,7 +6289,7 @@ window.appData = [
       "ja": "Cube Raider は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCube%2520Raider%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Cube%20Raider&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCube%2520Raider%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-cube-raider",
     "platform": "GBC",
     "retroClient": true,
@@ -6312,7 +6312,7 @@ window.appData = [
       "ja": "Cubman は PC Engine のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_pce&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FT16%2FCubMan.pce&name=Cubman&platform=T16&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_pce_fast&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FT16%2FCubMan.pce",
     "gameId": "t16-cubman",
     "platform": "T16",
     "retroClient": true,
@@ -6335,7 +6335,7 @@ window.appData = [
       "ja": "Cutea は Super Nintendo のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Fcutea.smc&name=Cutea&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Fcutea.smc",
     "gameId": "snes-cutea",
     "platform": "SNES",
     "retroClient": true,
@@ -6358,7 +6358,7 @@ window.appData = [
       "ja": "Cwan 4 (Checkers) は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCwan%25204%2520(Checkers)%2520(PD)%2520%255BC%255D.gbc&name=Cwan%204%20(Checkers)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCwan%25204%2520(Checkers)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-cwan-4-checkers",
     "platform": "GBC",
     "retroClient": true,
@@ -6381,7 +6381,7 @@ window.appData = [
       "ja": "Cyberball は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCyberball%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Cyberball&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCyberball%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-cyberball",
     "platform": "GBC",
     "retroClient": true,
@@ -6404,7 +6404,7 @@ window.appData = [
       "ja": "Cybersquash は Game Boy のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2Fcybersquash.gb&name=Cybersquash&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2Fcybersquash.gb",
     "gameId": "gb-cybersquash",
     "platform": "GB",
     "retroClient": true,
@@ -6427,7 +6427,7 @@ window.appData = [
       "ja": "Cyo は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fcyo.nes&name=Cyo&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fcyo.nes",
     "gameId": "nes-cyo",
     "platform": "NES",
     "retroClient": true,
@@ -6450,7 +6450,7 @@ window.appData = [
       "ja": "Dabg は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fdabg.nes&name=Dabg&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fdabg.nes",
     "gameId": "nes-dabg",
     "platform": "NES",
     "retroClient": true,
@@ -6506,7 +6506,7 @@ window.appData = [
       "ja": "Dario は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FDARIO.gba&name=Dario&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FDARIO.gba",
     "gameId": "gba-dario",
     "platform": "GBA",
     "retroClient": true,
@@ -6545,7 +6545,7 @@ window.appData = [
       "ja": "Dark Intensions (Quang2000) は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDark%2520Intensions%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc&name=Dark%20Intensions%20(Quang2000)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDark%2520Intensions%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-dark-intensions-quang2000",
     "platform": "GBC",
     "retroClient": true,
@@ -6568,7 +6568,7 @@ window.appData = [
       "ja": "Darts 180 は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDarts%2520180%2520(PD)%2520%255BC%255D.gbc&name=Darts%20180&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDarts%2520180%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-darts-180",
     "platform": "GBC",
     "retroClient": true,
@@ -6591,7 +6591,7 @@ window.appData = [
       "ja": "Dash (Net Yaroze PSX) は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fgames-by-OLEONE%2FDash%2520by%2520OLEONE.zip&name=Dash%20(Net%20Yaroze%20PSX)&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fgames-by-OLEONE%2FDash%2520by%2520OLEONE.zip",
     "gameId": "psx-ia-dash-net-yaroze-psx",
     "platform": "PSX",
     "retroClient": true,
@@ -6630,7 +6630,7 @@ window.appData = [
       "ja": "Dcii Pal は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FDCII-PAL.nes&name=Dcii%20Pal&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FDCII-PAL.nes",
     "gameId": "nes-dcii-pal",
     "platform": "NES",
     "retroClient": true,
@@ -6653,7 +6653,7 @@ window.appData = [
       "ja": "Deadlyneuroef は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FDeadlyNeuroEf.nes&name=Deadlyneuroef&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FDeadlyNeuroEf.nes",
     "gameId": "nes-deadlyneuroef",
     "platform": "NES",
     "retroClient": true,
@@ -6692,7 +6692,7 @@ window.appData = [
       "ja": "Deathball は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fggj-2017-master%2FDeathball.zip&name=Deathball&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fggj-2017-master%2FDeathball.zip",
     "gameId": "psx-ia-deathball",
     "platform": "PSX",
     "retroClient": true,
@@ -6715,7 +6715,7 @@ window.appData = [
       "ja": "Debrisdodger は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fdebrisdodger.nes&name=Debrisdodger&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fdebrisdodger.nes",
     "gameId": "nes-debrisdodger",
     "platform": "NES",
     "retroClient": true,
@@ -6738,7 +6738,7 @@ window.appData = [
       "ja": "Deep Scan は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDeep%2520Scan%2520(PD)%2520%255BC%255D.gbc&name=Deep%20Scan&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDeep%2520Scan%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-deep-scan",
     "platform": "GBC",
     "retroClient": true,
@@ -6761,7 +6761,7 @@ window.appData = [
       "ja": "Defender Of The Crown は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDefender%2520of%2520the%2520Crown%2520(PD)%2520%255BC%255D.gbc&name=Defender%20Of%20The%20Crown&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDefender%2520of%2520the%2520Crown%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-defender-of-the-crown",
     "platform": "GBC",
     "retroClient": true,
@@ -6784,7 +6784,7 @@ window.appData = [
       "ja": "Demo Jeff'S Clock Test は Neo Geo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=fbneo&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FDemo%2520-%2520Jeff's%2520Clock%2520Test%2520(PD).ngp&name=Demo%20Jeff'S%20Clock%20Test&platform=NEO&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=neocd&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FDemo%2520-%2520Jeff's%2520Clock%2520Test%2520(PD).ngp",
     "gameId": "neo-demo-jeff-s-clock-test",
     "platform": "NEO",
     "retroClient": true,
@@ -6807,7 +6807,7 @@ window.appData = [
       "ja": "Derelict64 は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fderelict64.z64&name=Derelict64&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fderelict64.z64",
     "gameId": "n64-derelict64",
     "platform": "N64",
     "retroClient": true,
@@ -6878,7 +6878,7 @@ window.appData = [
       "ja": "Dexanoid は Nintendo 64 のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fdexanoid.v64&name=Dexanoid&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fdexanoid.v64",
     "gameId": "n64-dexanoid",
     "platform": "N64",
     "retroClient": true,
@@ -6901,7 +6901,7 @@ window.appData = [
       "ja": "Dexanoid R1 by Protest Design は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：95/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FDexanoid%2520R1%2520by%2520Protest%2520Design%2520(PD).z64&name=Dexanoid%20R1%20by%20Protest%20Design&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FDexanoid%2520R1%2520by%2520Protest%2520Design%2520(PD).z64",
     "gameId": "n64-pd-dexanoid-r1-by-protest-design",
     "platform": "N64",
     "retroClient": true,
@@ -6940,7 +6940,7 @@ window.appData = [
       "ja": "Diamonds は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FDiamonds.gba&name=Diamonds&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FDiamonds.gba",
     "gameId": "gba-diamonds",
     "platform": "GBA",
     "retroClient": true,
@@ -6963,7 +6963,7 @@ window.appData = [
       "ja": "Digiboy は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDigiBoy%2520(PD)%2520%255BC%255D.gbc&name=Digiboy&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDigiBoy%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-digiboy",
     "platform": "GBC",
     "retroClient": true,
@@ -6986,7 +6986,7 @@ window.appData = [
       "ja": "Dimension Of Miracles (Quang2000) は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDimension%2520of%2520Miracles%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc&name=Dimension%20Of%20Miracles%20(Quang2000)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDimension%2520of%2520Miracles%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-dimension-of-miracles-quang2000",
     "platform": "GBC",
     "retroClient": true,
@@ -7009,7 +7009,7 @@ window.appData = [
       "ja": "Disk Writer は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fdisk_writer.nes&name=Disk%20Writer&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fdisk_writer.nes",
     "gameId": "nes-disk-writer",
     "platform": "NES",
     "retroClient": true,
@@ -7048,7 +7048,7 @@ window.appData = [
       "ja": "Display List Ate My Mind Demo by Kid Stardust は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FDisplay%2520List%2520Ate%2520My%2520Mind%2520Demo%2520by%2520Kid%2520Stardust%2520(PD).z64&name=Display%20List%20Ate%20My%20Mind%20Demo%20by%20Kid%20Stardust&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FDisplay%2520List%2520Ate%2520My%2520Mind%2520Demo%2520by%2520Kid%2520Stardust%2520(PD).z64",
     "gameId": "n64-pd-display-list-ate-my-mind-demo-by-kid-stardust",
     "platform": "N64",
     "retroClient": true,
@@ -7071,7 +7071,7 @@ window.appData = [
       "ja": "Displaywin4 は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fdisplaywin4.nes&name=Displaywin4&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fdisplaywin4.nes",
     "gameId": "nes-displaywin4",
     "platform": "NES",
     "retroClient": true,
@@ -7094,7 +7094,7 @@ window.appData = [
       "ja": "Dlmm Tsf は Nintendo 64 のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FDLMM-TSF.v64&name=Dlmm%20Tsf&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FDLMM-TSF.v64",
     "gameId": "n64-dlmm-tsf",
     "platform": "N64",
     "retroClient": true,
@@ -7117,7 +7117,7 @@ window.appData = [
       "ja": "Dnxmindp は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FDNXMINDP.V64&name=Dnxmindp&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FDNXMINDP.V64",
     "gameId": "n64-dnxmindp",
     "platform": "N64",
     "retroClient": true,
@@ -7157,7 +7157,7 @@ window.appData = [
       "ja": "Don't Be Square は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FDon't%2520Be%2520Square%2520(PD).z64&name=Don't%20Be%20Square&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FDon't%2520Be%2520Square%2520(PD).z64",
     "gameId": "n64-pd-dont-be-square",
     "platform": "N64",
     "retroClient": true,
@@ -7180,7 +7180,7 @@ window.appData = [
       "ja": "Donkey Kong (Nes Conversion) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDonkey%2520Kong%2520(NES%2520Conversion)%2520(PD)%2520%255BC%255D.gbc&name=Donkey%20Kong%20(Nes%20Conversion)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDonkey%2520Kong%2520(NES%2520Conversion)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-donkey-kong-nes-conversion",
     "platform": "GBC",
     "retroClient": true,
@@ -7203,7 +7203,7 @@ window.appData = [
       "ja": "Donkey Kong 3 (Nes Conversion) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDonkey%2520Kong%25203%2520(NES%2520Conversion)%2520(PD)%2520%255BC%255D.gbc&name=Donkey%20Kong%203%20(Nes%20Conversion)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDonkey%2520Kong%25203%2520(NES%2520Conversion)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-donkey-kong-3-nes-conversion",
     "platform": "GBC",
     "retroClient": true,
@@ -7226,7 +7226,7 @@ window.appData = [
       "ja": "Donkey Kong Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：84/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FDonkey%2520Kong%2520Demo%2520(PD).z64&name=Donkey%20Kong%20Demo&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FDonkey%2520Kong%2520Demo%2520(PD).z64",
     "gameId": "n64-pd-donkey-kong-demo",
     "platform": "N64",
     "retroClient": true,
@@ -7249,7 +7249,7 @@ window.appData = [
       "ja": "Doodlebug は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDoodlebug%2520(PD).gb&name=Doodlebug&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDoodlebug%2520(PD).gb",
     "gameId": "gb-doodlebug",
     "platform": "GB",
     "retroClient": true,
@@ -7288,7 +7288,7 @@ window.appData = [
       "ja": "Doom Bresenham は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fdoom_bresenham.v64&name=Doom%20Bresenham&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fdoom_bresenham.v64",
     "gameId": "n64-doom-bresenham",
     "platform": "N64",
     "retroClient": true,
@@ -7311,7 +7311,7 @@ window.appData = [
       "ja": "Doom Nearest Neighbor は Nintendo 64 のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fdoom_nearest_neighbor.v64&name=Doom%20Nearest%20Neighbor&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fdoom_nearest_neighbor.v64",
     "gameId": "n64-doom-nearest-neighbor",
     "platform": "N64",
     "retroClient": true,
@@ -7366,7 +7366,7 @@ window.appData = [
       "ja": "Downforce は Sega Genesis のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fdownforce.smd&name=Downforce&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fdownforce.smd",
     "gameId": "gen-downforce",
     "platform": "GEN",
     "retroClient": true,
@@ -7389,7 +7389,7 @@ window.appData = [
       "ja": "Downhill Ski は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDownhill%2520Ski%2520(PD).gb&name=Downhill%20Ski&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDownhill%2520Ski%2520(PD).gb",
     "gameId": "gb-downhill-ski",
     "platform": "GB",
     "retroClient": true,
@@ -7412,7 +7412,7 @@ window.appData = [
       "ja": "Downward Spiral, The は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDownward%2520Spiral%252C%2520The%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Downward%20Spiral%2C%20The&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDownward%2520Spiral%252C%2520The%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-downward-spiral-the",
     "platform": "GBC",
     "retroClient": true,
@@ -7435,7 +7435,7 @@ window.appData = [
       "ja": "Dracula Xx は PC Engine のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_pce&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FT16%2FDracula%2520XX.pce&name=Dracula%20Xx&platform=T16&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_pce_fast&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FT16%2FDracula%2520XX.pce",
     "gameId": "t16-dracula-xx",
     "platform": "T16",
     "retroClient": true,
@@ -7458,7 +7458,7 @@ window.appData = [
       "ja": "Dragon King by CrowTRobo は Nintendo 64 のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FDragon%2520King%2520by%2520CrowTRobo%2520(PD).z64&name=Dragon%20King%20by%20CrowTRobo&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FDragon%2520King%2520by%2520CrowTRobo%2520(PD).z64",
     "gameId": "n64-pd-dragon-king-by-crowtrobo",
     "platform": "N64",
     "retroClient": true,
@@ -7481,7 +7481,7 @@ window.appData = [
       "ja": "Dragon S Forweb は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fdragon_s_forweb.nes&name=Dragon%20S%20Forweb&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fdragon_s_forweb.nes",
     "gameId": "nes-dragon-s-forweb",
     "platform": "NES",
     "retroClient": true,
@@ -7504,7 +7504,7 @@ window.appData = [
       "ja": "Dragon's Lair Trilogy (PSX Homebrew) は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FPSX_Homebrew_Dragons_Lair_Trilogy%2FPSX%2520Dragons%2520Lair%2520Trilogy.zip&name=Dragon's%20Lair%20Trilogy%20(PSX%20Homebrew)&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FPSX_Homebrew_Dragons_Lair_Trilogy%2FPSX%2520Dragons%2520Lair%2520Trilogy.zip",
     "gameId": "psx-ia-dragon-s-lair-trilogy-psx-homebrew",
     "platform": "PSX",
     "retroClient": true,
@@ -7527,7 +7527,7 @@ window.appData = [
       "ja": "Dragonscastle は Sega Genesis のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fdragonscastle.smd&name=Dragonscastle&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fdragonscastle.smd",
     "gameId": "gen-dragonscastle",
     "platform": "GEN",
     "retroClient": true,
@@ -7550,7 +7550,7 @@ window.appData = [
       "ja": "Drains (Lik Sang) は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDrains%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc&name=Drains%20(Lik%20Sang)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDrains%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-drains-lik-sang",
     "platform": "GBC",
     "retroClient": true,
@@ -7573,7 +7573,7 @@ window.appData = [
       "ja": "Drakaina は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FDrakaina.nes&name=Drakaina&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FDrakaina.nes",
     "gameId": "nes-drakaina",
     "platform": "NES",
     "retroClient": true,
@@ -7596,7 +7596,7 @@ window.appData = [
       "ja": "Draw3 は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fdraw3.nes&name=Draw3&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fdraw3.nes",
     "gameId": "nes-draw3",
     "platform": "NES",
     "retroClient": true,
@@ -7619,7 +7619,7 @@ window.appData = [
       "ja": "Driar は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FDriar.nes&name=Driar&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FDriar.nes",
     "gameId": "nes-driar",
     "platform": "NES",
     "retroClient": true,
@@ -7642,7 +7642,7 @@ window.appData = [
       "ja": "Drunken Pooper (Y2Kode) は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDrunken%2520Pooper%2520(Y2kode)%2520(PD)%2520%255BC%255D.gbc&name=Drunken%20Pooper%20(Y2Kode)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDrunken%2520Pooper%2520(Y2kode)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-drunken-pooper-y2kode",
     "platform": "GBC",
     "retroClient": true,
@@ -7665,7 +7665,7 @@ window.appData = [
       "ja": "Drymouth (Lik Sang) (Y2Kode) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDrymouth%2520(Lik-Sang)%2520(Y2kode)%2520(PD)%2520%255BC%255D.gbc&name=Drymouth%20(Lik%20Sang)%20(Y2Kode)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDrymouth%2520(Lik-Sang)%2520(Y2kode)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-drymouth-lik-sang-y2kode",
     "platform": "GBC",
     "retroClient": true,
@@ -7688,7 +7688,7 @@ window.appData = [
       "ja": "Dscan は GBA のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FDScan.gba&name=Dscan&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FDScan.gba",
     "gameId": "gba-dscan",
     "platform": "GBA",
     "retroClient": true,
@@ -7711,7 +7711,7 @@ window.appData = [
       "ja": "Duel, The は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDuel%252C%2520The%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Duel%2C%20The&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDuel%252C%2520The%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-duel-the",
     "platform": "GBC",
     "retroClient": true,
@@ -7766,7 +7766,7 @@ window.appData = [
       "ja": "Dungeon Escape (1) は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDungeon%2520Escape%2520(1)%2520(PD).gb&name=Dungeon%20Escape%20(1)&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDungeon%2520Escape%2520(1)%2520(PD).gb",
     "gameId": "gb-dungeon-escape-1",
     "platform": "GB",
     "retroClient": true,
@@ -7789,7 +7789,7 @@ window.appData = [
       "ja": "Dushlan は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fdushlan.nes&name=Dushlan&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fdushlan.nes",
     "gameId": "nes-dushlan",
     "platform": "NES",
     "retroClient": true,
@@ -7812,7 +7812,7 @@ window.appData = [
       "ja": "Duux は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDuux%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Duux&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDuux%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-duux",
     "platform": "GBC",
     "retroClient": true,
@@ -7835,7 +7835,7 @@ window.appData = [
       "ja": "Dynamate は Super Nintendo のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Fdynamate.smc&name=Dynamate&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Fdynamate.smc",
     "gameId": "snes-dynamate",
     "platform": "SNES",
     "retroClient": true,
@@ -7858,7 +7858,7 @@ window.appData = [
       "ja": "Dynamite!! (Quang2000) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDynamite!!%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc&name=Dynamite!!%20(Quang2000)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FDynamite!!%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-dynamite-quang2000",
     "platform": "GBC",
     "retroClient": true,
@@ -7881,7 +7881,7 @@ window.appData = [
       "ja": "Dynamix Intro by Widget & Immortal は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FDynamix%2520Intro%2520by%2520Widget%2520%2526%2520Immortal%2520(PD).z64&name=Dynamix%20Intro%20by%20Widget%20%26%20Immortal&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FDynamix%2520Intro%2520by%2520Widget%2520%2526%2520Immortal%2520(PD).z64",
     "gameId": "n64-pd-dynamix-intro-by-widget-immortal",
     "platform": "N64",
     "retroClient": true,
@@ -7904,7 +7904,7 @@ window.appData = [
       "ja": "Dynamix Intro by Widget & Immortal (Hidden Song) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FDynamix%2520Intro%2520by%2520Widget%2520%2526%2520Immortal%2520(Hidden%2520Song)%2520(PD).z64&name=Dynamix%20Intro%20by%20Widget%20%26%20Immortal%20(Hidden%20Song)&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FDynamix%2520Intro%2520by%2520Widget%2520%2526%2520Immortal%2520(Hidden%2520Song)%2520(PD).z64",
     "gameId": "n64-pd-dynamix-intro-by-widget-immortal-hidden-song",
     "platform": "N64",
     "retroClient": true,
@@ -7927,7 +7927,7 @@ window.appData = [
       "ja": "Dynamix Readme by Widget & Immortal は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FDynamix%2520Readme%2520by%2520Widget%2520%2526%2520Immortal%2520(PD).z64&name=Dynamix%20Readme%20by%20Widget%20%26%20Immortal&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FDynamix%2520Readme%2520by%2520Widget%2520%2526%2520Immortal%2520(PD).z64",
     "gameId": "n64-pd-dynamix-readme-by-widget-immortal",
     "platform": "N64",
     "retroClient": true,
@@ -7966,7 +7966,7 @@ window.appData = [
       "ja": "Eatfish は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FEatfish%2520by%2520Maoshan.nes&name=Eatfish&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FEatfish%2520by%2520Maoshan.nes",
     "gameId": "nes-eatfish",
     "platform": "NES",
     "retroClient": true,
@@ -8006,7 +8006,7 @@ window.appData = [
       "ja": "Effigy (Bung V4) は Game Boy のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FEffigy%2520(Bung%2520V4)%2520(PD).gb&name=Effigy%20(Bung%20V4)&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FEffigy%2520(Bung%2520V4)%2520(PD).gb",
     "gameId": "gb-effigy-bung-v4",
     "platform": "GB",
     "retroClient": true,
@@ -8029,7 +8029,7 @@ window.appData = [
       "ja": "Efp は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fefp.nes&name=Efp&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fefp.nes",
     "gameId": "nes-efp",
     "platform": "NES",
     "retroClient": true,
@@ -8052,7 +8052,7 @@ window.appData = [
       "ja": "Egg Racer (Lik Sang) は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FEgg%2520Racer%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc&name=Egg%20Racer%20(Lik%20Sang)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FEgg%2520Racer%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-egg-racer-lik-sang",
     "platform": "GBC",
     "retroClient": true,
@@ -8075,7 +8075,7 @@ window.appData = [
       "ja": "Ehgba は GBA のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FEHGBA.gba&name=Ehgba&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FEHGBA.gba",
     "gameId": "gba-ehgba",
     "platform": "GBA",
     "retroClient": true,
@@ -8098,7 +8098,7 @@ window.appData = [
       "ja": "Elemental Fighter は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FElemental%2520Fighter%2520By%2520SkyRank%2520Games%2520(PD)%2520%255BC%255D.gbc&name=Elemental%20Fighter&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FElemental%2520Fighter%2520By%2520SkyRank%2520Games%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-elemental-fighter",
     "platform": "GBC",
     "retroClient": true,
@@ -8121,7 +8121,7 @@ window.appData = [
       "ja": "Elevator Madness (V0.10 Pr) [Hb] は Super Nintendo のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FElevator%2520Madness%2520(v0.10%2520PR)%2520%255BHB%255D.smc&name=Elevator%20Madness%20(V0.10%20Pr)%20%5BHb%5D&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FElevator%2520Madness%2520(v0.10%2520PR)%2520%255BHB%255D.smc",
     "gameId": "snes-elevator-madness-v0-10-pr-hb",
     "platform": "SNES",
     "retroClient": true,
@@ -8144,7 +8144,7 @@ window.appData = [
       "ja": "Elite は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FELITE.NES&name=Elite&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FELITE.NES",
     "gameId": "nes-elite",
     "platform": "NES",
     "retroClient": true,
@@ -8167,7 +8167,7 @@ window.appData = [
       "ja": "Emotion は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Femotion_202203%2Fpsx.zip&name=Emotion&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Femotion_202203%2Fpsx.zip",
     "gameId": "psx-ia-emotion",
     "platform": "PSX",
     "retroClient": true,
@@ -8206,7 +8206,7 @@ window.appData = [
       "ja": "Errorrush は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Ferrorrush.smd&name=Errorrush&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Ferrorrush.smd",
     "gameId": "gen-errorrush",
     "platform": "GEN",
     "retroClient": true,
@@ -8245,7 +8245,7 @@ window.appData = [
       "ja": "Escape from the North は PlayStation のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Feftn10%2Feftn10.zip&name=Escape%20from%20the%20North&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Feftn10%2Feftn10.zip",
     "gameId": "psx-ia-escape-from-the-north",
     "platform": "PSX",
     "retroClient": true,
@@ -8268,7 +8268,7 @@ window.appData = [
       "ja": "Eskupelota (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FEskupelota%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Eskupelota%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FEskupelota%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-eskupelota-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -8291,7 +8291,7 @@ window.appData = [
       "ja": "Eur 1Tro は Nintendo 64 のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Feur-1tro.v64&name=Eur%201Tro&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Feur-1tro.v64",
     "gameId": "n64-eur-1tro",
     "platform": "N64",
     "retroClient": true,
@@ -8314,7 +8314,7 @@ window.appData = [
       "ja": "Eurasia First N64 Intro by Sispeo は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FEurasia%2520First%2520N64%2520Intro%2520by%2520Sispeo%2520(PD).z64&name=Eurasia%20First%20N64%20Intro%20by%20Sispeo&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FEurasia%2520First%2520N64%2520Intro%2520by%2520Sispeo%2520(PD).z64",
     "gameId": "n64-pd-eurasia-first-n64-intro-by-sispeo",
     "platform": "N64",
     "retroClient": true,
@@ -8337,7 +8337,7 @@ window.appData = [
       "ja": "Eurasia Intro by Ste は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FEurasia%2520Intro%2520by%2520Ste%2520(PD).z64&name=Eurasia%20Intro%20by%20Ste&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FEurasia%2520Intro%2520by%2520Ste%2520(PD).z64",
     "gameId": "n64-pd-eurasia-intro-by-ste",
     "platform": "N64",
     "retroClient": true,
@@ -8360,7 +8360,7 @@ window.appData = [
       "ja": "Eva Pong は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FEVA%2520Pong%2520(PD).gb&name=Eva%20Pong&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FEVA%2520Pong%2520(PD).gb",
     "gameId": "gb-eva-pong",
     "platform": "GB",
     "retroClient": true,
@@ -8383,7 +8383,7 @@ window.appData = [
       "ja": "Evoke2010 Logo Zoomer は Super Nintendo のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Fevoke2010_logo_zoomer.sfc&name=Evoke2010%20Logo%20Zoomer&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Fevoke2010_logo_zoomer.sfc",
     "gameId": "snes-evoke2010-logo-zoomer",
     "platform": "SNES",
     "retroClient": true,
@@ -8406,7 +8406,7 @@ window.appData = [
       "ja": "Explode Demo by NaN は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：83/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FExplode%2520Demo%2520by%2520NaN%2520(PD).z64&name=Explode%20Demo%20by%20NaN&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FExplode%2520Demo%2520by%2520NaN%2520(PD).z64",
     "gameId": "n64-pd-explode-demo-by-nan",
     "platform": "N64",
     "retroClient": true,
@@ -8445,7 +8445,7 @@ window.appData = [
       "ja": "Fall Down は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFall%2520Down%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Fall%20Down&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFall%2520Down%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-fall-down",
     "platform": "GBC",
     "retroClient": true,
@@ -8468,7 +8468,7 @@ window.appData = [
       "ja": "Falldown は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FFALLDOWN.NES&name=Falldown&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FFALLDOWN.NES",
     "gameId": "nes-falldown",
     "platform": "NES",
     "retroClient": true,
@@ -8491,7 +8491,7 @@ window.appData = [
       "ja": "Falling は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ffalling.nes&name=Falling&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ffalling.nes",
     "gameId": "nes-falling",
     "platform": "NES",
     "retroClient": true,
@@ -8514,7 +8514,7 @@ window.appData = [
       "ja": "Famidash Huge Man V1.2.8 は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FFamidash%2520-%2520Huge%2520Man%2520v1.2.8.nes&name=Famidash%20Huge%20Man%20V1.2.8&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FFamidash%2520-%2520Huge%2520Man%2520v1.2.8.nes",
     "gameId": "nes-famidash-huge-man-v1-2-8",
     "platform": "NES",
     "retroClient": true,
@@ -8537,7 +8537,7 @@ window.appData = [
       "ja": "Fcube は Nintendo 64 のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Ffcube.v64&name=Fcube&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Ffcube.v64",
     "gameId": "n64-fcube",
     "platform": "N64",
     "retroClient": true,
@@ -8560,7 +8560,7 @@ window.appData = [
       "ja": "Fff は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ffff.nes&name=Fff&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ffff.nes",
     "gameId": "nes-fff",
     "platform": "NES",
     "retroClient": true,
@@ -8583,7 +8583,7 @@ window.appData = [
       "ja": "Fhbg は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FFHBG.nes&name=Fhbg&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FFHBG.nes",
     "gameId": "nes-fhbg",
     "platform": "NES",
     "retroClient": true,
@@ -8606,7 +8606,7 @@ window.appData = [
       "ja": "Fighter F8000 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ffighter_f8000.nes&name=Fighter%20F8000&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ffighter_f8000.nes",
     "gameId": "nes-fighter-f8000",
     "platform": "NES",
     "retroClient": true,
@@ -8629,7 +8629,7 @@ window.appData = [
       "ja": "Filthy Kitchen は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ffilthy-kitchen.nes&name=Filthy%20Kitchen&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ffilthy-kitchen.nes",
     "gameId": "nes-filthy-kitchen",
     "platform": "NES",
     "retroClient": true,
@@ -8652,7 +8652,7 @@ window.appData = [
       "ja": "Filthykitchen は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ffilthykitchen.nes&name=Filthykitchen&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ffilthykitchen.nes",
     "gameId": "nes-filthykitchen",
     "platform": "NES",
     "retroClient": true,
@@ -8675,7 +8675,7 @@ window.appData = [
       "ja": "Final Blade (Y2Kode) は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFinal%2520Blade%2520by%2520Aaron%2520Pendley%2520and%2520Sam%2520Gage%2520(Y2kode)%2520(PD)%2520%255BC%255D.gbc&name=Final%20Blade%20(Y2Kode)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFinal%2520Blade%2520by%2520Aaron%2520Pendley%2520and%2520Sam%2520Gage%2520(Y2kode)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-final-blade-y2kode",
     "platform": "GBC",
     "retroClient": true,
@@ -8698,7 +8698,7 @@ window.appData = [
       "ja": "Fire Demo by Lac は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：84/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FFire%2520Demo%2520by%2520Lac%2520(PD).z64&name=Fire%20Demo%20by%20Lac&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FFire%2520Demo%2520by%2520Lac%2520(PD).z64",
     "gameId": "n64-pd-fire-demo-by-lac",
     "platform": "N64",
     "retroClient": true,
@@ -8721,7 +8721,7 @@ window.appData = [
       "ja": "Fire Gear は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFire%2520Gear%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Fire%20Gear&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFire%2520Gear%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-fire-gear",
     "platform": "GBC",
     "retroClient": true,
@@ -8744,7 +8744,7 @@ window.appData = [
       "ja": "Firetag V.04 は PC Engine のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_pce&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FT16%2FFireTag%2520V.04%2520(PD).pce&name=Firetag%20V.04&platform=T16&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_pce_fast&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FT16%2FFireTag%2520V.04%2520(PD).pce",
     "gameId": "t16-firetag-v-04",
     "platform": "T16",
     "retroClient": true,
@@ -8767,7 +8767,7 @@ window.appData = [
       "ja": "FireTrakker は PlayStation のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Ffiretrakker%2Ffiretrakker.zip&name=FireTrakker&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Ffiretrakker%2Ffiretrakker.zip",
     "gameId": "psx-ia-firetrakker",
     "platform": "PSX",
     "retroClient": true,
@@ -8790,7 +8790,7 @@ window.appData = [
       "ja": "Fireworks Demo by CrowTRobo は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：83/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FFireworks%2520Demo%2520by%2520CrowTRobo%2520(PD).z64&name=Fireworks%20Demo%20by%20CrowTRobo&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FFireworks%2520Demo%2520by%2520CrowTRobo%2520(PD).z64",
     "gameId": "n64-pd-fireworks-demo-by-crowtrobo",
     "platform": "N64",
     "retroClient": true,
@@ -8813,7 +8813,7 @@ window.appData = [
       "ja": "Fish は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FFISH.V64&name=Fish&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FFISH.V64",
     "gameId": "n64-fish",
     "platform": "N64",
     "retroClient": true,
@@ -8836,7 +8836,7 @@ window.appData = [
       "ja": "Fish Demo by NaN は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：85/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FFish%2520Demo%2520by%2520NaN%2520(PD).z64&name=Fish%20Demo%20by%20NaN&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FFish%2520Demo%2520by%2520NaN%2520(PD).z64",
     "gameId": "n64-pd-fish-demo-by-nan",
     "platform": "N64",
     "retroClient": true,
@@ -8859,7 +8859,7 @@ window.appData = [
       "ja": "Fissionfailure64 は Nintendo 64 のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FFissionFailure64.z64&name=Fissionfailure64&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FFissionFailure64.z64",
     "gameId": "n64-fissionfailure64",
     "platform": "N64",
     "retroClient": true,
@@ -8882,7 +8882,7 @@ window.appData = [
       "ja": "Fitzy は GBA のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FFitzy.gba&name=Fitzy&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FFitzy.gba",
     "gameId": "gba-fitzy",
     "platform": "GBA",
     "retroClient": true,
@@ -8921,7 +8921,7 @@ window.appData = [
       "ja": "Fixitfelixjr は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Ffixitfelixjr.smd&name=Fixitfelixjr&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Ffixitfelixjr.smd",
     "gameId": "gen-fixitfelixjr",
     "platform": "GEN",
     "retroClient": true,
@@ -8944,7 +8944,7 @@ window.appData = [
       "ja": "Flame は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FFlame.nes&name=Flame&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FFlame.nes",
     "gameId": "nes-flame",
     "platform": "NES",
     "retroClient": true,
@@ -8967,7 +8967,7 @@ window.appData = [
       "ja": "Flappy Adventure X は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fflappy-adventure-x-main%2FFADVXISO.zip&name=Flappy%20Adventure%20X&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fflappy-adventure-x-main%2FFADVXISO.zip",
     "gameId": "psx-ia-flappy-adventure-x",
     "platform": "PSX",
     "retroClient": true,
@@ -8990,7 +8990,7 @@ window.appData = [
       "ja": "Flappybird は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fflappybird.nes&name=Flappybird&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fflappybird.nes",
     "gameId": "nes-flappybird",
     "platform": "NES",
     "retroClient": true,
@@ -9013,7 +9013,7 @@ window.appData = [
       "ja": "Flappyblock は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fflappyblock.nes&name=Flappyblock&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fflappyblock.nes",
     "gameId": "nes-flappyblock",
     "platform": "NES",
     "retroClient": true,
@@ -9036,7 +9036,7 @@ window.appData = [
       "ja": "Flappyjack は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fflappyjack.nes&name=Flappyjack&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fflappyjack.nes",
     "gameId": "nes-flappyjack",
     "platform": "NES",
     "retroClient": true,
@@ -9075,7 +9075,7 @@ window.appData = [
       "ja": "Flood は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFlood%2520(PD)%2520%255BC%255D.gbc&name=Flood&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFlood%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-flood",
     "platform": "GBC",
     "retroClient": true,
@@ -9098,7 +9098,7 @@ window.appData = [
       "ja": "Flood 64 は Nintendo 64 のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FFlood-64.z64&name=Flood%2064&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FFlood-64.z64",
     "gameId": "n64-flood-64",
     "platform": "N64",
     "retroClient": true,
@@ -9121,7 +9121,7 @@ window.appData = [
       "ja": "Floofysheepie は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ffloofysheepie.nes&name=Floofysheepie&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ffloofysheepie.nes",
     "gameId": "nes-floofysheepie",
     "platform": "NES",
     "retroClient": true,
@@ -9144,7 +9144,7 @@ window.appData = [
       "ja": "Fogworld USA Demo by Horizon64 は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FFogworld%2520USA%2520Demo%2520by%2520Horizon64%2520(PD).z64&name=Fogworld%20USA%20Demo%20by%20Horizon64&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FFogworld%2520USA%2520Demo%2520by%2520Horizon64%2520(PD).z64",
     "gameId": "n64-pd-fogworld-usa-demo-by-horizon64",
     "platform": "N64",
     "retroClient": true,
@@ -9167,7 +9167,7 @@ window.appData = [
       "ja": "For Points は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FFor%2520Points.nes&name=For%20Points&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FFor%2520Points.nes",
     "gameId": "nes-for-points",
     "platform": "NES",
     "retroClient": true,
@@ -9190,7 +9190,7 @@ window.appData = [
       "ja": "Forpoints は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fforpoints.nes&name=Forpoints&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fforpoints.nes",
     "gameId": "nes-forpoints",
     "platform": "NES",
     "retroClient": true,
@@ -9229,7 +9229,7 @@ window.appData = [
       "ja": "FR-Minus-01 は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Ffr-minus-01-2000-farbrausch-pd%2FFR-Minus-01%2520(2000)(Farbrausch)(PD).zip&name=FR-Minus-01&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Ffr-minus-01-2000-farbrausch-pd%2FFR-Minus-01%2520(2000)(Farbrausch)(PD).zip",
     "gameId": "psx-ia-fr-minus-01",
     "platform": "PSX",
     "retroClient": true,
@@ -9252,7 +9252,7 @@ window.appData = [
       "ja": "Fractal (V1.1) は Neo Geo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=fbneo&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FFractal%2520(V1.1)%2520(PD).ngp&name=Fractal%20(V1.1)&platform=NEO&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=neocd&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FFractal%2520(V1.1)%2520(PD).ngp",
     "gameId": "neo-fractal-v1-1",
     "platform": "NEO",
     "retroClient": true,
@@ -9275,7 +9275,7 @@ window.appData = [
       "ja": "Fractal Zoomer Demo by RedboX は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：87/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FFractal%2520Zoomer%2520Demo%2520by%2520RedboX%2520(PD).z64&name=Fractal%20Zoomer%20Demo%20by%20RedboX&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FFractal%2520Zoomer%2520Demo%2520by%2520RedboX%2520(PD).z64",
     "gameId": "n64-pd-fractal-zoomer-demo-by-redbox",
     "platform": "N64",
     "retroClient": true,
@@ -9378,7 +9378,7 @@ window.appData = [
       "ja": "Freekworld BBS Intro by Rene は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FFreekworld%2520BBS%2520Intro%2520by%2520Rene%2520(PD).z64&name=Freekworld%20BBS%20Intro%20by%20Rene&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FFreekworld%2520BBS%2520Intro%2520by%2520Rene%2520(PD).z64",
     "gameId": "n64-pd-freekworld-bbs-intro-by-rene",
     "platform": "N64",
     "retroClient": true,
@@ -9401,7 +9401,7 @@ window.appData = [
       "ja": "Freekworld New Intro by Ste は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FFreekworld%2520New%2520Intro%2520by%2520Ste%2520(PD).z64&name=Freekworld%20New%20Intro%20by%20Ste&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FFreekworld%2520New%2520Intro%2520by%2520Ste%2520(PD).z64",
     "gameId": "n64-pd-freekworld-new-intro-by-ste",
     "platform": "N64",
     "retroClient": true,
@@ -9424,7 +9424,7 @@ window.appData = [
       "ja": "Friendship Demo by Renderman は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FFriendship%2520Demo%2520by%2520Renderman%2520(PD).z64&name=Friendship%20Demo%20by%20Renderman&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FFriendship%2520Demo%2520by%2520Renderman%2520(PD).z64",
     "gameId": "n64-pd-friendship-demo-by-renderman",
     "platform": "N64",
     "retroClient": true,
@@ -9447,7 +9447,7 @@ window.appData = [
       "ja": "Friki Race は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFriki%2520Race%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Friki%20Race&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFriki%2520Race%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-friki-race",
     "platform": "GBC",
     "retroClient": true,
@@ -9470,7 +9470,7 @@ window.appData = [
       "ja": "Frode は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFrode%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Frode&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFrode%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-frode",
     "platform": "GBC",
     "retroClient": true,
@@ -9493,7 +9493,7 @@ window.appData = [
       "ja": "Frognes は Super Nintendo のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FFROGNES_.smc&name=Frognes&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FFROGNES_.smc",
     "gameId": "snes-frognes",
     "platform": "SNES",
     "retroClient": true,
@@ -9516,7 +9516,7 @@ window.appData = [
       "ja": "Frogs は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFrogs%2520(PD)%2520%255BC%255D.gbc&name=Frogs&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFrogs%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-frogs",
     "platform": "GBC",
     "retroClient": true,
@@ -9539,7 +9539,7 @@ window.appData = [
       "ja": "From Below 2020 09 16 V 1 0 0 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ffrom_below_2020_09_16_v_1_0_0.nes&name=From%20Below%202020%2009%2016%20V%201%200%200&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ffrom_below_2020_09_16_v_1_0_0.nes",
     "gameId": "nes-from-below-2020-09-16-v-1-0-0",
     "platform": "NES",
     "retroClient": true,
@@ -9562,7 +9562,7 @@ window.appData = [
       "ja": "Fromage は PlayStation のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Ffromage-0.93e%2Ffromage-0.93e.zip&name=Fromage&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Ffromage-0.93e%2Ffromage-0.93e.zip",
     "gameId": "psx-ia-fromage",
     "platform": "PSX",
     "retroClient": true,
@@ -9585,7 +9585,7 @@ window.appData = [
       "ja": "Frox は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFrox%2520(PD)%2520%255BC%255D.gbc&name=Frox&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFrox%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-frox",
     "platform": "GBC",
     "retroClient": true,
@@ -9608,7 +9608,7 @@ window.appData = [
       "ja": "Fruit は GBA のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Ffruit.gba&name=Fruit&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Ffruit.gba",
     "gameId": "gba-fruit",
     "platform": "GBA",
     "retroClient": true,
@@ -9631,7 +9631,7 @@ window.appData = [
       "ja": "Fruit Spin V1.0 は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFruit%2520Spin%2520V1.0%2520(PD)%2520%255BC%255D.gbc&name=Fruit%20Spin%20V1.0&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFruit%2520Spin%2520V1.0%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-fruit-spin-v1-0",
     "platform": "GBC",
     "retroClient": true,
@@ -9654,7 +9654,7 @@ window.appData = [
       "ja": "Function は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FFunction.nes&name=Function&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FFunction.nes",
     "gameId": "nes-function",
     "platform": "NES",
     "retroClient": true,
@@ -9677,7 +9677,7 @@ window.appData = [
       "ja": "Funnel Cube Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：83/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FFunnel%2520Cube%2520Demo%2520(PD).z64&name=Funnel%20Cube%20Demo&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FFunnel%2520Cube%2520Demo%2520(PD).z64",
     "gameId": "n64-pd-funnel-cube-demo",
     "platform": "N64",
     "retroClient": true,
@@ -9700,7 +9700,7 @@ window.appData = [
       "ja": "Fw Intro は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FFW-INTRO.V64&name=Fw%20Intro&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FFW-INTRO.V64",
     "gameId": "n64-fw-intro",
     "platform": "N64",
     "retroClient": true,
@@ -9723,7 +9723,7 @@ window.appData = [
       "ja": "Fx Hammer Editor V11 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFX%2520Hammer%2520Editor%2520v11%2520by%2520Aleksi%2520Eeben%2520(PD)%2520%255BC%255D.gbc&name=Fx%20Hammer%20Editor%20V11&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFX%2520Hammer%2520Editor%2520v11%2520by%2520Aleksi%2520Eeben%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-fx-hammer-editor-v11",
     "platform": "GBC",
     "retroClient": true,
@@ -9746,7 +9746,7 @@ window.appData = [
       "ja": "Fx Shooter G Minirpg2 Story (Y2Kode) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFX%2520Shooter%2520G%2520-%2520MiniRPG2%2520Story%2520(Y2kode)%2520(PD)%2520%255BC%255D.gbc&name=Fx%20Shooter%20G%20Minirpg2%20Story%20(Y2Kode)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFX%2520Shooter%2520G%2520-%2520MiniRPG2%2520Story%2520(Y2kode)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-fx-shooter-g-minirpg2-story-y2kode",
     "platform": "GBC",
     "retroClient": true,
@@ -9769,7 +9769,7 @@ window.appData = [
       "ja": "Fzoom は Nintendo 64 のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FFZOOM.V64&name=Fzoom&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FFZOOM.V64",
     "gameId": "n64-fzoom",
     "platform": "N64",
     "retroClient": true,
@@ -9792,7 +9792,7 @@ window.appData = [
       "ja": "Galaga Demo は Game Boy のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGalaga%2520Demo%2520(PD).gb&name=Galaga%20Demo&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGalaga%2520Demo%2520(PD).gb",
     "gameId": "gb-galaga-demo",
     "platform": "GB",
     "retroClient": true,
@@ -9815,7 +9815,7 @@ window.appData = [
       "ja": "Galaxia は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGalaxia%2520(PD)%2520%255BC%255D.gbc&name=Galaxia&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGalaxia%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-galaxia",
     "platform": "GBC",
     "retroClient": true,
@@ -9838,7 +9838,7 @@ window.appData = [
       "ja": "Galaxxon は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fgalaxxon.nes&name=Galaxxon&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fgalaxxon.nes",
     "gameId": "nes-galaxxon",
     "platform": "NES",
     "retroClient": true,
@@ -9861,7 +9861,7 @@ window.appData = [
       "ja": "Galaxy は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGalaxy%2520(PD)%2520%255BC%255D.gbc&name=Galaxy&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGalaxy%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-galaxy",
     "platform": "GBC",
     "retroClient": true,
@@ -9884,7 +9884,7 @@ window.appData = [
       "ja": "Galaxy Patrol は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fgalaxy_patrol.nes&name=Galaxy%20Patrol&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fgalaxy_patrol.nes",
     "gameId": "nes-galaxy-patrol",
     "platform": "NES",
     "retroClient": true,
@@ -9907,7 +9907,7 @@ window.appData = [
       "ja": "Gameboy Asteroid Treasure Hunt (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Asteroid%2520-%2520Treasure%2520Hunt%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Asteroid%20Treasure%20Hunt%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Asteroid%2520-%2520Treasure%2520Hunt%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-asteroid-treasure-hunt-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -9930,7 +9930,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Bajki I Przypowiesci は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Bajki%2520i%2520Przypowiesci%2520by%2520Ignacy%2520Krasicki%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Bajki%20I%20Przypowiesci&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Bajki%2520i%2520Przypowiesci%2520by%2520Ignacy%2520Krasicki%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-bajki-i-przypowiesci",
     "platform": "GBC",
     "retroClient": true,
@@ -9953,7 +9953,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Faraon Tom 1 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Faraon%2520Tom%25201%2520by%2520Boleslaw%2520Prus%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Faraon%20Tom%201&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Faraon%2520Tom%25201%2520by%2520Boleslaw%2520Prus%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-faraon-tom-1",
     "platform": "GBC",
     "retroClient": true,
@@ -9976,7 +9976,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Faraon Tom 2 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Faraon%2520Tom%25202%2520by%2520Boleslaw%2520Prus%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Faraon%20Tom%202&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Faraon%2520Tom%25202%2520by%2520Boleslaw%2520Prus%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-faraon-tom-2",
     "platform": "GBC",
     "retroClient": true,
@@ -9999,7 +9999,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Faraon Tom 3 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Faraon%2520Tom%25203%2520by%2520Boleslaw%2520Prus%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Faraon%20Tom%203&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Faraon%2520Tom%25203%2520by%2520Boleslaw%2520Prus%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-faraon-tom-3",
     "platform": "GBC",
     "retroClient": true,
@@ -10022,7 +10022,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Hobbit は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Hobbit%2520by%2520J.R.R.%2520Tolkien%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Hobbit&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Hobbit%2520by%2520J.R.R.%2520Tolkien%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-hobbit",
     "platform": "GBC",
     "retroClient": true,
@@ -10045,7 +10045,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Kariera Nikodema Dyzmy は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Kariera%2520Nikodema%2520Dyzmy%2520by%2520Tadeusz%2520Dolega%2520Mostowicz%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Kariera%20Nikodema%20Dyzmy&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Kariera%2520Nikodema%2520Dyzmy%2520by%2520Tadeusz%2520Dolega%2520Mostowicz%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-kariera-nikodema-dyzmy",
     "platform": "GBC",
     "retroClient": true,
@@ -10068,7 +10068,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Lalka Tom 1 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Lalka%2520Tom%25201%2520by%2520Boleslaw%2520Prus%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Lalka%20Tom%201&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Lalka%2520Tom%25201%2520by%2520Boleslaw%2520Prus%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-lalka-tom-1",
     "platform": "GBC",
     "retroClient": true,
@@ -10091,7 +10091,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Lalka Tom 2 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Lalka%2520Tom%25202%2520by%2520Boleslaw%2520Prus%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Lalka%20Tom%202&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Lalka%2520Tom%25202%2520by%2520Boleslaw%2520Prus%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-lalka-tom-2",
     "platform": "GBC",
     "retroClient": true,
@@ -10114,7 +10114,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Legendy Warszawskie は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Legendy%2520Warszawskie%2520by%2520Artur%2520Oppan%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Legendy%20Warszawskie&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Legendy%2520Warszawskie%2520by%2520Artur%2520Oppan%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-legendy-warszawskie",
     "platform": "GBC",
     "retroClient": true,
@@ -10137,7 +10137,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Ludzie Bezdomni は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Ludzie%2520Bezdomni%2520by%2520Stefan%2520Zeromski%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Ludzie%20Bezdomni&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Ludzie%2520Bezdomni%2520by%2520Stefan%2520Zeromski%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-ludzie-bezdomni",
     "platform": "GBC",
     "retroClient": true,
@@ -10160,7 +10160,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Magiczne Przygody Kubusia Puchatka は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Magiczne%2520Przygody%2520Kubusia%2520Puchatka%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Magiczne%20Przygody%20Kubusia%20Puchatka&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Magiczne%2520Przygody%2520Kubusia%2520Puchatka%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-magiczne-przygody-kubusia-puchatka",
     "platform": "GBC",
     "retroClient": true,
@@ -10183,7 +10183,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Makbet は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Makbet%2520by%2520William%2520Shakespeare%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Makbet&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Makbet%2520by%2520William%2520Shakespeare%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-makbet",
     "platform": "GBC",
     "retroClient": true,
@@ -10206,7 +10206,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Mikolaja Doswiadczynskiego Przypadki は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Mikolaja%2520Doswiadczynskiego%2520Przypadki%2520by%2520Ignacy%2520Krasicki%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Mikolaja%20Doswiadczynskiego%20Przypadki&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Mikolaja%2520Doswiadczynskiego%2520Przypadki%2520by%2520Ignacy%2520Krasicki%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-mikolaja-doswiadczynskiego-przypadki",
     "platform": "GBC",
     "retroClient": true,
@@ -10229,7 +10229,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Ogniem I Mieczem Tom 1 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Ogniem%2520i%2520Mieczem%2520Tom%25201%2520by%2520Henryk%2520Sienkiewicz%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Ogniem%20I%20Mieczem%20Tom%201&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Ogniem%2520i%2520Mieczem%2520Tom%25201%2520by%2520Henryk%2520Sienkiewicz%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-ogniem-i-mieczem-tom-1",
     "platform": "GBC",
     "retroClient": true,
@@ -10252,7 +10252,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Ogniem I Mieczem Tom 2 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Ogniem%2520i%2520Mieczem%2520Tom%25202%2520by%2520Henryk%2520Sienkiewicz%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Ogniem%20I%20Mieczem%20Tom%202&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Ogniem%2520i%2520Mieczem%2520Tom%25202%2520by%2520Henryk%2520Sienkiewicz%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-ogniem-i-mieczem-tom-2",
     "platform": "GBC",
     "retroClient": true,
@@ -10275,7 +10275,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Opowiadania は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Opowiadania%2520by%2520Edgar%2520Alan%2520Poe%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Opowiadania&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Opowiadania%2520by%2520Edgar%2520Alan%2520Poe%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-opowiadania",
     "platform": "GBC",
     "retroClient": true,
@@ -10298,7 +10298,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Opowiesc Wigilijna は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Opowiesc%2520Wigilijna%2520by%2520Charles%2520Dickens%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Opowiesc%20Wigilijna&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Opowiesc%2520Wigilijna%2520by%2520Charles%2520Dickens%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-opowiesc-wigilijna",
     "platform": "GBC",
     "retroClient": true,
@@ -10321,7 +10321,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Otello は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Otello%2520by%2520William%2520Shakespeare%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Otello&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Otello%2520by%2520William%2520Shakespeare%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-otello",
     "platform": "GBC",
     "retroClient": true,
@@ -10344,7 +10344,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Pan Tadeusz は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Pan%2520Tadeusz%2520by%2520Adam%2520Mickiewicz%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Pan%20Tadeusz&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Pan%2520Tadeusz%2520by%2520Adam%2520Mickiewicz%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-pan-tadeusz",
     "platform": "GBC",
     "retroClient": true,
@@ -10367,7 +10367,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Podroze Gulliwera は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Podroze%2520Gulliwera%2520by%2520Jonathan%2520Swift%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Podroze%20Gulliwera&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Podroze%2520Gulliwera%2520by%2520Jonathan%2520Swift%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-podroze-gulliwera",
     "platform": "GBC",
     "retroClient": true,
@@ -10390,7 +10390,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Przedwiosnie は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Przedwiosnie%2520by%2520Stefan%2520Zeromski%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Przedwiosnie&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Przedwiosnie%2520by%2520Stefan%2520Zeromski%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-przedwiosnie",
     "platform": "GBC",
     "retroClient": true,
@@ -10413,7 +10413,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Przygody Hucka は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Przygody%2520Hucka%2520by%2520Mark%2520Twain%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Przygody%20Hucka&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Przygody%2520Hucka%2520by%2520Mark%2520Twain%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-przygody-hucka",
     "platform": "GBC",
     "retroClient": true,
@@ -10436,7 +10436,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Przypadki Robinsona Kruzoe は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Przypadki%2520Robinsona%2520Kruzoe%2520by%2520Daniel%2520Defoe%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Przypadki%20Robinsona%20Kruzoe&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Przypadki%2520Robinsona%2520Kruzoe%2520by%2520Daniel%2520Defoe%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-przypadki-robinsona-kruzoe",
     "platform": "GBC",
     "retroClient": true,
@@ -10459,7 +10459,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Romeo I Julia は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Romeo%2520i%2520Julia%2520by%2520William%2520Shakespeare%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Romeo%20I%20Julia&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Romeo%2520i%2520Julia%2520by%2520William%2520Shakespeare%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-romeo-i-julia",
     "platform": "GBC",
     "retroClient": true,
@@ -10482,7 +10482,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Skapiec は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Skapiec%2520by%2520Moliere%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Skapiec&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Skapiec%2520by%2520Moliere%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-skapiec",
     "platform": "GBC",
     "retroClient": true,
@@ -10505,7 +10505,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Studium W Szkarlacie は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Studium%2520w%2520Szkarlacie%2520by%2520Arthur%2520Conan%2520Doyle%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Studium%20W%20Szkarlacie&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Studium%2520w%2520Szkarlacie%2520by%2520Arthur%2520Conan%2520Doyle%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-studium-w-szkarlacie",
     "platform": "GBC",
     "retroClient": true,
@@ -10528,7 +10528,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Swietoszek は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Swietoszek%2520by%2520Moliere%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Swietoszek&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Swietoszek%2520by%2520Moliere%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-swietoszek",
     "platform": "GBC",
     "retroClient": true,
@@ -10551,7 +10551,7 @@ window.appData = [
       "ja": "Gameboy Book Reader V1.3 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.3%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20V1.3&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.3%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-v1-3",
     "platform": "GBC",
     "retroClient": true,
@@ -10574,7 +10574,7 @@ window.appData = [
       "ja": "Gameboy Book Reader V1.3 Robinson Crusoe は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.3%2520-%2520Robinson%2520Crusoe%2520by%2520Daniel%2520Defoe%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20V1.3%20Robinson%20Crusoe&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.3%2520-%2520Robinson%2520Crusoe%2520by%2520Daniel%2520Defoe%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-v1-3-robinson-crusoe",
     "platform": "GBC",
     "retroClient": true,
@@ -10597,7 +10597,7 @@ window.appData = [
       "ja": "Gameboy Book Reader V1.4 Robinson Crusoe は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.4%2520-%2520Robinson%2520Crusoe%2520by%2520Daniel%2520Defoe%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20V1.4%20Robinson%20Crusoe&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.4%2520-%2520Robinson%2520Crusoe%2520by%2520Daniel%2520Defoe%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-v1-4-robinson-crusoe",
     "platform": "GBC",
     "retroClient": true,
@@ -10620,7 +10620,7 @@ window.appData = [
       "ja": "Gameboy Book Reader V1.4 The Time Machine は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.4%2520-%2520The%2520Time%2520Machine%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20V1.4%20The%20Time%20Machine&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.4%2520-%2520The%2520Time%2520Machine%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-v1-4-the-time-machine",
     "platform": "GBC",
     "retroClient": true,
@@ -10643,7 +10643,7 @@ window.appData = [
       "ja": "Gameboy Book Reader V1.4 The Underground City は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.4%2520-%2520The%2520Underground%2520City%2520by%2520Jules%2520Verne%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20V1.4%20The%20Underground%20City&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.4%2520-%2520The%2520Underground%2520City%2520by%2520Jules%2520Verne%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-v1-4-the-underground-city",
     "platform": "GBC",
     "retroClient": true,
@@ -10666,7 +10666,7 @@ window.appData = [
       "ja": "Gameboy Book Reader V1.4 Why He Was Whipped は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.4%2520-%2520Why%2520He%2520Was%2520Whipped%2520by%2520Mrs.%2520Amy%2520Terese%2520Powelson%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20V1.4%20Why%20He%20Was%20Whipped&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.4%2520-%2520Why%2520He%2520Was%2520Whipped%2520by%2520Mrs.%2520Amy%2520Terese%2520Powelson%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-v1-4-why-he-was-whipped",
     "platform": "GBC",
     "retroClient": true,
@@ -10689,7 +10689,7 @@ window.appData = [
       "ja": "Gameboy Book Reader V1.5 Robinson Crusoe は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.5%2520-%2520Robinson%2520Crusoe%2520by%2520Daniel%2520Defoe%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20V1.5%20Robinson%20Crusoe&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.5%2520-%2520Robinson%2520Crusoe%2520by%2520Daniel%2520Defoe%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-v1-5-robinson-crusoe",
     "platform": "GBC",
     "retroClient": true,
@@ -10712,7 +10712,7 @@ window.appData = [
       "ja": "Gameboy Book Reader V1.6 Lolita は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.6%2520-%2520Lolita%2520by%2520Vladimir%2520Nobokov%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20V1.6%20Lolita&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.6%2520-%2520Lolita%2520by%2520Vladimir%2520Nobokov%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-v1-6-lolita",
     "platform": "GBC",
     "retroClient": true,
@@ -10735,7 +10735,7 @@ window.appData = [
       "ja": "Gameboy Book Reader V1.6 Robinson Crusoe は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.6%2520-%2520Robinson%2520Crusoe%2520by%2520Daniel%2520Defoe%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20V1.6%20Robinson%20Crusoe&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.6%2520-%2520Robinson%2520Crusoe%2520by%2520Daniel%2520Defoe%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-v1-6-robinson-crusoe",
     "platform": "GBC",
     "retroClient": true,
@@ -10758,7 +10758,7 @@ window.appData = [
       "ja": "Gameboy Book Reader V1.6 The 39 Steps は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.6%2520-%2520The%252039%2520Steps%2520by%2520John%2520Buchan%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20V1.6%20The%2039%20Steps&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.6%2520-%2520The%252039%2520Steps%2520by%2520John%2520Buchan%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-v1-6-the-39-steps",
     "platform": "GBC",
     "retroClient": true,
@@ -10781,7 +10781,7 @@ window.appData = [
       "ja": "Gameboy Book Reader V1.6 The Lost World は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.6%2520-%2520The%2520Lost%2520World%2520by%2520Sir%2520Arthur%2520Conan%2520Doyle%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20V1.6%20The%20Lost%20World&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.6%2520-%2520The%2520Lost%2520World%2520by%2520Sir%2520Arthur%2520Conan%2520Doyle%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-v1-6-the-lost-world",
     "platform": "GBC",
     "retroClient": true,
@@ -10804,7 +10804,7 @@ window.appData = [
       "ja": "Gameboy Book Reader V1.6 Theatre Of Cruelty は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.6%2520-%2520Theatre%2520Of%2520Cruelty%2520by%2520Terry%2520Pratchett%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20V1.6%20Theatre%20Of%20Cruelty&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V1.6%2520-%2520Theatre%2520Of%2520Cruelty%2520by%2520Terry%2520Pratchett%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-v1-6-theatre-of-cruelty",
     "platform": "GBC",
     "retroClient": true,
@@ -10827,7 +10827,7 @@ window.appData = [
       "ja": "Gameboy Book Reader V2.0 Robinson Crusoe は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V2.0%2520-%2520Robinson%2520Crusoe%2520by%2520Daniel%2520Defoe%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20V2.0%20Robinson%20Crusoe&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V2.0%2520-%2520Robinson%2520Crusoe%2520by%2520Daniel%2520Defoe%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-v2-0-robinson-crusoe",
     "platform": "GBC",
     "retroClient": true,
@@ -10850,7 +10850,7 @@ window.appData = [
       "ja": "Gameboy Book Reader V3.0 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V3.0%2520(PD)%2520%255BC%255D.gb&name=Gameboy%20Book%20Reader%20V3.0&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V3.0%2520(PD)%2520%255BC%255D.gb",
     "gameId": "gb-gameboy-book-reader-v3-0",
     "platform": "GBC",
     "retroClient": true,
@@ -10873,7 +10873,7 @@ window.appData = [
       "ja": "Gameboy Book Reader V3.3 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V3.3%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20V3.3&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V3.3%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-v3-3",
     "platform": "GBC",
     "retroClient": true,
@@ -10896,7 +10896,7 @@ window.appData = [
       "ja": "Gameboy Book Reader V4.0 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V4.0%2520(PD)%2520%255BC%255D.gb&name=Gameboy%20Book%20Reader%20V4.0&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V4.0%2520(PD)%2520%255BC%255D.gb",
     "gameId": "gb-gameboy-book-reader-v4-0",
     "platform": "GBC",
     "retroClient": true,
@@ -10919,7 +10919,7 @@ window.appData = [
       "ja": "Gameboy Book Reader V4.3 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V4.3%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20V4.3&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520V4.3%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-v4-3",
     "platform": "GBC",
     "retroClient": true,
@@ -10942,7 +10942,7 @@ window.appData = [
       "ja": "Gameboy Book Reader W Pustyni I W Puszczy は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520W%2520Pustyni%2520i%2520W%2520Puszczy%2520by%2520Henryk%2520Sienkiewicz%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20W%20Pustyni%20I%20W%20Puszczy&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520W%2520Pustyni%2520i%2520W%2520Puszczy%2520by%2520Henryk%2520Sienkiewicz%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-w-pustyni-i-w-puszczy",
     "platform": "GBC",
     "retroClient": true,
@@ -10965,7 +10965,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Wampir は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Wampir%2520by%2520Wladyslaw%2520Stanislaw%2520Reymont%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Wampir&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Wampir%2520by%2520Wladyslaw%2520Stanislaw%2520Reymont%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-wampir",
     "platform": "GBC",
     "retroClient": true,
@@ -10988,7 +10988,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Wesele は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Wesele%2520by%2520Stanislaw%2520Wyspianski%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Wesele&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Wesele%2520by%2520Stanislaw%2520Wyspianski%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-wesele",
     "platform": "GBC",
     "retroClient": true,
@@ -11011,7 +11011,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Zemsta は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Zemsta%2520by%2520Alexsander%2520Fredro%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Zemsta&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Zemsta%2520by%2520Alexsander%2520Fredro%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-zemsta",
     "platform": "GBC",
     "retroClient": true,
@@ -11034,7 +11034,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Znachor は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Znachor%2520by%2520Tadeusz%2520Dolega%2520Mostowicz%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Znachor&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Znachor%2520by%2520Tadeusz%2520Dolega%2520Mostowicz%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-znachor",
     "platform": "GBC",
     "retroClient": true,
@@ -11057,7 +11057,7 @@ window.appData = [
       "ja": "Gameboy Book Reader Znikniecie Mlodego Lorda は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Znikniecie%2520Mlodego%2520Lorda%2520by%2520Arthur%2520Conan%2520Doyle%2520(Polish)%2520(PD)%2520%255BC%255D.gbc&name=Gameboy%20Book%20Reader%20Znikniecie%20Mlodego%20Lorda&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Book%2520Reader%2520-%2520Znikniecie%2520Mlodego%2520Lorda%2520by%2520Arthur%2520Conan%2520Doyle%2520(Polish)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gameboy-book-reader-znikniecie-mlodego-lorda",
     "platform": "GBC",
     "retroClient": true,
@@ -11080,7 +11080,7 @@ window.appData = [
       "ja": "Gameboy Stop Watch は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Stop%2520Watch%2520(PD).gb&name=Gameboy%20Stop%20Watch&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGameboy%2520Stop%2520Watch%2520(PD).gb",
     "gameId": "gb-gameboy-stop-watch",
     "platform": "GB",
     "retroClient": true,
@@ -11103,7 +11103,7 @@ window.appData = [
       "ja": "Garpster'S Archaic Rooms Of Paranoia は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGarpster's%2520Archaic%2520Rooms%2520of%2520Paranoia%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Garpster'S%20Archaic%20Rooms%20Of%20Paranoia&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGarpster's%2520Archaic%2520Rooms%2520of%2520Paranoia%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-garpster-s-archaic-rooms-of-paranoia",
     "platform": "GBC",
     "retroClient": true,
@@ -11125,8 +11125,8 @@ window.appData = [
       "zh": "Gb Basic V1.06 是一款 Game Boy homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：82/100。",
       "ja": "Gb Basic V1.06 は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
-    "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Basic%2520V1.06%2520(PD).gb&name=Gb%20Basic%20V1.06&platform=GB&hideTouch=1",
+    "category": "games",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Basic%2520V1.06%2520(PD).gb",
     "gameId": "gb-gb-basic-v1-06",
     "platform": "GB",
     "retroClient": true,
@@ -11149,7 +11149,7 @@ window.appData = [
       "ja": "Gb Basic V2.00 は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Basic%2520V2.00%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Basic%20V2.00&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Basic%2520V2.00%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gb-basic-v2-00",
     "platform": "GBC",
     "retroClient": true,
@@ -11172,7 +11172,7 @@ window.appData = [
       "ja": "Gb Basic V2.10 は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Basic%2520V2.10%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Basic%20V2.10&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Basic%2520V2.10%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gb-basic-v2-10",
     "platform": "GBC",
     "retroClient": true,
@@ -11195,7 +11195,7 @@ window.appData = [
       "ja": "Gb Clock V1.2 は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Clock%2520V1.2%2520(PD).gb&name=Gb%20Clock%20V1.2&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Clock%2520V1.2%2520(PD).gb",
     "gameId": "gb-gb-clock-v1-2",
     "platform": "GB",
     "retroClient": true,
@@ -11218,7 +11218,7 @@ window.appData = [
       "ja": "Gb Electric Drum は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Electric%2520Drum%2520(PD).gb&name=Gb%20Electric%20Drum&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Electric%2520Drum%2520(PD).gb",
     "gameId": "gb-gb-electric-drum",
     "platform": "GB",
     "retroClient": true,
@@ -11241,7 +11241,7 @@ window.appData = [
       "ja": "Gb Flip Beta は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB-FLIP%2520Beta%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Flip%20Beta&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB-FLIP%2520Beta%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gb-flip-beta",
     "platform": "GBC",
     "retroClient": true,
@@ -11264,7 +11264,7 @@ window.appData = [
       "ja": "Gb Flyer (Lik Sang) は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Flyer%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Flyer%20(Lik%20Sang)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Flyer%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gb-flyer-lik-sang",
     "platform": "GBC",
     "retroClient": true,
@@ -11287,7 +11287,7 @@ window.appData = [
       "ja": "Gb Lander は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Lander%2520(PD).gb&name=Gb%20Lander&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Lander%2520(PD).gb",
     "gameId": "gb-gb-lander",
     "platform": "GB",
     "retroClient": true,
@@ -11310,7 +11310,7 @@ window.appData = [
       "ja": "Gb Lander V0.02 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Lander%2520V0.02%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Lander%20V0.02&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Lander%2520V0.02%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gb-lander-v0-02",
     "platform": "GBC",
     "retroClient": true,
@@ -11333,7 +11333,7 @@ window.appData = [
       "ja": "Gb Pack V1.3 は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Pack%2520V1.3%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Pack%20V1.3&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Pack%2520V1.3%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gb-pack-v1-3",
     "platform": "GBC",
     "retroClient": true,
@@ -11356,7 +11356,7 @@ window.appData = [
       "ja": "Gb Pack V1.3 (Gb) は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Pack%2520V1.3%2520(PD)%2520(GB).gb&name=Gb%20Pack%20V1.3%20(Gb)&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Pack%2520V1.3%2520(PD)%2520(GB).gb",
     "gameId": "gb-gb-pack-v1-3-gb",
     "platform": "GB",
     "retroClient": true,
@@ -11379,7 +11379,7 @@ window.appData = [
       "ja": "Gb Pda V3.0 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB-PDA%2520V3.0%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Pda%20V3.0&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB-PDA%2520V3.0%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gb-pda-v3-0",
     "platform": "GBC",
     "retroClient": true,
@@ -11402,7 +11402,7 @@ window.appData = [
       "ja": "Gb Pda V4.0 (06 16 1999) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB-PDA%2520V4.0%2520(06-16-1999)%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Pda%20V4.0%20(06%2016%201999)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB-PDA%2520V4.0%2520(06-16-1999)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gb-pda-v4-0-06-16-1999",
     "platform": "GBC",
     "retroClient": true,
@@ -11425,7 +11425,7 @@ window.appData = [
       "ja": "Gb Pda V4.1 (01 14 2000) は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB-PDA%2520V4.1%2520(01-14-2000)%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Pda%20V4.1%20(01%2014%202000)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB-PDA%2520V4.1%2520(01-14-2000)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gb-pda-v4-1-01-14-2000",
     "platform": "GBC",
     "retroClient": true,
@@ -11448,7 +11448,7 @@ window.appData = [
       "ja": "Gb Quiz For Kids は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Quiz%2520for%2520Kids%2520(PD).gb&name=Gb%20Quiz%20For%20Kids&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Quiz%2520for%2520Kids%2520(PD).gb",
     "gameId": "gb-gb-quiz-for-kids",
     "platform": "GB",
     "retroClient": true,
@@ -11471,7 +11471,7 @@ window.appData = [
       "ja": "Gb Remote は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Remote%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Remote&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Remote%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gb-remote",
     "platform": "GBC",
     "retroClient": true,
@@ -11494,7 +11494,7 @@ window.appData = [
       "ja": "Gb Sound Manipulator V1.01 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Sound%2520Manipulator%2520V1.01%2520(PD)%2520%255BC%255D.gbc&name=Gb%20Sound%20Manipulator%20V1.01&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Sound%2520Manipulator%2520V1.01%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gb-sound-manipulator-v1-01",
     "platform": "GBC",
     "retroClient": true,
@@ -11517,7 +11517,7 @@ window.appData = [
       "ja": "Gb Sound Xperimenter V1.3 は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Sound%2520Xperimenter%2520V1.3%2520(PD).gb&name=Gb%20Sound%20Xperimenter%20V1.3&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Sound%2520Xperimenter%2520V1.3%2520(PD).gb",
     "gameId": "gb-gb-sound-xperimenter-v1-3",
     "platform": "GB",
     "retroClient": true,
@@ -11540,7 +11540,7 @@ window.appData = [
       "ja": "Gb Tic Tac Toe は Game Boy のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Tic-Tac-Toe%2520(PD).gb&name=Gb%20Tic%20Tac%20Toe&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Tic-Tac-Toe%2520(PD).gb",
     "gameId": "gb-gb-tic-tac-toe",
     "platform": "GB",
     "retroClient": true,
@@ -11563,7 +11563,7 @@ window.appData = [
       "ja": "Gb Tracker V990220 は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Tracker%2520V990220%2520(PD).gb&name=Gb%20Tracker%20V990220&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGB%2520Tracker%2520V990220%2520(PD).gb",
     "gameId": "gb-gb-tracker-v990220",
     "platform": "GB",
     "retroClient": true,
@@ -11586,7 +11586,7 @@ window.appData = [
       "ja": "Gba 3D 1B は GBA のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fgba_3d_1b.gba&name=Gba%203D%201B&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fgba_3d_1b.gba",
     "gameId": "gba-gba-3d-1b",
     "platform": "GBA",
     "retroClient": true,
@@ -11609,7 +11609,7 @@ window.appData = [
       "ja": "Gba1 は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fgba1.gba&name=Gba1&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fgba1.gba",
     "gameId": "gba-gba1",
     "platform": "GBA",
     "retroClient": true,
@@ -11632,7 +11632,7 @@ window.appData = [
       "ja": "Gbamas は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FGbamas.gba&name=Gbamas&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FGbamas.gba",
     "gameId": "gba-gbamas",
     "platform": "GBA",
     "retroClient": true,
@@ -11655,7 +11655,7 @@ window.appData = [
       "ja": "Gbax Paw は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fgbax_paw.gba&name=Gbax%20Paw&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fgbax_paw.gba",
     "gameId": "gba-gbax-paw",
     "platform": "GBA",
     "retroClient": true,
@@ -11678,7 +11678,7 @@ window.appData = [
       "ja": "Geminim は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FGeminim.nes&name=Geminim&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FGeminim.nes",
     "gameId": "nes-geminim",
     "platform": "NES",
     "retroClient": true,
@@ -11701,7 +11701,7 @@ window.appData = [
       "ja": "Gemventure Beta は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FGemVenture-Beta.nes&name=Gemventure%20Beta&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FGemVenture-Beta.nes",
     "gameId": "nes-gemventure-beta",
     "platform": "NES",
     "retroClient": true,
@@ -11741,7 +11741,7 @@ window.appData = [
       "ja": "Genetic は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGenetic%2520(PD)%2520%255BC%255D.gbc&name=Genetic&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGenetic%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-genetic",
     "platform": "GBC",
     "retroClient": true,
@@ -11764,7 +11764,7 @@ window.appData = [
       "ja": "Genie は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FGENIE.NES&name=Genie&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FGENIE.NES",
     "gameId": "nes-genie",
     "platform": "NES",
     "retroClient": true,
@@ -11787,7 +11787,7 @@ window.appData = [
       "ja": "Genpoker は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fgenpoker.smd&name=Genpoker&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fgenpoker.smd",
     "gameId": "gen-genpoker",
     "platform": "GEN",
     "retroClient": true,
@@ -11810,7 +11810,7 @@ window.appData = [
       "ja": "Getit は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FGetIt.nes&name=Getit&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FGetIt.nes",
     "gameId": "nes-getit",
     "platform": "NES",
     "retroClient": true,
@@ -11833,7 +11833,7 @@ window.appData = [
       "ja": "Ggj は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fggj.nes&name=Ggj&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fggj.nes",
     "gameId": "nes-ggj",
     "platform": "NES",
     "retroClient": true,
@@ -11856,7 +11856,7 @@ window.appData = [
       "ja": "Ghunter (V0.5) は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGHunter%2520(V0.5)%2520(PD).gb&name=Ghunter%20(V0.5)&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGHunter%2520(V0.5)%2520(PD).gb",
     "gameId": "gb-ghunter-v0-5",
     "platform": "GB",
     "retroClient": true,
@@ -11879,7 +11879,7 @@ window.appData = [
       "ja": "Gigolo は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fgigolo.nes&name=Gigolo&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fgigolo.nes",
     "gameId": "nes-gigolo",
     "platform": "NES",
     "retroClient": true,
@@ -11902,7 +11902,7 @@ window.appData = [
       "ja": "Glassbreakermd は Sega Genesis のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fglassbreakermd.smd&name=Glassbreakermd&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fglassbreakermd.smd",
     "gameId": "gen-glassbreakermd",
     "platform": "GEN",
     "retroClient": true,
@@ -11925,7 +11925,7 @@ window.appData = [
       "ja": "Glovetest は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fglovetest.nes&name=Glovetest&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fglovetest.nes",
     "gameId": "nes-glovetest",
     "platform": "NES",
     "retroClient": true,
@@ -11948,7 +11948,7 @@ window.appData = [
       "ja": "Goddess Alternate Jump A は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fgoddess--alternate-jump--a.nes&name=Goddess%20Alternate%20Jump%20A&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fgoddess--alternate-jump--a.nes",
     "gameId": "nes-goddess-alternate-jump-a",
     "platform": "NES",
     "retroClient": true,
@@ -11971,7 +11971,7 @@ window.appData = [
       "ja": "Goldarms は GBA のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fgoldarms.gba&name=Goldarms&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fgoldarms.gba",
     "gameId": "gba-goldarms",
     "platform": "GBA",
     "retroClient": true,
@@ -11994,7 +11994,7 @@ window.appData = [
       "ja": "Goldcrap は Nintendo 64 のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FGOLDCRAP.V64&name=Goldcrap&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FGOLDCRAP.V64",
     "gameId": "n64-goldcrap",
     "platform": "N64",
     "retroClient": true,
@@ -12033,7 +12033,7 @@ window.appData = [
       "ja": "GoldenEye 007 Intro by SonCrap は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：84/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FGoldenEye%2520007%2520Intro%2520by%2520SonCrap%2520(PD).z64&name=GoldenEye%20007%20Intro%20by%20SonCrap&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FGoldenEye%2520007%2520Intro%2520by%2520SonCrap%2520(PD).z64",
     "gameId": "n64-pd-goldeneye-007-intro-by-soncrap",
     "platform": "N64",
     "retroClient": true,
@@ -12056,7 +12056,7 @@ window.appData = [
       "ja": "Goldrush は Sega Genesis のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fgoldrush.smd&name=Goldrush&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fgoldrush.smd",
     "gameId": "gen-goldrush",
     "platform": "GEN",
     "retroClient": true,
@@ -12079,7 +12079,7 @@ window.appData = [
       "ja": "Goplanes は Sega Genesis のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fgoplanes.smd&name=Goplanes&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fgoplanes.smd",
     "gameId": "gen-goplanes",
     "platform": "GEN",
     "retroClient": true,
@@ -12118,7 +12118,7 @@ window.appData = [
       "ja": "Graal V1.1 Adventure Demo は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGraal%2520V1.1%2520Adventure%2520Demo%2520(PD)%2520%255BC%255D.gbc&name=Graal%20V1.1%20Adventure%20Demo&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGraal%2520V1.1%2520Adventure%2520Demo%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-graal-v1-1-adventure-demo",
     "platform": "GBC",
     "retroClient": true,
@@ -12141,7 +12141,7 @@ window.appData = [
       "ja": "Grand Bleu, Le (Freedom Gb Contest 2001) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGrand%2520Bleu%252C%2520Le%2520(Freedom%2520GB%2520Contest%25202001)%2520(PD)%2520%255BC%255D.gbc&name=Grand%20Bleu%2C%20Le%20(Freedom%20Gb%20Contest%202001)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGrand%2520Bleu%252C%2520Le%2520(Freedom%2520GB%2520Contest%25202001)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-grand-bleu-le-freedom-gb-contest-2001",
     "platform": "GBC",
     "retroClient": true,
@@ -12180,7 +12180,7 @@ window.appData = [
       "ja": "Gravedigger は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FGraveDigger.nes&name=Gravedigger&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FGraveDigger.nes",
     "gameId": "nes-gravedigger",
     "platform": "NES",
     "retroClient": true,
@@ -12203,7 +12203,7 @@ window.appData = [
       "ja": "Gravitypig は Sega Genesis のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fgravitypig.smd&name=Gravitypig&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fgravitypig.smd",
     "gameId": "gen-gravitypig",
     "platform": "GEN",
     "retroClient": true,
@@ -12226,7 +12226,7 @@ window.appData = [
       "ja": "Green Beret は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGreen%2520Beret%2520(PD)%2520%255BC%255D.gbc&name=Green%20Beret&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGreen%2520Beret%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-green-beret",
     "platform": "GBC",
     "retroClient": true,
@@ -12249,7 +12249,7 @@ window.appData = [
       "ja": "Greys は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FGreys.NES&name=Greys&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FGreys.NES",
     "gameId": "nes-greys",
     "platform": "NES",
     "retroClient": true,
@@ -12272,7 +12272,7 @@ window.appData = [
       "ja": "Grielsquest は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fgrielsquest.smd&name=Grielsquest&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fgrielsquest.smd",
     "gameId": "gen-grielsquest",
     "platform": "GEN",
     "retroClient": true,
@@ -12295,7 +12295,7 @@ window.appData = [
       "ja": "Gsm は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fgsm.nes&name=Gsm&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fgsm.nes",
     "gameId": "nes-gsm",
     "platform": "NES",
     "retroClient": true,
@@ -12318,7 +12318,7 @@ window.appData = [
       "ja": "Gunpey は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGunpey%2520(PD)%2520%255BC%255D.gbc&name=Gunpey&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGunpey%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-gunpey",
     "platform": "GBC",
     "retroClient": true,
@@ -12357,7 +12357,7 @@ window.appData = [
       "ja": "Haku No Tsuri は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fhaku_no_tsuri.nes&name=Haku%20No%20Tsuri&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fhaku_no_tsuri.nes",
     "gameId": "nes-haku-no-tsuri",
     "platform": "NES",
     "retroClient": true,
@@ -12380,7 +12380,7 @@ window.appData = [
       "ja": "Haloween は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FHALOWEEN.NES&name=Haloween&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FHALOWEEN.NES",
     "gameId": "nes-haloween",
     "platform": "NES",
     "retroClient": true,
@@ -12403,7 +12403,7 @@ window.appData = [
       "ja": "Hangman は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FHangman%2520(PD).gb&name=Hangman&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FHangman%2520(PD).gb",
     "gameId": "gb-hangman",
     "platform": "GB",
     "retroClient": true,
@@ -12426,7 +12426,7 @@ window.appData = [
       "ja": "He-Run-PSX は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FHe-Run-PSX%2FHERUN.zip&name=He-Run-PSX&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FHe-Run-PSX%2FHERUN.zip",
     "gameId": "psx-ia-he-run-psx",
     "platform": "PSX",
     "retroClient": true,
@@ -12449,7 +12449,7 @@ window.appData = [
       "ja": "Headship は Sega Genesis のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fheadship.smd&name=Headship&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fheadship.smd",
     "gameId": "gen-headship",
     "platform": "GEN",
     "retroClient": true,
@@ -12520,7 +12520,7 @@ window.appData = [
       "ja": "Highnoon は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FHighNoon%2520(PD)%2520%255BC%255D.gbc&name=Highnoon&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FHighNoon%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-highnoon",
     "platform": "GBC",
     "retroClient": true,
@@ -12543,7 +12543,7 @@ window.appData = [
       "ja": "Hilda Rc1 は Super Nintendo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Fhilda_rc1.sfc&name=Hilda%20Rc1&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Fhilda_rc1.sfc",
     "gameId": "snes-hilda-rc1",
     "platform": "SNES",
     "retroClient": true,
@@ -12566,7 +12566,7 @@ window.appData = [
       "ja": "HIPTHRUST by MooglyGuy は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：84/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FHIPTHRUST%2520by%2520MooglyGuy%2520(PD).z64&name=HIPTHRUST%20by%20MooglyGuy&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FHIPTHRUST%2520by%2520MooglyGuy%2520(PD).z64",
     "gameId": "n64-pd-hipthrust-by-mooglyguy",
     "platform": "N64",
     "retroClient": true,
@@ -12589,7 +12589,7 @@ window.appData = [
       "ja": "Hl は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fhl.nes&name=Hl&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fhl.nes",
     "gameId": "nes-hl",
     "platform": "NES",
     "retroClient": true,
@@ -12612,7 +12612,7 @@ window.appData = [
       "ja": "Hocuspocushero は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FHocusPocusHero.nes&name=Hocuspocushero&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FHocusPocusHero.nes",
     "gameId": "nes-hocuspocushero",
     "platform": "NES",
     "retroClient": true,
@@ -12635,7 +12635,7 @@ window.appData = [
       "ja": "Horrible Demon 2, The (Lik Sang) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FHorrible%2520Demon%25202%252C%2520The%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc&name=Horrible%20Demon%202%2C%20The%20(Lik%20Sang)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FHorrible%2520Demon%25202%252C%2520The%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-horrible-demon-2-the-lik-sang",
     "platform": "GBC",
     "retroClient": true,
@@ -12658,7 +12658,7 @@ window.appData = [
       "ja": "Horrible Demon 3, The (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FHorrible%2520Demon%25203%252C%2520The%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Horrible%20Demon%203%2C%20The%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FHorrible%2520Demon%25203%252C%2520The%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-horrible-demon-3-the-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -12681,7 +12681,7 @@ window.appData = [
       "ja": "Horse Race は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FHorse%2520Race%2520(PD)%2520%255BC%255D.gbc&name=Horse%20Race&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FHorse%2520Race%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-horse-race",
     "platform": "GBC",
     "retroClient": true,
@@ -12704,7 +12704,7 @@ window.appData = [
       "ja": "Hot Seat Harry は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FHot%2520Seat%2520Harry.nes&name=Hot%20Seat%20Harry&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FHot%2520Seat%2520Harry.nes",
     "gameId": "nes-hot-seat-harry",
     "platform": "NES",
     "retroClient": true,
@@ -12727,7 +12727,7 @@ window.appData = [
       "ja": "Hover Racing は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fhover_202203%2FHOVER.zip&name=Hover%20Racing&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fhover_202203%2FHOVER.zip",
     "gameId": "psx-ia-hover-racing",
     "platform": "PSX",
     "retroClient": true,
@@ -12750,7 +12750,7 @@ window.appData = [
       "ja": "HSD Quick Intro は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FHSD%2520Quick%2520Intro%2520(PD).z64&name=HSD%20Quick%20Intro&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FHSD%2520Quick%2520Intro%2520(PD).z64",
     "gameId": "n64-pd-hsd-quick-intro",
     "platform": "N64",
     "retroClient": true,
@@ -12773,7 +12773,7 @@ window.appData = [
       "ja": "Hstng 01 は Super Nintendo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FHSTNG_01.smc&name=Hstng%2001&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FHSTNG_01.smc",
     "gameId": "snes-hstng-01",
     "platform": "SNES",
     "retroClient": true,
@@ -12796,7 +12796,7 @@ window.appData = [
       "ja": "Huelsi (Alpha 8) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FHuelsi%2520(Alpha%25208)%2520(PD)%2520%255BC%255D.gbc&name=Huelsi%20(Alpha%208)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FHuelsi%2520(Alpha%25208)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-huelsi-alpha-8",
     "platform": "GBC",
     "retroClient": true,
@@ -12819,7 +12819,7 @@ window.appData = [
       "ja": "Hungry Are The Dead は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FHungry%2520are%2520the%2520Dead%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Hungry%20Are%20The%20Dead&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FHungry%2520are%2520the%2520Dead%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-hungry-are-the-dead",
     "platform": "GBC",
     "retroClient": true,
@@ -12858,7 +12858,7 @@ window.appData = [
       "ja": "I Guardian は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FI%2520Guardian%2520(PD)%2520%255BC%255D.gbc&name=I%20Guardian&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FI%2520Guardian%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-i-guardian",
     "platform": "GBC",
     "retroClient": true,
@@ -12881,7 +12881,7 @@ window.appData = [
       "ja": "Iaquo は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fiaquo-2000-yodel-pd%2FIaquo%2520(2000)(Yodel)(PD).zip&name=Iaquo&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fiaquo-2000-yodel-pd%2FIaquo%2520(2000)(Yodel)(PD).zip",
     "gameId": "psx-ia-iaquo",
     "platform": "PSX",
     "retroClient": true,
@@ -12920,7 +12920,7 @@ window.appData = [
       "ja": "Idsa Invaders は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FIDSA%2520Invaders%2520(PD).gb&name=Idsa%20Invaders&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FIDSA%2520Invaders%2520(PD).gb",
     "gameId": "gb-idsa-invaders",
     "platform": "GB",
     "retroClient": true,
@@ -12943,7 +12943,7 @@ window.appData = [
       "ja": "Ikplusdeluxe は Sega Genesis のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fikplusdeluxe.smd&name=Ikplusdeluxe&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fikplusdeluxe.smd",
     "gameId": "gen-ikplusdeluxe",
     "platform": "GEN",
     "retroClient": true,
@@ -12966,7 +12966,7 @@ window.appData = [
       "ja": "Illusion Intro は Super Nintendo のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FIllusion%2520Intro%2520(PD).smc&name=Illusion%20Intro&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FIllusion%2520Intro%2520(PD).smc",
     "gameId": "snes-illusion-intro",
     "platform": "SNES",
     "retroClient": true,
@@ -12989,7 +12989,7 @@ window.appData = [
       "ja": "ImportPlayer Light (Europe) は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：10 分。認知スコア：78/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fimport-player-light-v-2.2-europe%2FImportPlayer_Light_v2.2_Europe.zip&name=ImportPlayer%20Light%20(Europe)&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fimport-player-light-v-2.2-europe%2FImportPlayer_Light_v2.2_Europe.zip",
     "gameId": "psx-ia-importplayer-light-europe",
     "platform": "PSX",
     "retroClient": true,
@@ -13044,7 +13044,7 @@ window.appData = [
       "ja": "Indivisible は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FIndivisible.nes&name=Indivisible&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FIndivisible.nes",
     "gameId": "nes-indivisible",
     "platform": "NES",
     "retroClient": true,
@@ -13067,7 +13067,7 @@ window.appData = [
       "ja": "Indivisibleonnes は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Findivisibleonnes.nes&name=Indivisibleonnes&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Findivisibleonnes.nes",
     "gameId": "nes-indivisibleonnes",
     "platform": "NES",
     "retroClient": true,
@@ -13090,7 +13090,7 @@ window.appData = [
       "ja": "Invader は Neo Geo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=fbneo&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FINVADER.NGP&name=Invader&platform=NEO&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=neocd&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FINVADER.NGP",
     "gameId": "neo-invader",
     "platform": "NEO",
     "retroClient": true,
@@ -13113,7 +13113,7 @@ window.appData = [
       "ja": "Invaders は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Finvaders.nes&name=Invaders&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Finvaders.nes",
     "gameId": "nes-invaders",
     "platform": "NES",
     "retroClient": true,
@@ -13136,7 +13136,7 @@ window.appData = [
       "ja": "Invasion Dx は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FInvasion%2520DX%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Invasion%20Dx&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FInvasion%2520DX%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-invasion-dx",
     "platform": "GBC",
     "retroClient": true,
@@ -13159,7 +13159,7 @@ window.appData = [
       "ja": "Inversion は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FInversion.nes&name=Inversion&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FInversion.nes",
     "gameId": "nes-inversion",
     "platform": "NES",
     "retroClient": true,
@@ -13182,7 +13182,7 @@ window.appData = [
       "ja": "Invs (Net Yaroze PSX) は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpalpalpalpal-net-yaroze-playstation-games%2FInvs.zip&name=Invs%20(Net%20Yaroze%20PSX)&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpalpalpalpal-net-yaroze-playstation-games%2FInvs.zip",
     "gameId": "psx-ia-invs-net-yaroze-psx",
     "platform": "PSX",
     "retroClient": true,
@@ -13205,7 +13205,7 @@ window.appData = [
       "ja": "Iron Hike は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FIron%2520Hike%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Iron%20Hike&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FIron%2520Hike%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-iron-hike",
     "platform": "GBC",
     "retroClient": true,
@@ -13228,7 +13228,7 @@ window.appData = [
       "ja": "Itscores は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fitscores.nes&name=Itscores&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fitscores.nes",
     "gameId": "nes-itscores",
     "platform": "NES",
     "retroClient": true,
@@ -13251,7 +13251,7 @@ window.appData = [
       "ja": "Itscores2 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FITSCORES2.NES&name=Itscores2&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FITSCORES2.NES",
     "gameId": "nes-itscores2",
     "platform": "NES",
     "retroClient": true,
@@ -13274,7 +13274,7 @@ window.appData = [
       "ja": "Iwannaflipthesky は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FIWannaFlipTheSky.nes&name=Iwannaflipthesky&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FIWannaFlipTheSky.nes",
     "gameId": "nes-iwannaflipthesky",
     "platform": "NES",
     "retroClient": true,
@@ -13297,7 +13297,7 @@ window.appData = [
       "ja": "Jamanoid は PC Engine のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_pce&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FT16%2FJAMANOID.PCE&name=Jamanoid&platform=T16&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_pce_fast&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FT16%2FJAMANOID.PCE",
     "gameId": "t16-jamanoid",
     "platform": "T16",
     "retroClient": true,
@@ -13320,7 +13320,7 @@ window.appData = [
       "ja": "Jamminhoney は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FJamminHoney.nes&name=Jamminhoney&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FJamminHoney.nes",
     "gameId": "nes-jamminhoney",
     "platform": "NES",
     "retroClient": true,
@@ -13343,7 +13343,7 @@ window.appData = [
       "ja": "Jazz は PlayStation のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fjazz_20220331%2Fjazz.zip&name=Jazz&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fjazz_20220331%2Fjazz.zip",
     "gameId": "psx-ia-jazz",
     "platform": "PSX",
     "retroClient": true,
@@ -13366,7 +13366,7 @@ window.appData = [
       "ja": "Jet Pilot Rising (J) (V1.1) は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FJet%2520Pilot%2520Rising%2520(J)%2520(V1.1).sfc&name=Jet%20Pilot%20Rising%20(J)%20(V1.1)&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FJet%2520Pilot%2520Rising%2520(J)%2520(V1.1).sfc",
     "gameId": "snes-jet-pilot-rising-j-v1-1",
     "platform": "SNES",
     "retroClient": true,
@@ -13389,7 +13389,7 @@ window.appData = [
       "ja": "Jet Set Willy は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FJet%2520Set%2520Willy%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Jet%20Set%20Willy&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FJet%2520Set%2520Willy%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-jet-set-willy",
     "platform": "GBC",
     "retroClient": true,
@@ -13412,7 +13412,7 @@ window.appData = [
       "ja": "Jetpaco は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fjetpaco.nes&name=Jetpaco&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fjetpaco.nes",
     "gameId": "nes-jetpaco",
     "platform": "NES",
     "retroClient": true,
@@ -13435,7 +13435,7 @@ window.appData = [
       "ja": "Jetpak Dx は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FJetPak%2520DX%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Jetpak%20Dx&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FJetPak%2520DX%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-jetpak-dx",
     "platform": "GBC",
     "retroClient": true,
@@ -13458,7 +13458,7 @@ window.appData = [
       "ja": "Jewel Thief は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FJewel%2520Thief%2520(PD)%2520%255BC%255D.gbc&name=Jewel%20Thief&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FJewel%2520Thief%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-jewel-thief",
     "platform": "GBC",
     "retroClient": true,
@@ -13481,7 +13481,7 @@ window.appData = [
       "ja": "John3160 は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FJohn3160.nes&name=John3160&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FJohn3160.nes",
     "gameId": "nes-john3160",
     "platform": "NES",
     "retroClient": true,
@@ -13520,7 +13520,7 @@ window.appData = [
       "ja": "Jumpik (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FJumpik%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Jumpik%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FJumpik%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-jumpik-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -13543,7 +13543,7 @@ window.appData = [
       "ja": "Jumping Jack は Game Boy のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FJumping%2520Jack%2520(PD).gb&name=Jumping%20Jack&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FJumping%2520Jack%2520(PD).gb",
     "gameId": "gb-jumping-jack",
     "platform": "GB",
     "retroClient": true,
@@ -13566,7 +13566,7 @@ window.appData = [
       "ja": "Jumping Jack Color は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FJumping%2520Jack%2520Color%2520(PD)%2520%255BC%255D.gbc&name=Jumping%20Jack%20Color&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FJumping%2520Jack%2520Color%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-jumping-jack-color",
     "platform": "GBC",
     "retroClient": true,
@@ -13589,7 +13589,7 @@ window.appData = [
       "ja": "Jumpingjack は GBA のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fjumpingjack.gba&name=Jumpingjack&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fjumpingjack.gba",
     "gameId": "gba-jumpingjack",
     "platform": "GBA",
     "retroClient": true,
@@ -13612,7 +13612,7 @@ window.appData = [
       "ja": "Jumpman '86 は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FJumpman%2520'86%2520by%2520Par%2520Johannesson%2520(PD)%2520%255BC%255D.gbc&name=Jumpman%20'86&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FJumpman%2520'86%2520by%2520Par%2520Johannesson%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-jumpman-86",
     "platform": "GBC",
     "retroClient": true,
@@ -13635,7 +13635,7 @@ window.appData = [
       "ja": "Jumpman '86 は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FJumpman%2520'86%2520by%2520Par%2520Johannesson%2520Release%25202%2520(PD)%2520%255BC%255D.gbc&name=Jumpman%20'86&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FJumpman%2520'86%2520by%2520Par%2520Johannesson%2520Release%25202%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-jumpman-86-796",
     "platform": "GBC",
     "retroClient": true,
@@ -13658,7 +13658,7 @@ window.appData = [
       "ja": "Junkbots は Sega Genesis のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fjunkbots.smd&name=Junkbots&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fjunkbots.smd",
     "gameId": "gen-junkbots",
     "platform": "GEN",
     "retroClient": true,
@@ -13681,7 +13681,7 @@ window.appData = [
       "ja": "Jupiter Scope 2 は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FJupiter%2520Scope%25202.nes&name=Jupiter%20Scope%202&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FJupiter%2520Scope%25202.nes",
     "gameId": "nes-jupiter-scope-2",
     "platform": "NES",
     "retroClient": true,
@@ -13720,7 +13720,7 @@ window.appData = [
       "ja": "Kemuria Adventure (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FKemuria%2520Adventure%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Kemuria%20Adventure%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FKemuria%2520Adventure%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-kemuria-adventure-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -13743,7 +13743,7 @@ window.appData = [
       "ja": "Kenny And The Evil Blob (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FKenny%2520and%2520the%2520Evil%2520Blob%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Kenny%20And%20The%20Evil%20Blob%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FKenny%2520and%2520the%2520Evil%2520Blob%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-kenny-and-the-evil-blob-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -13766,7 +13766,7 @@ window.appData = [
       "ja": "Kerniggle1.0 は GBA のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fkerniggle1.0.gba&name=Kerniggle1.0&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fkerniggle1.0.gba",
     "gameId": "gba-kerniggle1-0",
     "platform": "GBA",
     "retroClient": true,
@@ -13789,7 +13789,7 @@ window.appData = [
       "ja": "Kid Stardust Intro with Sound by Kid Stardust は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：85/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FKid%2520Stardust%2520Intro%2520with%2520Sound%2520by%2520Kid%2520Stardust%2520(PD).z64&name=Kid%20Stardust%20Intro%20with%20Sound%20by%20Kid%20Stardust&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FKid%2520Stardust%2520Intro%2520with%2520Sound%2520by%2520Kid%2520Stardust%2520(PD).z64",
     "gameId": "n64-pd-kid-stardust-intro-with-sound-by-kid-stardust",
     "platform": "N64",
     "retroClient": true,
@@ -13812,7 +13812,7 @@ window.appData = [
       "ja": "Kidfunky 1.1 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FKidFunky_1.1.nes&name=Kidfunky%201.1&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FKidFunky_1.1.nes",
     "gameId": "nes-kidfunky-1-1",
     "platform": "NES",
     "retroClient": true,
@@ -13835,7 +13835,7 @@ window.appData = [
       "ja": "Kidssbk は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FKidssbk.v64&name=Kidssbk&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FKidssbk.v64",
     "gameId": "n64-kidssbk",
     "platform": "N64",
     "retroClient": true,
@@ -13858,7 +13858,7 @@ window.appData = [
       "ja": "King'S Korner は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FKing's%2520Korner%2520by%2520Harold%2520Toler%2520(PD)%2520%255BC%255D.gbc&name=King'S%20Korner&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FKing's%2520Korner%2520by%2520Harold%2520Toler%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-king-s-korner",
     "platform": "GBC",
     "retroClient": true,
@@ -13881,7 +13881,7 @@ window.appData = [
       "ja": "Kitty Quest (Y2Kode) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FKitty%2520Quest%2520by%2520Shen%2520Mansell%2520(Y2kode)%2520(PD)%2520%255BC%255D.gbc&name=Kitty%20Quest%20(Y2Kode)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FKitty%2520Quest%2520by%2520Shen%2520Mansell%2520(Y2kode)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-kitty-quest-y2kode",
     "platform": "GBC",
     "retroClient": true,
@@ -13904,7 +13904,7 @@ window.appData = [
       "ja": "Kkick は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fkkick.nes&name=Kkick&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fkkick.nes",
     "gameId": "nes-kkick",
     "platform": "NES",
     "retroClient": true,
@@ -13927,7 +13927,7 @@ window.appData = [
       "ja": "Klondike (Quang2000) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FKlondike%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc&name=Klondike%20(Quang2000)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FKlondike%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-klondike-quang2000",
     "platform": "GBC",
     "retroClient": true,
@@ -13950,7 +13950,7 @@ window.appData = [
       "ja": "Kntrbunt は GBA のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fkntrbunt.gba&name=Kntrbunt&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fkntrbunt.gba",
     "gameId": "gba-kntrbunt",
     "platform": "GBA",
     "retroClient": true,
@@ -13989,7 +13989,7 @@ window.appData = [
       "ja": "Ksintro は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FKsintro.v64&name=Ksintro&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FKsintro.v64",
     "gameId": "n64-ksintro",
     "platform": "N64",
     "retroClient": true,
@@ -14012,7 +14012,7 @@ window.appData = [
       "ja": "Kumi Daiko Beatoff 64 は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FKumi-Daiko%2520Beatoff%252064.n64&name=Kumi%20Daiko%20Beatoff%2064&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FKumi-Daiko%2520Beatoff%252064.n64",
     "gameId": "n64-kumi-daiko-beatoff-64",
     "platform": "N64",
     "retroClient": true,
@@ -14035,7 +14035,7 @@ window.appData = [
       "ja": "Kyff は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fkyff.nes&name=Kyff&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fkyff.nes",
     "gameId": "nes-kyff",
     "platform": "NES",
     "retroClient": true,
@@ -14058,7 +14058,7 @@ window.appData = [
       "ja": "Kyn は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FKyn%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Kyn&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FKyn%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-kyn",
     "platform": "GBC",
     "retroClient": true,
@@ -14081,7 +14081,7 @@ window.appData = [
       "ja": "La は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLaby%2520Mon%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=La&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLaby%2520Mon%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-la",
     "platform": "GBC",
     "retroClient": true,
@@ -14137,7 +14137,7 @@ window.appData = [
       "ja": "Labyrinth は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLabyrinth%2520(Bung)%2520(PD).gb&name=Labyrinth&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLabyrinth%2520(Bung)%2520(PD).gb",
     "gameId": "gb-labyrinth",
     "platform": "GB",
     "retroClient": true,
@@ -14160,7 +14160,7 @@ window.appData = [
       "ja": "Ladeks は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLadeks%2520(PD).gb&name=Ladeks&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLadeks%2520(PD).gb",
     "gameId": "gb-ladeks",
     "platform": "GB",
     "retroClient": true,
@@ -14183,7 +14183,7 @@ window.appData = [
       "ja": "Lag は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Flag.gba&name=Lag&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Flag.gba",
     "gameId": "gba-lag",
     "platform": "GBA",
     "retroClient": true,
@@ -14206,7 +14206,7 @@ window.appData = [
       "ja": "Lala は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Flala.nes&name=Lala&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Flala.nes",
     "gameId": "nes-lala",
     "platform": "NES",
     "retroClient": true,
@@ -14229,7 +14229,7 @@ window.appData = [
       "ja": "Lametro は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Flametro-1999-birdhouse-projects-pd%2FLametro%2520(1999)(Birdhouse%2520Projects)(PD).zip&name=Lametro&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Flametro-1999-birdhouse-projects-pd%2FLametro%2520(1999)(Birdhouse%2520Projects)(PD).zip",
     "gameId": "psx-ia-lametro",
     "platform": "PSX",
     "retroClient": true,
@@ -14252,7 +14252,7 @@ window.appData = [
       "ja": "Lan Master は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FLan_Master.nes&name=Lan%20Master&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FLan_Master.nes",
     "gameId": "nes-lan-master",
     "platform": "NES",
     "retroClient": true,
@@ -14275,7 +14275,7 @@ window.appData = [
       "ja": "Last Survivor は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Flast-survivor.-21.03.16%2FLastSurvivor.21.03.16.zip&name=Last%20Survivor&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Flast-survivor.-21.03.16%2FLastSurvivor.21.03.16.zip",
     "gameId": "psx-ia-last-survivor",
     "platform": "PSX",
     "retroClient": true,
@@ -14298,7 +14298,7 @@ window.appData = [
       "ja": "Lawn Mover は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLawn%2520Mover%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Lawn%20Mover&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLawn%2520Mover%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-lawn-mover",
     "platform": "GBC",
     "retroClient": true,
@@ -14321,7 +14321,7 @@ window.appData = [
       "ja": "Lawn Mower は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FLawn_Mower.nes&name=Lawn%20Mower&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FLawn_Mower.nes",
     "gameId": "nes-lawn-mower",
     "platform": "NES",
     "retroClient": true,
@@ -14344,7 +14344,7 @@ window.appData = [
       "ja": "Lawnboy は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLawnboy%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Lawnboy&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLawnboy%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-lawnboy",
     "platform": "GBC",
     "retroClient": true,
@@ -14367,7 +14367,7 @@ window.appData = [
       "ja": "Lawson Loppi Np Menu は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLAWSON%2520Loppi%2520NP%2520Menu%2520(PD)%2520%255BC%255D.gbc&name=Lawson%20Loppi%20Np%20Menu&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLAWSON%2520Loppi%2520NP%2520Menu%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-lawson-loppi-np-menu",
     "platform": "GBC",
     "retroClient": true,
@@ -14390,7 +14390,7 @@ window.appData = [
       "ja": "Lawson Loppi Pma 1 は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLAWSON%2520Loppi%2520PMA%25201%2520(PD)%2520%255BC%255D.gbc&name=Lawson%20Loppi%20Pma%201&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLAWSON%2520Loppi%2520PMA%25201%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-lawson-loppi-pma-1",
     "platform": "GBC",
     "retroClient": true,
@@ -14413,7 +14413,7 @@ window.appData = [
       "ja": "Lawson Loppi Pma 2 は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLAWSON%2520Loppi%2520PMA%25202%2520(PD)%2520%255BC%255D.gbc&name=Lawson%20Loppi%20Pma%202&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLAWSON%2520Loppi%2520PMA%25202%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-lawson-loppi-pma-2",
     "platform": "GBC",
     "retroClient": true,
@@ -14436,7 +14436,7 @@ window.appData = [
       "ja": "Lawson Loppi Pmb 1 は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLAWSON%2520Loppi%2520PMB%25201%2520(PD)%2520%255BC%255D.gbc&name=Lawson%20Loppi%20Pmb%201&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLAWSON%2520Loppi%2520PMB%25201%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-lawson-loppi-pmb-1",
     "platform": "GBC",
     "retroClient": true,
@@ -14476,7 +14476,7 @@ window.appData = [
       "ja": "Leisure Suit Nick は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLeisure%2520Suit%2520Nick%2520(PD)%2520%255BC%255D.gbc&name=Leisure%20Suit%20Nick&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLeisure%2520Suit%2520Nick%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-leisure-suit-nick",
     "platform": "GBC",
     "retroClient": true,
@@ -14516,7 +14516,7 @@ window.appData = [
       "ja": "Leomurconspiracy は Sega Genesis のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fleomurconspiracy.smd&name=Leomurconspiracy&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fleomurconspiracy.smd",
     "gameId": "gen-leomurconspiracy",
     "platform": "GEN",
     "retroClient": true,
@@ -14539,7 +14539,7 @@ window.appData = [
       "ja": "Lexngrim は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Flexngrim.nes&name=Lexngrim&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Flexngrim.nes",
     "gameId": "nes-lexngrim",
     "platform": "NES",
     "retroClient": true,
@@ -14562,7 +14562,7 @@ window.appData = [
       "ja": "Lfc Fmi は Nintendo 64 のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FLFC-FMI.V64&name=Lfc%20Fmi&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FLFC-FMI.V64",
     "gameId": "n64-lfc-fmi",
     "platform": "N64",
     "retroClient": true,
@@ -14585,7 +14585,7 @@ window.appData = [
       "ja": "Life は Game Boy のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLife%2520(PD).gb&name=Life&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLife%2520(PD).gb",
     "gameId": "gb-life",
     "platform": "GB",
     "retroClient": true,
@@ -14608,7 +14608,7 @@ window.appData = [
       "ja": "Life は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Flife.nes&name=Life&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Flife.nes",
     "gameId": "nes-life",
     "platform": "NES",
     "retroClient": true,
@@ -14631,7 +14631,7 @@ window.appData = [
       "ja": "Life 2 は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLife%25202%2520(PD).gb&name=Life%202&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLife%25202%2520(PD).gb",
     "gameId": "gb-life-2",
     "platform": "GB",
     "retroClient": true,
@@ -14654,7 +14654,7 @@ window.appData = [
       "ja": "Lightshields は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Flightshields.nes&name=Lightshields&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Flightshields.nes",
     "gameId": "nes-lightshields",
     "platform": "NES",
     "retroClient": true,
@@ -14677,7 +14677,7 @@ window.appData = [
       "ja": "Line は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FLINE.V64&name=Line&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FLINE.V64",
     "gameId": "n64-line",
     "platform": "N64",
     "retroClient": true,
@@ -14700,7 +14700,7 @@ window.appData = [
       "ja": "Liner V1.00 by Colin Phillipps of Memir は Nintendo 64 のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FLiner%2520V1.00%2520by%2520Colin%2520Phillipps%2520of%2520Memir%2520(PD).z64&name=Liner%20V1.00%20by%20Colin%20Phillipps%20of%20Memir&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FLiner%2520V1.00%2520by%2520Colin%2520Phillipps%2520of%2520Memir%2520(PD).z64",
     "gameId": "n64-pd-liner-v1-00-by-colin-phillipps-of-memir",
     "platform": "N64",
     "retroClient": true,
@@ -14723,7 +14723,7 @@ window.appData = [
       "ja": "Liner V1.02 by Colin Phillipps of Memir は Nintendo 64 のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FLiner%2520V1.02%2520by%2520Colin%2520Phillipps%2520of%2520Memir%2520(PD).z64&name=Liner%20V1.02%20by%20Colin%20Phillipps%20of%20Memir&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FLiner%2520V1.02%2520by%2520Colin%2520Phillipps%2520of%2520Memir%2520(PD).z64",
     "gameId": "n64-pd-liner-v1-02-by-colin-phillipps-of-memir",
     "platform": "N64",
     "retroClient": true,
@@ -14780,7 +14780,7 @@ window.appData = [
       "ja": "Little Fantasy (Quang2000) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Fantasy%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc&name=Little%20Fantasy%20(Quang2000)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Fantasy%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-little-fantasy-quang2000",
     "platform": "GBC",
     "retroClient": true,
@@ -14803,7 +14803,7 @@ window.appData = [
       "ja": "Little Sound Dj V1.51B Player は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V1.51b%2520Player%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc&name=Little%20Sound%20Dj%20V1.51B%20Player&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLittle%2520Sound%2520Dj%2520V1.51b%2520Player%2520by%2520Johan%2520Kotlinski%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-little-sound-dj-v1-51b-player",
     "platform": "GBC",
     "retroClient": true,
@@ -14826,7 +14826,7 @@ window.appData = [
       "ja": "Lj65 は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Flj65.nes&name=Lj65&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Flj65.nes",
     "gameId": "nes-lj65",
     "platform": "NES",
     "retroClient": true,
@@ -14849,7 +14849,7 @@ window.appData = [
       "ja": "Lock は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLock%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Lock&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLock%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-lock",
     "platform": "GBC",
     "retroClient": true,
@@ -14872,7 +14872,7 @@ window.appData = [
       "ja": "Log X (Bung V4) は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLog-X%2520(Bung%2520V4)%2520(PD).gb&name=Log%20X%20(Bung%20V4)&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLog-X%2520(Bung%2520V4)%2520(PD).gb",
     "gameId": "gb-log-x-bung-v4",
     "platform": "GB",
     "retroClient": true,
@@ -14895,7 +14895,7 @@ window.appData = [
       "ja": "Lotto は Super Nintendo のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FLOTTO.SMC&name=Lotto&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FLOTTO.SMC",
     "gameId": "snes-lotto",
     "platform": "SNES",
     "retroClient": true,
@@ -14918,7 +14918,7 @@ window.appData = [
       "ja": "Lovestory は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FLoveStory.nes&name=Lovestory&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FLoveStory.nes",
     "gameId": "nes-lovestory",
     "platform": "NES",
     "retroClient": true,
@@ -14941,7 +14941,7 @@ window.appData = [
       "ja": "Ludum Dare.22 04 2017%4016 22 26.12 は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.22-04-2017%25254016-22-26.12.nes&name=Ludum%20Dare.22%2004%202017%254016%2022%2026.12&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.22-04-2017%25254016-22-26.12.nes",
     "gameId": "nes-ludum-dare-22-04-2017-4016-22-26-12",
     "platform": "NES",
     "retroClient": true,
@@ -14964,7 +14964,7 @@ window.appData = [
       "ja": "Ludum Dare.22 04 2017%4017 20 44.87 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.22-04-2017%25254017-20-44.87.nes&name=Ludum%20Dare.22%2004%202017%254017%2020%2044.87&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.22-04-2017%25254017-20-44.87.nes",
     "gameId": "nes-ludum-dare-22-04-2017-4017-20-44-87",
     "platform": "NES",
     "retroClient": true,
@@ -14987,7 +14987,7 @@ window.appData = [
       "ja": "Ludum Dare.23 04 2017%4023 04 00.11 は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.23-04-2017%25254023-04-00.11.nes&name=Ludum%20Dare.23%2004%202017%254023%2004%2000.11&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.23-04-2017%25254023-04-00.11.nes",
     "gameId": "nes-ludum-dare-23-04-2017-4023-04-00-11",
     "platform": "NES",
     "retroClient": true,
@@ -15010,7 +15010,7 @@ window.appData = [
       "ja": "Ludum Dare.24 04 2017%400 44 46.61 は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.24-04-2017%2525400-44-46.61.nes&name=Ludum%20Dare.24%2004%202017%25400%2044%2046.61&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.24-04-2017%2525400-44-46.61.nes",
     "gameId": "nes-ludum-dare-24-04-2017-400-44-46-61",
     "platform": "NES",
     "retroClient": true,
@@ -15033,7 +15033,7 @@ window.appData = [
       "ja": "Ludum Dare.Post Ld 1 は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.post-ld-1.nes&name=Ludum%20Dare.Post%20Ld%201&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.post-ld-1.nes",
     "gameId": "nes-ludum-dare-post-ld-1",
     "platform": "NES",
     "retroClient": true,
@@ -15056,7 +15056,7 @@ window.appData = [
       "ja": "Ludum Dare.Post Ld 2 は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.post-ld-2.nes&name=Ludum%20Dare.Post%20Ld%202&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.post-ld-2.nes",
     "gameId": "nes-ludum-dare-post-ld-2",
     "platform": "NES",
     "retroClient": true,
@@ -15079,7 +15079,7 @@ window.appData = [
       "ja": "Ludum Dare.Rc 6 は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.rc-6.nes&name=Ludum%20Dare.Rc%206&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.rc-6.nes",
     "gameId": "nes-ludum-dare-rc-6",
     "platform": "NES",
     "retroClient": true,
@@ -15102,7 +15102,7 @@ window.appData = [
       "ja": "Ludum Dare.Rc 7 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.rc-7.nes&name=Ludum%20Dare.Rc%207&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.rc-7.nes",
     "gameId": "nes-ludum-dare-rc-7",
     "platform": "NES",
     "retroClient": true,
@@ -15125,7 +15125,7 @@ window.appData = [
       "ja": "Ludum Dare.Rc 7A は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.rc-7a.nes&name=Ludum%20Dare.Rc%207A&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.rc-7a.nes",
     "gameId": "nes-ludum-dare-rc-7a",
     "platform": "NES",
     "retroClient": true,
@@ -15148,7 +15148,7 @@ window.appData = [
       "ja": "Lunarlimit は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Flunarlimit.nes&name=Lunarlimit&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Flunarlimit.nes",
     "gameId": "nes-lunarlimit",
     "platform": "NES",
     "retroClient": true,
@@ -15171,7 +15171,7 @@ window.appData = [
       "ja": "Mad Mall (Lik Sang) は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMad%2520Mall%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc&name=Mad%20Mall%20(Lik%20Sang)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMad%2520Mall%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-mad-mall-lik-sang",
     "platform": "GBC",
     "retroClient": true,
@@ -15194,7 +15194,7 @@ window.appData = [
       "ja": "Madwizard は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMadWizard.nes&name=Madwizard&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMadWizard.nes",
     "gameId": "nes-madwizard",
     "platform": "NES",
     "retroClient": true,
@@ -15217,7 +15217,7 @@ window.appData = [
       "ja": "Magical Chase は GBA のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fmagical_chase.gba&name=Magical%20Chase&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fmagical_chase.gba",
     "gameId": "gba-magical-chase",
     "platform": "GBA",
     "retroClient": true,
@@ -15240,7 +15240,7 @@ window.appData = [
       "ja": "Magicnes は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMAGICNES.NES&name=Magicnes&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMAGICNES.NES",
     "gameId": "nes-magicnes",
     "platform": "NES",
     "retroClient": true,
@@ -15263,7 +15263,7 @@ window.appData = [
       "ja": "Mainblow (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMainBlow%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Mainblow%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMainBlow%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-mainblow-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -15286,7 +15286,7 @@ window.appData = [
       "ja": "Mandelbrot Zoomer by RedBox は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FMandelbrot%2520Zoomer%2520by%2520RedBox%2520(PD).z64&name=Mandelbrot%20Zoomer%20by%20RedBox&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FMandelbrot%2520Zoomer%2520by%2520RedBox%2520(PD).z64",
     "gameId": "n64-pd-mandelbrot-zoomer-by-redbox",
     "platform": "N64",
     "retroClient": true,
@@ -15309,7 +15309,7 @@ window.appData = [
       "ja": "Manhole は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmanhole.nes&name=Manhole&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmanhole.nes",
     "gameId": "nes-manhole",
     "platform": "NES",
     "retroClient": true,
@@ -15332,7 +15332,7 @@ window.appData = [
       "ja": "Maniac Miner は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FManiac%2520Miner%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Maniac%20Miner&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FManiac%2520Miner%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-maniac-miner",
     "platform": "GBC",
     "retroClient": true,
@@ -15355,7 +15355,7 @@ window.appData = [
       "ja": "Manic Miner - Hidden Levels by RedboX は Nintendo 64 のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：94/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FManic%2520Miner%2520-%2520Hidden%2520Levels%2520by%2520RedboX%2520(PD).z64&name=Manic%20Miner%20-%20Hidden%20Levels%20by%20RedboX&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FManic%2520Miner%2520-%2520Hidden%2520Levels%2520by%2520RedboX%2520(PD).z64",
     "gameId": "n64-pd-manic-miner-hidden-levels-by-redbox",
     "platform": "N64",
     "retroClient": true,
@@ -15378,7 +15378,7 @@ window.appData = [
       "ja": "Manic Miner by RedboX は Nintendo 64 のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：93/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FManic%2520Miner%2520by%2520RedboX%2520(PD).z64&name=Manic%20Miner%20by%20RedboX&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FManic%2520Miner%2520by%2520RedboX%2520(PD).z64",
     "gameId": "n64-pd-manic-miner-by-redbox",
     "platform": "N64",
     "retroClient": true,
@@ -15401,7 +15401,7 @@ window.appData = [
       "ja": "Mantle は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmantle.nes&name=Mantle&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmantle.nes",
     "gameId": "nes-mantle",
     "platform": "NES",
     "retroClient": true,
@@ -15424,7 +15424,7 @@ window.appData = [
       "ja": "Margo は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMargo%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Margo&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMargo%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-margo",
     "platform": "GBC",
     "retroClient": true,
@@ -15447,7 +15447,7 @@ window.appData = [
       "ja": "Marilyn: In the Magic World は PlayStation のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fmarilyn_v012a%2Fmarilyn_v012a.zip&name=Marilyn%3A%20In%20the%20Magic%20World&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fmarilyn_v012a%2Fmarilyn_v012a.zip",
     "gameId": "psx-ia-marilyn-in-the-magic-world",
     "platform": "PSX",
     "retroClient": true,
@@ -15470,7 +15470,7 @@ window.appData = [
       "ja": "Mario Bros (Nes Conversion) は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMario%2520Bros%2520(NES%2520Conversion)%2520(PD)%2520%255BC%255D.gbc&name=Mario%20Bros%20(Nes%20Conversion)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMario%2520Bros%2520(NES%2520Conversion)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-mario-bros-nes-conversion",
     "platform": "GBC",
     "retroClient": true,
@@ -15493,7 +15493,7 @@ window.appData = [
       "ja": "Mario Clone は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMario%2520Clone%2520(PD)%2520%255BC%255D.gbc&name=Mario%20Clone&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMario%2520Clone%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-mario-clone",
     "platform": "GBC",
     "retroClient": true,
@@ -15516,7 +15516,7 @@ window.appData = [
       "ja": "Mashymashy は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMashyMashy.nes&name=Mashymashy&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMashyMashy.nes",
     "gameId": "nes-mashymashy",
     "platform": "NES",
     "retroClient": true,
@@ -15539,7 +15539,7 @@ window.appData = [
       "ja": "Masmix は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmasmix.nes&name=Masmix&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmasmix.nes",
     "gameId": "nes-masmix",
     "platform": "NES",
     "retroClient": true,
@@ -15578,7 +15578,7 @@ window.appData = [
       "ja": "Master Your Multiplication は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMaster%2520Your%2520Multiplication%2520(PD).gb&name=Master%20Your%20Multiplication&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMaster%2520Your%2520Multiplication%2520(PD).gb",
     "gameId": "gb-master-your-multiplication",
     "platform": "GB",
     "retroClient": true,
@@ -15601,7 +15601,7 @@ window.appData = [
       "ja": "Mathdrill 2.0 は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMathDrill%25202.0%2520(PD)%2520%255BC%255D.gbc&name=Mathdrill%202.0&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMathDrill%25202.0%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-mathdrill-2-0",
     "platform": "GBC",
     "retroClient": true,
@@ -15656,7 +15656,7 @@ window.appData = [
       "ja": "Maximum Body Count は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMaximum%2520Body%2520Count%2520(PD)%2520%255BC%255D.gbc&name=Maximum%20Body%20Count&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMaximum%2520Body%2520Count%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-maximum-body-count",
     "platform": "GBC",
     "retroClient": true,
@@ -15679,7 +15679,7 @@ window.appData = [
       "ja": "Maze は GBA のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fmaze.gba&name=Maze&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fmaze.gba",
     "gameId": "gba-maze",
     "platform": "GBA",
     "retroClient": true,
@@ -15702,7 +15702,7 @@ window.appData = [
       "ja": "Maze は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMAZE%2520(PD)%2520%255BC%255D.gbc&name=Maze&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMAZE%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-maze-827",
     "platform": "GBC",
     "retroClient": true,
@@ -15725,7 +15725,7 @@ window.appData = [
       "ja": "Maze は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMaze%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Maze&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMaze%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-maze",
     "platform": "GBC",
     "retroClient": true,
@@ -15748,7 +15748,7 @@ window.appData = [
       "ja": "Maze Runner (Quang2000) は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMaze%2520Runner%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc&name=Maze%20Runner%20(Quang2000)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMaze%2520Runner%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-maze-runner-quang2000",
     "platform": "GBC",
     "retroClient": true,
@@ -15771,7 +15771,7 @@ window.appData = [
       "ja": "Mazegame は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmazegame.nes&name=Mazegame&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmazegame.nes",
     "gameId": "nes-mazegame",
     "platform": "NES",
     "retroClient": true,
@@ -15794,7 +15794,7 @@ window.appData = [
       "ja": "Mazezam は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FMazezaM.sfc&name=Mazezam&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FMazezaM.sfc",
     "gameId": "snes-mazezam",
     "platform": "SNES",
     "retroClient": true,
@@ -15817,7 +15817,7 @@ window.appData = [
       "ja": "Mean Mr Mustard (Lik Sang) は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMean%2520Mr%2520Mustard%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc&name=Mean%20Mr%20Mustard%20(Lik%20Sang)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMean%2520Mr%2520Mustard%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-mean-mr-mustard-lik-sang",
     "platform": "GBC",
     "retroClient": true,
@@ -15856,7 +15856,7 @@ window.appData = [
       "ja": "Meeting は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FMeeTing.v64&name=Meeting&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FMeeTing.v64",
     "gameId": "n64-meeting",
     "platform": "N64",
     "retroClient": true,
@@ -15879,7 +15879,7 @@ window.appData = [
       "ja": "Mega Cheril Perils は Sega Genesis のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fmega-cheril-perils.smd&name=Mega%20Cheril%20Perils&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fmega-cheril-perils.smd",
     "gameId": "gen-mega-cheril-perils",
     "platform": "GEN",
     "retroClient": true,
@@ -15902,7 +15902,7 @@ window.appData = [
       "ja": "Megafamilybros は Super Nintendo のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Fmegafamilybros.smc&name=Megafamilybros&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Fmegafamilybros.smc",
     "gameId": "snes-megafamilybros",
     "platform": "SNES",
     "retroClient": true,
@@ -15925,7 +15925,7 @@ window.appData = [
       "ja": "Megaflappysis は Sega Genesis のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fmegaflappysis.smd&name=Megaflappysis&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fmegaflappysis.smd",
     "gameId": "gen-megaflappysis",
     "platform": "GEN",
     "retroClient": true,
@@ -15948,7 +15948,7 @@ window.appData = [
       "ja": "Megahawks Inc Musicdisk 1 は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FMegahawks%2520Inc%2520Musicdisk%25201%2520(PD).z64&name=Megahawks%20Inc%20Musicdisk%201&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FMegahawks%2520Inc%2520Musicdisk%25201%2520(PD).z64",
     "gameId": "n64-pd-megahawks-inc-musicdisk-1",
     "platform": "N64",
     "retroClient": true,
@@ -15971,7 +15971,7 @@ window.appData = [
       "ja": "Megamanjet は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMegaManJet.nes&name=Megamanjet&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMegaManJet.nes",
     "gameId": "nes-megamanjet",
     "platform": "NES",
     "retroClient": true,
@@ -15994,7 +15994,7 @@ window.appData = [
       "ja": "Megamindtris は Sega Genesis のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fmegamindtris.smd&name=Megamindtris&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fmegamindtris.smd",
     "gameId": "gen-megamindtris",
     "platform": "GEN",
     "retroClient": true,
@@ -16017,7 +16017,7 @@ window.appData = [
       "ja": "Megamountain は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmegamountain.nes&name=Megamountain&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmegamountain.nes",
     "gameId": "nes-megamountain",
     "platform": "NES",
     "retroClient": true,
@@ -16040,7 +16040,7 @@ window.appData = [
       "ja": "Melon は Nintendo 64 のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fmelon.v64&name=Melon&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fmelon.v64",
     "gameId": "n64-melon",
     "platform": "N64",
     "retroClient": true,
@@ -16063,7 +16063,7 @@ window.appData = [
       "ja": "Memory は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmemory.nes&name=Memory&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmemory.nes",
     "gameId": "nes-memory",
     "platform": "NES",
     "retroClient": true,
@@ -16086,7 +16086,7 @@ window.appData = [
       "ja": "Menu は Neo Geo のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=fbneo&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FMENU.NGP&name=Menu&platform=NEO&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=neocd&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FMENU.NGP",
     "gameId": "neo-menu",
     "platform": "NEO",
     "retroClient": true,
@@ -16109,7 +16109,7 @@ window.appData = [
       "ja": "Meteor Guard 2 は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMeteor%2520Guard%25202.nes&name=Meteor%20Guard%202&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMeteor%2520Guard%25202.nes",
     "gameId": "nes-meteor-guard-2",
     "platform": "NES",
     "retroClient": true,
@@ -16132,7 +16132,7 @@ window.appData = [
       "ja": "Mgc 2011 は Nintendo 64 のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fmgc_2011.z64&name=Mgc%202011&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fmgc_2011.z64",
     "gameId": "n64-mgc-2011",
     "platform": "N64",
     "retroClient": true,
@@ -16155,7 +16155,7 @@ window.appData = [
       "ja": "Mguard は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmguard.nes&name=Mguard&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmguard.nes",
     "gameId": "nes-mguard",
     "platform": "NES",
     "retroClient": true,
@@ -16178,7 +16178,7 @@ window.appData = [
       "ja": "Mguard2 は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmguard2.nes&name=Mguard2&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmguard2.nes",
     "gameId": "nes-mguard2",
     "platform": "NES",
     "retroClient": true,
@@ -16201,7 +16201,7 @@ window.appData = [
       "ja": "Micro Knight 4 V1.02 は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmicro_knight_4_v1.02.nes&name=Micro%20Knight%204%20V1.02&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmicro_knight_4_v1.02.nes",
     "gameId": "nes-micro-knight-4-v1-02",
     "platform": "NES",
     "retroClient": true,
@@ -16224,7 +16224,7 @@ window.appData = [
       "ja": "Midnight Jogger は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMidnight%2520Jogger.nes&name=Midnight%20Jogger&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMidnight%2520Jogger.nes",
     "gameId": "nes-midnight-jogger",
     "platform": "NES",
     "retroClient": true,
@@ -16247,7 +16247,7 @@ window.appData = [
       "ja": "Midnightjogger は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmidnightjogger.nes&name=Midnightjogger&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmidnightjogger.nes",
     "gameId": "nes-midnightjogger",
     "platform": "NES",
     "retroClient": true,
@@ -16270,7 +16270,7 @@ window.appData = [
       "ja": "Miedow は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmiedow.nes&name=Miedow&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmiedow.nes",
     "gameId": "nes-miedow",
     "platform": "NES",
     "retroClient": true,
@@ -16293,7 +16293,7 @@ window.appData = [
       "ja": "Mig 21 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMig%252021%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Mig%2021&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMig%252021%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-mig-21",
     "platform": "GBC",
     "retroClient": true,
@@ -16316,7 +16316,7 @@ window.appData = [
       "ja": "Milionesy は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMilioNESy.nes&name=Milionesy&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMilioNESy.nes",
     "gameId": "nes-milionesy",
     "platform": "NES",
     "retroClient": true,
@@ -16356,7 +16356,7 @@ window.appData = [
       "ja": "Minefield (Lik Sang) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMinefield%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc&name=Minefield%20(Lik%20Sang)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMinefield%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-minefield-lik-sang",
     "platform": "GBC",
     "retroClient": true,
@@ -16379,7 +16379,7 @@ window.appData = [
       "ja": "Mines は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMines%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Mines&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMines%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-mines",
     "platform": "GBC",
     "retroClient": true,
@@ -16402,7 +16402,7 @@ window.appData = [
       "ja": "Mines は Neo Geo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=fbneo&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FMINES.NGP&name=Mines&platform=NEO&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=neocd&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FMINES.NGP",
     "gameId": "neo-mines",
     "platform": "NEO",
     "retroClient": true,
@@ -16425,7 +16425,7 @@ window.appData = [
       "ja": "Mineshaft は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMineShaft.nes&name=Mineshaft&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMineShaft.nes",
     "gameId": "nes-mineshaft",
     "platform": "NES",
     "retroClient": true,
@@ -16448,7 +16448,7 @@ window.appData = [
       "ja": "Minesweeper は Game Boy のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMinesweeper%2520(PD).gb&name=Minesweeper&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMinesweeper%2520(PD).gb",
     "gameId": "gb-minesweeper",
     "platform": "GB",
     "retroClient": true,
@@ -16471,7 +16471,7 @@ window.appData = [
       "ja": "Minesweeper For 'Windows' (Quang2000) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMinesweeper%2520for%2520'Windows'%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc&name=Minesweeper%20For%20'Windows'%20(Quang2000)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMinesweeper%2520for%2520'Windows'%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-minesweeper-for-windows-quang2000",
     "platform": "GBC",
     "retroClient": true,
@@ -16494,7 +16494,7 @@ window.appData = [
       "ja": "Mini Brix Battle は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMini%2520Brix%2520Battle.nes&name=Mini%20Brix%20Battle&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMini%2520Brix%2520Battle.nes",
     "gameId": "nes-mini-brix-battle",
     "platform": "NES",
     "retroClient": true,
@@ -16517,7 +16517,7 @@ window.appData = [
       "ja": "Mini Zork は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMini%2520Zork%2520(PD)%2520%255BC%255D.gbc&name=Mini%20Zork&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMini%2520Zork%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-mini-zork",
     "platform": "GBC",
     "retroClient": true,
@@ -16540,7 +16540,7 @@ window.appData = [
       "ja": "Minimum は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fminimum-2000-hitmen-pd%2Fhit-mini-iso.zip&name=Minimum&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fminimum-2000-hitmen-pd%2Fhit-mini-iso.zip",
     "gameId": "psx-ia-minimum",
     "platform": "PSX",
     "retroClient": true,
@@ -16563,7 +16563,7 @@ window.appData = [
       "ja": "Miniplanets は Sega Genesis のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fminiplanets.smd&name=Miniplanets&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fminiplanets.smd",
     "gameId": "gen-miniplanets",
     "platform": "GEN",
     "retroClient": true,
@@ -16602,7 +16602,7 @@ window.appData = [
       "ja": "Mipsync は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：10 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fmipssync1.2%2Fmipssync1.2.zip&name=Mipsync&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fmipssync1.2%2Fmipssync1.2.zip",
     "gameId": "psx-ia-mipsync",
     "platform": "PSX",
     "retroClient": true,
@@ -16625,7 +16625,7 @@ window.appData = [
       "ja": "Missing Lands は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMissing%2520Lands.nes&name=Missing%20Lands&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMissing%2520Lands.nes",
     "gameId": "nes-missing-lands",
     "platform": "NES",
     "retroClient": true,
@@ -16648,7 +16648,7 @@ window.appData = [
       "ja": "Mission Lost Control Final は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FMission%2520Lost%2520Control%2520Final.z64&name=Mission%20Lost%20Control%20Final&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FMission%2520Lost%2520Control%2520Final.z64",
     "gameId": "n64-mission-lost-control-final",
     "platform": "N64",
     "retroClient": true,
@@ -16671,7 +16671,7 @@ window.appData = [
       "ja": "Mk Rotfs 1.0.0 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmk_rotfs%25201.0.0.nes&name=Mk%20Rotfs%201.0.0&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmk_rotfs%25201.0.0.nes",
     "gameId": "nes-mk-rotfs-1-0-0",
     "platform": "NES",
     "retroClient": true,
@@ -16694,7 +16694,7 @@ window.appData = [
       "ja": "Mmr は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fmmr.v64&name=Mmr&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fmmr.v64",
     "gameId": "n64-mmr",
     "platform": "N64",
     "retroClient": true,
@@ -16717,7 +16717,7 @@ window.appData = [
       "ja": "MMR by Count0 は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FMMR%2520by%2520Count0%2520(PD).z64&name=MMR%20by%20Count0&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FMMR%2520by%2520Count0%2520(PD).z64",
     "gameId": "n64-pd-mmr-by-count0",
     "platform": "N64",
     "retroClient": true,
@@ -16740,7 +16740,7 @@ window.appData = [
       "ja": "Mode 7 Demo Kart は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMode%25207%2520Demo%2520Kart%2520by%2520Sam%2520Blanchard%2520(PD)%2520%255BC%255D.gb&name=Mode%207%20Demo%20Kart&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMode%25207%2520Demo%2520Kart%2520by%2520Sam%2520Blanchard%2520(PD)%2520%255BC%255D.gb",
     "gameId": "gb-mode-7-demo-kart",
     "platform": "GBC",
     "retroClient": true,
@@ -16763,7 +16763,7 @@ window.appData = [
       "ja": "Mode03D は GBA のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fmode03d.gba&name=Mode03D&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fmode03d.gba",
     "gameId": "gba-mode03d",
     "platform": "GBA",
     "retroClient": true,
@@ -16786,7 +16786,7 @@ window.appData = [
       "ja": "Mode5 は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fmode5.gba&name=Mode5&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fmode5.gba",
     "gameId": "gba-mode5",
     "platform": "GBA",
     "retroClient": true,
@@ -16809,7 +16809,7 @@ window.appData = [
       "ja": "Mode7Jsc は Super Nintendo のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FMODE7JSC.SMC&name=Mode7Jsc&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FMODE7JSC.SMC",
     "gameId": "snes-mode7jsc",
     "platform": "SNES",
     "retroClient": true,
@@ -16832,7 +16832,7 @@ window.appData = [
       "ja": "Modular Escape は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FModular%2520Escape%2520(PD).smc&name=Modular%20Escape&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FModular%2520Escape%2520(PD).smc",
     "gameId": "snes-modular-escape",
     "platform": "SNES",
     "retroClient": true,
@@ -16855,7 +16855,7 @@ window.appData = [
       "ja": "Mojon Twins Apuntalo Cheril は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--apuntalo-cheril.nes&name=Mojon%20Twins%20Apuntalo%20Cheril&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--apuntalo-cheril.nes",
     "gameId": "nes-mojon-twins-apuntalo-cheril",
     "platform": "NES",
     "retroClient": true,
@@ -16878,7 +16878,7 @@ window.appData = [
       "ja": "Mojon Twins Bootee は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--bootee.nes&name=Mojon%20Twins%20Bootee&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--bootee.nes",
     "gameId": "nes-mojon-twins-bootee",
     "platform": "NES",
     "retroClient": true,
@@ -16901,7 +16901,7 @@ window.appData = [
       "ja": "Mojon Twins Cheril The Goddess は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--cheril-the-goddess.nes&name=Mojon%20Twins%20Cheril%20The%20Goddess&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--cheril-the-goddess.nes",
     "gameId": "nes-mojon-twins-cheril-the-goddess",
     "platform": "NES",
     "retroClient": true,
@@ -16924,7 +16924,7 @@ window.appData = [
       "ja": "Mojon Twins Jet Paco は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--jet-paco.nes&name=Mojon%20Twins%20Jet%20Paco&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--jet-paco.nes",
     "gameId": "nes-mojon-twins-jet-paco",
     "platform": "NES",
     "retroClient": true,
@@ -16947,7 +16947,7 @@ window.appData = [
       "ja": "Mojon Twins Lala The Magical (Gnrom) は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--lala-the-magical-(gnrom).nes&name=Mojon%20Twins%20Lala%20The%20Magical%20(Gnrom)&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--lala-the-magical-(gnrom).nes",
     "gameId": "nes-mojon-twins-lala-the-magical-gnrom",
     "platform": "NES",
     "retroClient": true,
@@ -16970,7 +16970,7 @@ window.appData = [
       "ja": "Mojon Twins Multicart は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--multicart.nes&name=Mojon%20Twins%20Multicart&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--multicart.nes",
     "gameId": "nes-mojon-twins-multicart",
     "platform": "NES",
     "retroClient": true,
@@ -16993,7 +16993,7 @@ window.appData = [
       "ja": "Mojon Twins Sir Ababol Remaster は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--sir-ababol-remaster.nes&name=Mojon%20Twins%20Sir%20Ababol%20Remaster&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--sir-ababol-remaster.nes",
     "gameId": "nes-mojon-twins-sir-ababol-remaster",
     "platform": "NES",
     "retroClient": true,
@@ -17016,7 +17016,7 @@ window.appData = [
       "ja": "Mojon Twins Super Uwol は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--super-uwol.nes&name=Mojon%20Twins%20Super%20Uwol&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--super-uwol.nes",
     "gameId": "nes-mojon-twins-super-uwol",
     "platform": "NES",
     "retroClient": true,
@@ -17039,7 +17039,7 @@ window.appData = [
       "ja": "Mojon Twins Wo Xiang Niao Niao V1.3E は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--wo-xiang-niao-niao--v1.3e.nes&name=Mojon%20Twins%20Wo%20Xiang%20Niao%20Niao%20V1.3E&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--wo-xiang-niao-niao--v1.3e.nes",
     "gameId": "nes-mojon-twins-wo-xiang-niao-niao-v1-3e",
     "platform": "NES",
     "retroClient": true,
@@ -17062,7 +17062,7 @@ window.appData = [
       "ja": "Mojon Twins Yun は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--yun.nes&name=Mojon%20Twins%20Yun&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--yun.nes",
     "gameId": "nes-mojon-twins-yun",
     "platform": "NES",
     "retroClient": true,
@@ -17101,7 +17101,7 @@ window.appData = [
       "ja": "Monophobia は PlayStation のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fmonophobia-2000-witchcraft-pd%2FMonophobia%2520(2000)(Witchcraft)(PD).zip&name=Monophobia&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fmonophobia-2000-witchcraft-pd%2FMonophobia%2520(2000)(Witchcraft)(PD).zip",
     "gameId": "psx-ia-monophobia",
     "platform": "PSX",
     "retroClient": true,
@@ -17124,7 +17124,7 @@ window.appData = [
       "ja": "Moon 004 は Sega Genesis のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2FMOON-004.smd&name=Moon%20004&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2FMOON-004.smd",
     "gameId": "gen-moon-004",
     "platform": "GEN",
     "retroClient": true,
@@ -17147,7 +17147,7 @@ window.appData = [
       "ja": "Moon Fighter (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMoon%2520Fighter%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Moon%20Fighter%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMoon%2520Fighter%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-moon-fighter-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -17187,7 +17187,7 @@ window.appData = [
       "ja": "Motion は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMotion.NES&name=Motion&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMotion.NES",
     "gameId": "nes-motion",
     "platform": "NES",
     "retroClient": true,
@@ -17210,7 +17210,7 @@ window.appData = [
       "ja": "Motoko No Ken は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMotoko%2520no%2520Ken%2520(PD).gb&name=Motoko%20No%20Ken&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMotoko%2520no%2520Ken%2520(PD).gb",
     "gameId": "gb-motoko-no-ken",
     "platform": "GB",
     "retroClient": true,
@@ -17233,7 +17233,7 @@ window.appData = [
       "ja": "Mouse Game は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMouse%2520Game%2520(PD)%2520%255BC%255D.gbc&name=Mouse%20Game&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMouse%2520Game%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-mouse-game",
     "platform": "GBC",
     "retroClient": true,
@@ -17256,7 +17256,7 @@ window.appData = [
       "ja": "Mouse Trap は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMouse%2520Trap%2520(PD)%2520%255BC%255D.gbc&name=Mouse%20Trap&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMouse%2520Trap%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-mouse-trap",
     "platform": "GBC",
     "retroClient": true,
@@ -17279,7 +17279,7 @@ window.appData = [
       "ja": "Mouser2 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmouser2.nes&name=Mouser2&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmouser2.nes",
     "gameId": "nes-mouser2",
     "platform": "NES",
     "retroClient": true,
@@ -17302,7 +17302,7 @@ window.appData = [
       "ja": "Mr. Dig (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMr.%2520Dig%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Mr.%20Dig%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMr.%2520Dig%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-mr-dig-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -17341,7 +17341,7 @@ window.appData = [
       "ja": "Msa は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fmsa.smd&name=Msa&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fmsa.smd",
     "gameId": "gen-msa",
     "platform": "GEN",
     "retroClient": true,
@@ -17364,7 +17364,7 @@ window.appData = [
       "ja": "Msftug は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FMSFTUG.V64&name=Msftug&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FMSFTUG.V64",
     "gameId": "n64-msftug",
     "platform": "N64",
     "retroClient": true,
@@ -17387,7 +17387,7 @@ window.appData = [
       "ja": "MSFTUG Intro #1 by LaC は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FMSFTUG%2520Intro%2520%25231%2520by%2520LaC%2520(PD).z64&name=MSFTUG%20Intro%20%231%20by%20LaC&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FMSFTUG%2520Intro%2520%25231%2520by%2520LaC%2520(PD).z64",
     "gameId": "n64-pd-msftug-intro-1-by-lac",
     "platform": "N64",
     "retroClient": true,
@@ -17410,7 +17410,7 @@ window.appData = [
       "ja": "Mud 'N' Blood (Net Yaroze PSX) は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnet-yaroze-games-by-nick-ferguson%2FMUD-N-BLOOD_SCEE-CUE-BIN.zip&name=Mud%20'N'%20Blood%20(Net%20Yaroze%20PSX)&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnet-yaroze-games-by-nick-ferguson%2FMUD-N-BLOOD_SCEE-CUE-BIN.zip",
     "gameId": "psx-ia-mud-n-blood-net-yaroze-psx",
     "platform": "PSX",
     "retroClient": true,
@@ -17433,7 +17433,7 @@ window.appData = [
       "ja": "Multi Puzzle は Game Boy のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMulti%2520Puzzle%2520(PD).gb&name=Multi%20Puzzle&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FMulti%2520Puzzle%2520(PD).gb",
     "gameId": "gb-multi-puzzle",
     "platform": "GB",
     "retroClient": true,
@@ -17456,7 +17456,7 @@ window.appData = [
       "ja": "Multidude は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMultiDude.nes&name=Multidude&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMultiDude.nes",
     "gameId": "nes-multidude",
     "platform": "NES",
     "retroClient": true,
@@ -17479,7 +17479,7 @@ window.appData = [
       "ja": "Munchieattack は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMunchieAttack.nes&name=Munchieattack&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMunchieAttack.nes",
     "gameId": "nes-munchieattack",
     "platform": "NES",
     "retroClient": true,
@@ -17518,7 +17518,7 @@ window.appData = [
       "ja": "N Warp Daisakusen V1.0 は Super Nintendo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FN-Warp%2520Daisakusen%2520V1.0.smc&name=N%20Warp%20Daisakusen%20V1.0&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FN-Warp%2520Daisakusen%2520V1.0.smc",
     "gameId": "snes-n-warp-daisakusen-v1-0",
     "platform": "SNES",
     "retroClient": true,
@@ -17541,7 +17541,7 @@ window.appData = [
       "ja": "N Warp Daisakusen V1.1 は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FN-Warp%2520Daisakusen%2520V1.1.smc&name=N%20Warp%20Daisakusen%20V1.1&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FN-Warp%2520Daisakusen%2520V1.1.smc",
     "gameId": "snes-n-warp-daisakusen-v1-1",
     "platform": "SNES",
     "retroClient": true,
@@ -17564,7 +17564,7 @@ window.appData = [
       "ja": "N64 Scene Gallery by CALi は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FN64%2520Scene%2520Gallery%2520by%2520CALi%2520(PD).z64&name=N64%20Scene%20Gallery%20by%20CALi&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FN64%2520Scene%2520Gallery%2520by%2520CALi%2520(PD).z64",
     "gameId": "n64-pd-n64-scene-gallery-by-cali",
     "platform": "N64",
     "retroClient": true,
@@ -17587,7 +17587,7 @@ window.appData = [
       "ja": "N64 Start Code は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FN64%2520Start%2520Code%2520(PD).z64&name=N64%20Start%20Code&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FN64%2520Start%2520Code%2520(PD).z64",
     "gameId": "n64-pd-n64-start-code",
     "platform": "N64",
     "retroClient": true,
@@ -17610,7 +17610,7 @@ window.appData = [
       "ja": "Nacho64 by SPLiT は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FNacho64%2520by%2520SPLiT%2520(PD).z64&name=Nacho64%20by%20SPLiT&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FNacho64%2520by%2520SPLiT%2520(PD).z64",
     "gameId": "n64-pd-nacho64-by-split",
     "platform": "N64",
     "retroClient": true,
@@ -17633,7 +17633,7 @@ window.appData = [
       "ja": "Nam Attack は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNam%2520Attack%2520(PD)%2520%255BC%255D.gbc&name=Nam%20Attack&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNam%2520Attack%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-nam-attack",
     "platform": "GBC",
     "retroClient": true,
@@ -17656,7 +17656,7 @@ window.appData = [
       "ja": "Nanosynth は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNanoSynth%2520(PD).gb&name=Nanosynth&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNanoSynth%2520(PD).gb",
     "gameId": "gb-nanosynth",
     "platform": "GB",
     "retroClient": true,
@@ -17696,7 +17696,7 @@ window.appData = [
       "ja": "NBCG First Intro by CALi は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FNBCG%2520First%2520Intro%2520by%2520CALi%2520(PD).z64&name=NBCG%20First%20Intro%20by%20CALi&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FNBCG%2520First%2520Intro%2520by%2520CALi%2520(PD).z64",
     "gameId": "n64-pd-nbcg-first-intro-by-cali",
     "platform": "N64",
     "retroClient": true,
@@ -17719,7 +17719,7 @@ window.appData = [
       "ja": "NBCG Special Edition は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FNBCG%2520Special%2520Edition%2520(PD).z64&name=NBCG%20Special%20Edition&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FNBCG%2520Special%2520Edition%2520(PD).z64",
     "gameId": "n64-pd-nbcg-special-edition",
     "platform": "N64",
     "retroClient": true,
@@ -17742,7 +17742,7 @@ window.appData = [
       "ja": "Nbcg Tg1 は Nintendo 64 のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FNbcg-tg1.v64&name=Nbcg%20Tg1&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FNbcg-tg1.v64",
     "gameId": "n64-nbcg-tg1",
     "platform": "N64",
     "retroClient": true,
@@ -17765,7 +17765,7 @@ window.appData = [
       "ja": "Nbcg Tnf は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FNbcg-tnf.v64&name=Nbcg%20Tnf&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FNbcg-tnf.v64",
     "gameId": "n64-nbcg-tnf",
     "platform": "N64",
     "retroClient": true,
@@ -17788,7 +17788,7 @@ window.appData = [
       "ja": "NBCG's Tag Gallery 01 by CALi は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FNBCG's%2520Tag%2520Gallery%252001%2520by%2520CALi%2520(PD).z64&name=NBCG's%20Tag%20Gallery%2001%20by%20CALi&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FNBCG's%2520Tag%2520Gallery%252001%2520by%2520CALi%2520(PD).z64",
     "gameId": "n64-pd-nbcgs-tag-gallery-01-by-cali",
     "platform": "N64",
     "retroClient": true,
@@ -17811,7 +17811,7 @@ window.appData = [
       "ja": "NDDT Monitor v1.0.0 は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FNDDT%2520Monitor%2520v1.0.0%2520(PD).z64&name=NDDT%20Monitor%20v1.0.0&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FNDDT%2520Monitor%2520v1.0.0%2520(PD).z64",
     "gameId": "n64-pd-nddt-monitor-v1-0-0",
     "platform": "N64",
     "retroClient": true,
@@ -17834,7 +17834,7 @@ window.appData = [
       "ja": "Nebs N Debs 2 15 2017 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnebs-n-debs-2-15-2017.nes&name=Nebs%20N%20Debs%202%2015%202017&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnebs-n-debs-2-15-2017.nes",
     "gameId": "nes-nebs-n-debs-2-15-2017",
     "platform": "NES",
     "retroClient": true,
@@ -17857,7 +17857,7 @@ window.appData = [
       "ja": "Neo Racer (Quang2000) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNeo-Racer%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc&name=Neo%20Racer%20(Quang2000)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNeo-Racer%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-neo-racer-quang2000",
     "platform": "GBC",
     "retroClient": true,
@@ -17928,7 +17928,7 @@ window.appData = [
       "ja": "Nervous は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNervous%2520(PD)%2520%255BC%255D.gbc&name=Nervous&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNervous%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-nervous",
     "platform": "GBC",
     "retroClient": true,
@@ -17951,7 +17951,7 @@ window.appData = [
       "ja": "Nes Duck Hunt は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNES%2520Duck%2520Hunt%2520(PD)%2520%255BC%255D.gbc&name=Nes%20Duck%20Hunt&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNES%2520Duck%2520Hunt%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-nes-duck-hunt",
     "platform": "GBC",
     "retroClient": true,
@@ -17974,7 +17974,7 @@ window.appData = [
       "ja": "Nes Hogan'S Alley は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNES%2520Hogan's%2520Alley%2520(PD)%2520%255BC%255D.gbc&name=Nes%20Hogan'S%20Alley&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNES%2520Hogan's%2520Alley%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-nes-hogan-s-alley",
     "platform": "GBC",
     "retroClient": true,
@@ -17997,7 +17997,7 @@ window.appData = [
       "ja": "Nes Popeye は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNES%2520Popeye%2520(PD)%2520%255BC%255D.gbc&name=Nes%20Popeye&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNES%2520Popeye%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-nes-popeye",
     "platform": "GBC",
     "retroClient": true,
@@ -18020,7 +18020,7 @@ window.appData = [
       "ja": "Nes Tennis は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNES%2520Tennis%2520(PD)%2520%255BC%255D.gbc&name=Nes%20Tennis&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNES%2520Tennis%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-nes-tennis",
     "platform": "GBC",
     "retroClient": true,
@@ -18043,7 +18043,7 @@ window.appData = [
       "ja": "Nes Urban Champion は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNES%2520Urban%2520Champion%2520(PD)%2520%255BC%255D.gbc&name=Nes%20Urban%20Champion&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNES%2520Urban%2520Champion%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-nes-urban-champion",
     "platform": "GBC",
     "retroClient": true,
@@ -18066,7 +18066,7 @@ window.appData = [
       "ja": "Nes Wild Gunman は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNES%2520Wild%2520Gunman%2520(PD)%2520%255BC%255D.gbc&name=Nes%20Wild%20Gunman&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNES%2520Wild%2520Gunman%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-nes-wild-gunman",
     "platform": "GBC",
     "retroClient": true,
@@ -18089,7 +18089,7 @@ window.appData = [
       "ja": "Nes15 Ntsc は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnes15-NTSC.nes&name=Nes15%20Ntsc&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnes15-NTSC.nes",
     "gameId": "nes-nes15-ntsc",
     "platform": "NES",
     "retroClient": true,
@@ -18112,7 +18112,7 @@ window.appData = [
       "ja": "Nesertbus は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnesertbus.nes&name=Nesertbus&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnesertbus.nes",
     "gameId": "nes-nesertbus",
     "platform": "NES",
     "retroClient": true,
@@ -18135,7 +18135,7 @@ window.appData = [
       "ja": "Nesnake は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FNeSnake.nes&name=Nesnake&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FNeSnake.nes",
     "gameId": "nes-nesnake",
     "platform": "NES",
     "retroClient": true,
@@ -18158,7 +18158,7 @@ window.appData = [
       "ja": "Net Yaroze 2014 は PlayStation のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fny2014%2Fny2014.zip&name=Net%20Yaroze%202014&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fny2014%2Fny2014.zip",
     "gameId": "psx-ia-net-yaroze-2014",
     "platform": "PSX",
     "retroClient": true,
@@ -18181,7 +18181,7 @@ window.appData = [
       "ja": "Net Yaroze 2019 は PlayStation のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fny2019_202203%2Fnet_yaroze_2019.zip&name=Net%20Yaroze%202019&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fny2019_202203%2Fnet_yaroze_2019.zip",
     "gameId": "psx-ia-net-yaroze-2019",
     "platform": "PSX",
     "retroClient": true,
@@ -18204,7 +18204,7 @@ window.appData = [
       "ja": "Net Yaroze Collection は PlayStation のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnet-yaroze-collection-sled-01340-paradox%2FNet_Yaroze_Collection_SLED_01340_Paradox.zip&name=Net%20Yaroze%20Collection&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnet-yaroze-collection-sled-01340-paradox%2FNet_Yaroze_Collection_SLED_01340_Paradox.zip",
     "gameId": "psx-ia-net-yaroze-collection",
     "platform": "PSX",
     "retroClient": true,
@@ -18227,7 +18227,7 @@ window.appData = [
       "ja": "Net Yaroze Game Jam 01 (NTSC) は PlayStation のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FNet_Yaroze_GameJam01NTSC%2FJAMNTSC.zip&name=Net%20Yaroze%20Game%20Jam%2001%20(NTSC)&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FNet_Yaroze_GameJam01NTSC%2FJAMNTSC.zip",
     "gameId": "psx-ia-net-yaroze-game-jam-01-ntsc",
     "platform": "PSX",
     "retroClient": true,
@@ -18250,7 +18250,7 @@ window.appData = [
       "ja": "Net Yaroze Game Jam 01 (PAL) は PlayStation のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FNet_Yaroze_GameJam01PAL%2FJAMPAL.zip&name=Net%20Yaroze%20Game%20Jam%2001%20(PAL)&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FNet_Yaroze_GameJam01PAL%2FJAMPAL.zip",
     "gameId": "psx-ia-net-yaroze-game-jam-01-pal",
     "platform": "PSX",
     "retroClient": true,
@@ -18273,7 +18273,7 @@ window.appData = [
       "ja": "Net Yaroze Game Jam 02 は PlayStation のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FNet_Yaroze_GameJam02%2FNYGAMEJAM2.zip&name=Net%20Yaroze%20Game%20Jam%2002&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FNet_Yaroze_GameJam02%2FNYGAMEJAM2.zip",
     "gameId": "psx-ia-net-yaroze-game-jam-02",
     "platform": "PSX",
     "retroClient": true,
@@ -18344,7 +18344,7 @@ window.appData = [
       "ja": "Newbie Intro は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnewbieintro%2Fnewbiso.zip&name=Newbie%20Intro&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnewbieintro%2Fnewbiso.zip",
     "gameId": "psx-ia-newbie-intro",
     "platform": "PSX",
     "retroClient": true,
@@ -18367,7 +18367,7 @@ window.appData = [
       "ja": "Newbrony は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnewbrony.nes&name=Newbrony&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnewbrony.nes",
     "gameId": "nes-newbrony",
     "platform": "NES",
     "retroClient": true,
@@ -18390,7 +18390,7 @@ window.appData = [
       "ja": "NexTro は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FNexTro%2Fnextro.zip&name=NexTro&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FNexTro%2Fnextro.zip",
     "gameId": "psx-ia-nextro",
     "platform": "PSX",
     "retroClient": true,
@@ -18413,7 +18413,7 @@ window.appData = [
       "ja": "Nibbler は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNibbler%2520(PD)%2520%255BC%255D.gbc&name=Nibbler&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNibbler%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-nibbler",
     "platform": "GBC",
     "retroClient": true,
@@ -18436,7 +18436,7 @@ window.appData = [
       "ja": "Nibbles は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FNibbles.nes&name=Nibbles&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FNibbles.nes",
     "gameId": "nes-nibbles",
     "platform": "NES",
     "retroClient": true,
@@ -18459,7 +18459,7 @@ window.appData = [
       "ja": "Night Driving Atari 2600 は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNight%2520Driving%2520-%2520Atari%25202600%2520(PD).gb&name=Night%20Driving%20Atari%202600&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNight%2520Driving%2520-%2520Atari%25202600%2520(PD).gb",
     "gameId": "gb-night-driving-atari-2600",
     "platform": "GB",
     "retroClient": true,
@@ -18498,7 +18498,7 @@ window.appData = [
       "ja": "Nightmode は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNightmode%2520(PD)%2520%255BC%255D.gbc&name=Nightmode&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNightmode%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-nightmode",
     "platform": "GBC",
     "retroClient": true,
@@ -18521,7 +18521,7 @@ window.appData = [
       "ja": "Ninjamuncher は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fninjamuncher.nes&name=Ninjamuncher&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fninjamuncher.nes",
     "gameId": "nes-ninjamuncher",
     "platform": "NES",
     "retroClient": true,
@@ -18544,7 +18544,7 @@ window.appData = [
       "ja": "Ninjaslapper は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FNinjaSlapper.nes&name=Ninjaslapper&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FNinjaSlapper.nes",
     "gameId": "nes-ninjaslapper",
     "platform": "NES",
     "retroClient": true,
@@ -18567,7 +18567,7 @@ window.appData = [
       "ja": "Ninsslider は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNiNSslider%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Ninsslider&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNiNSslider%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-ninsslider",
     "platform": "GBC",
     "retroClient": true,
@@ -18590,7 +18590,7 @@ window.appData = [
       "ja": "Nintencat The Parody は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FNintencat%2520-%2520The%2520Parody.nes&name=Nintencat%20The%20Parody&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FNintencat%2520-%2520The%2520Parody.nes",
     "gameId": "nes-nintencat-the-parody",
     "platform": "NES",
     "retroClient": true,
@@ -18613,7 +18613,7 @@ window.appData = [
       "ja": "Nintencattheparody は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnintencattheparody.nes&name=Nintencattheparody&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnintencattheparody.nes",
     "gameId": "nes-nintencattheparody",
     "platform": "NES",
     "retroClient": true,
@@ -18636,7 +18636,7 @@ window.appData = [
       "ja": "Nintendo Family by CALi は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FNintendo%2520Family%2520by%2520CALi%2520(PD).z64&name=Nintendo%20Family%20by%20CALi&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FNintendo%2520Family%2520by%2520CALi%2520(PD).z64",
     "gameId": "n64-pd-nintendo-family-by-cali",
     "platform": "N64",
     "retroClient": true,
@@ -18659,7 +18659,7 @@ window.appData = [
       "ja": "Nintro64 は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FNintro64.v64&name=Nintro64&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FNintro64.v64",
     "gameId": "n64-nintro64",
     "platform": "N64",
     "retroClient": true,
@@ -18682,7 +18682,7 @@ window.appData = [
       "ja": "Nn2 Ntsc は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnn2_ntsc.nes&name=Nn2%20Ntsc&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnn2_ntsc.nes",
     "gameId": "nes-nn2-ntsc",
     "platform": "NES",
     "retroClient": true,
@@ -18705,7 +18705,7 @@ window.appData = [
       "ja": "No Points は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FNo%2520Points.nes&name=No%20Points&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FNo%2520Points.nes",
     "gameId": "nes-no-points",
     "platform": "NES",
     "retroClient": true,
@@ -18728,7 +18728,7 @@ window.appData = [
       "ja": "Noah'S Arkaid は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNoah's%2520Arkaid%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Noah'S%20Arkaid&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNoah's%2520Arkaid%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-noah-s-arkaid",
     "platform": "GBC",
     "retroClient": true,
@@ -18767,7 +18767,7 @@ window.appData = [
       "ja": "Nodrop は GBA のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fnodrop.gba&name=Nodrop&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fnodrop.gba",
     "gameId": "gba-nodrop",
     "platform": "GBA",
     "retroClient": true,
@@ -18790,7 +18790,7 @@ window.appData = [
       "ja": "Nodrop V1.0 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNoDrop%2520V1.0%2520(PD)%2520%255BC%255D.gbc&name=Nodrop%20V1.0&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNoDrop%2520V1.0%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-nodrop-v1-0",
     "platform": "GBC",
     "retroClient": true,
@@ -18813,7 +18813,7 @@ window.appData = [
       "ja": "Nok 01 は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FNok_01.gba&name=Nok%2001&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FNok_01.gba",
     "gameId": "gba-nok-01",
     "platform": "GBA",
     "retroClient": true,
@@ -18836,7 +18836,7 @@ window.appData = [
       "ja": "Nomm は Nintendo 64 のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FNomM.v64&name=Nomm&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FNomM.v64",
     "gameId": "n64-nomm",
     "platform": "N64",
     "retroClient": true,
@@ -18859,7 +18859,7 @@ window.appData = [
       "ja": "Nomolos は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnomolos.nes&name=Nomolos&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnomolos.nes",
     "gameId": "nes-nomolos",
     "platform": "NES",
     "retroClient": true,
@@ -18882,7 +18882,7 @@ window.appData = [
       "ja": "Nopoints は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnopoints.nes&name=Nopoints&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnopoints.nes",
     "gameId": "nes-nopoints",
     "platform": "NES",
     "retroClient": true,
@@ -18953,7 +18953,7 @@ window.appData = [
       "ja": "Nova The Squirrel は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FNova%2520the%2520Squirrel.nes&name=Nova%20The%20Squirrel&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FNova%2520the%2520Squirrel.nes",
     "gameId": "nes-nova-the-squirrel",
     "platform": "NES",
     "retroClient": true,
@@ -18976,7 +18976,7 @@ window.appData = [
       "ja": "Novathesquirrel は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnovathesquirrel.nes&name=Novathesquirrel&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnovathesquirrel.nes",
     "gameId": "nes-novathesquirrel",
     "platform": "NES",
     "retroClient": true,
@@ -18999,7 +18999,7 @@ window.appData = [
       "ja": "Npm Neo1 は Neo Geo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=fbneo&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2Fnpm-neo1.ngp&name=Npm%20Neo1&platform=NEO&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=neocd&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2Fnpm-neo1.ngp",
     "gameId": "neo-npm-neo1",
     "platform": "NEO",
     "retroClient": true,
@@ -19022,7 +19022,7 @@ window.appData = [
       "ja": "Nu3 は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fnu3.z64&name=Nu3&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fnu3.z64",
     "gameId": "n64-nu3",
     "platform": "N64",
     "retroClient": true,
@@ -19045,7 +19045,7 @@ window.appData = [
       "ja": "Number Muncher は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnumber_muncher.nes&name=Number%20Muncher&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fnumber_muncher.nes",
     "gameId": "nes-number-muncher",
     "platform": "NES",
     "retroClient": true,
@@ -19068,7 +19068,7 @@ window.appData = [
       "ja": "Ny2011 は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fny2011.nes&name=Ny2011&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fny2011.nes",
     "gameId": "nes-ny2011",
     "platform": "NES",
     "retroClient": true,
@@ -19091,7 +19091,7 @@ window.appData = [
       "ja": "Nyan Cat PSX は PlayStation のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnyan_cat_PSX%2Fnyan_cat_PSX.zip&name=Nyan%20Cat%20PSX&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnyan_cat_PSX%2Fnyan_cat_PSX.zip",
     "gameId": "psx-ia-nyan-cat-psx",
     "platform": "PSX",
     "retroClient": true,
@@ -19114,7 +19114,7 @@ window.appData = [
       "ja": "Nyorai は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnyorai%2Fnyorai.zip&name=Nyorai&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnyorai%2Fnyorai.zip",
     "gameId": "psx-ia-nyorai",
     "platform": "PSX",
     "retroClient": true,
@@ -19153,7 +19153,7 @@ window.appData = [
       "ja": "Obs Y2Kd は Nintendo 64 のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fobs-y2kd.v64&name=Obs%20Y2Kd&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fobs-y2kd.v64",
     "gameId": "n64-obs-y2kd",
     "platform": "N64",
     "retroClient": true,
@@ -19176,7 +19176,7 @@ window.appData = [
       "ja": "Obsession'S Sokoban (V1.1) は Game Boy のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FObsession's%2520SokoBan%2520(V1.1)%2520(PD).gb&name=Obsession'S%20Sokoban%20(V1.1)&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FObsession's%2520SokoBan%2520(V1.1)%2520(PD).gb",
     "gameId": "gb-obsession-s-sokoban-v1-1",
     "platform": "GB",
     "retroClient": true,
@@ -19199,7 +19199,7 @@ window.appData = [
       "ja": "Obstacle Trek は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FObstacle%2520Trek.nes&name=Obstacle%20Trek&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FObstacle%2520Trek.nes",
     "gameId": "nes-obstacle-trek",
     "platform": "NES",
     "retroClient": true,
@@ -19222,7 +19222,7 @@ window.appData = [
       "ja": "Obstacletrek は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fobstacletrek.nes&name=Obstacletrek&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fobstacletrek.nes",
     "gameId": "nes-obstacletrek",
     "platform": "NES",
     "retroClient": true,
@@ -19245,7 +19245,7 @@ window.appData = [
       "ja": "Odeiocarros は Sega Genesis のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fodeiocarros.smd&name=Odeiocarros&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fodeiocarros.smd",
     "gameId": "gen-odeiocarros",
     "platform": "GEN",
     "retroClient": true,
@@ -19268,7 +19268,7 @@ window.appData = [
       "ja": "Oerjan Intro by Oerjan (POM '99) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FOerjan%2520Intro%2520by%2520Oerjan%2520(POM%2520'99)%2520(PD).z64&name=Oerjan%20Intro%20by%20Oerjan%20(POM%20'99)&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FOerjan%2520Intro%2520by%2520Oerjan%2520(POM%2520'99)%2520(PD).z64",
     "gameId": "n64-pd-oerjan-intro-by-oerjan-pom-99",
     "platform": "N64",
     "retroClient": true,
@@ -19291,7 +19291,7 @@ window.appData = [
       "ja": "Officehorror は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fofficehorror.z64&name=Officehorror&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fofficehorror.z64",
     "gameId": "n64-officehorror",
     "platform": "N64",
     "retroClient": true,
@@ -19314,7 +19314,7 @@ window.appData = [
       "ja": "Ohmummy は Sega Genesis のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fohmummy.smd&name=Ohmummy&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fohmummy.smd",
     "gameId": "gen-ohmummy",
     "platform": "GEN",
     "retroClient": true,
@@ -19337,7 +19337,7 @@ window.appData = [
       "ja": "Oldtowers は Sega Genesis のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Foldtowers.smd&name=Oldtowers&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Foldtowers.smd",
     "gameId": "gen-oldtowers",
     "platform": "GEN",
     "retroClient": true,
@@ -19360,7 +19360,7 @@ window.appData = [
       "ja": "Oldtowers 1 1 は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FoldTowers_1_1.nes&name=Oldtowers%201%201&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FoldTowers_1_1.nes",
     "gameId": "nes-oldtowers-1-1",
     "platform": "NES",
     "retroClient": true,
@@ -19432,7 +19432,7 @@ window.appData = [
       "ja": "One on One (Net Yaroze PSX) は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fgames-by-OLEONE%2FOne%2520on%2520One%2520by%2520OLEONE.zip&name=One%20on%20One%20(Net%20Yaroze%20PSX)&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fgames-by-OLEONE%2FOne%2520on%2520One%2520by%2520OLEONE.zip",
     "gameId": "psx-ia-one-on-one-net-yaroze-psx",
     "platform": "PSX",
     "retroClient": true,
@@ -19455,7 +19455,7 @@ window.appData = [
       "ja": "Ooga は Sega Genesis のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fooga.smd&name=Ooga&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fooga.smd",
     "gameId": "gen-ooga",
     "platform": "GEN",
     "retroClient": true,
@@ -19494,7 +19494,7 @@ window.appData = [
       "ja": "Open Source Pokemon Game, The Demo Release V0.1 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FOpen%2520Source%2520Pokemon%2520Game%252C%2520The%2520Demo%2520Release%2520V0.1%2520(PD)%2520%255BC%255D.gbc&name=Open%20Source%20Pokemon%20Game%2C%20The%20Demo%20Release%20V0.1&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FOpen%2520Source%2520Pokemon%2520Game%252C%2520The%2520Demo%2520Release%2520V0.1%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-open-source-pokemon-game-the-demo-release-v0-1",
     "platform": "GBC",
     "retroClient": true,
@@ -19533,7 +19533,7 @@ window.appData = [
       "ja": "Open95Keygen PSX は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：10 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fopen95keygen-psx_1.0_jp%2Fopen95keygen-psx_1.0_us.zip&name=Open95Keygen%20PSX&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fopen95keygen-psx_1.0_jp%2Fopen95keygen-psx_1.0_us.zip",
     "gameId": "psx-ia-open95keygen-psx",
     "platform": "PSX",
     "retroClient": true,
@@ -19588,7 +19588,7 @@ window.appData = [
       "ja": "Orgonakkumulator は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fhj-o-iso%2Fhj-o-iso.zip&name=Orgonakkumulator&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fhj-o-iso%2Fhj-o-iso.zip",
     "gameId": "psx-ia-orgonakkumulator",
     "platform": "PSX",
     "retroClient": true,
@@ -19611,7 +19611,7 @@ window.appData = [
       "ja": "Owlia は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fowlia.nes&name=Owlia&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fowlia.nes",
     "gameId": "nes-owlia",
     "platform": "NES",
     "retroClient": true,
@@ -19634,7 +19634,7 @@ window.appData = [
       "ja": "Oyoyo は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FOyoyo%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Oyoyo&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FOyoyo%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-oyoyo",
     "platform": "GBC",
     "retroClient": true,
@@ -19657,7 +19657,7 @@ window.appData = [
       "ja": "Pac Man は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPac-Man%2520(PD)%2520%255BC%255D.gbc&name=Pac%20Man&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPac-Man%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-pac-man",
     "platform": "GBC",
     "retroClient": true,
@@ -19696,7 +19696,7 @@ window.appData = [
       "ja": "Pacman は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPacman%2520by%2520Jeff%2520Frohwein%2520(PD)%2520%255BC%255D.gbc&name=Pacman&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPacman%2520by%2520Jeff%2520Frohwein%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-pacman-866",
     "platform": "GBC",
     "retroClient": true,
@@ -19719,7 +19719,7 @@ window.appData = [
       "ja": "Pacman は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPacman%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Pacman&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPacman%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-pacman",
     "platform": "GBC",
     "retroClient": true,
@@ -19742,7 +19742,7 @@ window.appData = [
       "ja": "Pacman は Neo Geo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=fbneo&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2Fpacman.ngp&name=Pacman&platform=NEO&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=neocd&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2Fpacman.ngp",
     "gameId": "neo-pacman",
     "platform": "NEO",
     "retroClient": true,
@@ -19765,7 +19765,7 @@ window.appData = [
       "ja": "Pacman は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FPACMAN.SMC&name=Pacman&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FPACMAN.SMC",
     "gameId": "snes-pacman",
     "platform": "SNES",
     "retroClient": true,
@@ -19788,7 +19788,7 @@ window.appData = [
       "ja": "Paddle Mission は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPaddle%2520Mission%2520(PD).gb&name=Paddle%20Mission&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPaddle%2520Mission%2520(PD).gb",
     "gameId": "gb-paddle-mission",
     "platform": "GB",
     "retroClient": true,
@@ -19811,7 +19811,7 @@ window.appData = [
       "ja": "Paddleboth は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPADDLEBOTH.NES&name=Paddleboth&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPADDLEBOTH.NES",
     "gameId": "nes-paddleboth",
     "platform": "NES",
     "retroClient": true,
@@ -19834,7 +19834,7 @@ window.appData = [
       "ja": "Paddleneat は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fpaddleneat.nes&name=Paddleneat&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fpaddleneat.nes",
     "gameId": "nes-paddleneat",
     "platform": "NES",
     "retroClient": true,
@@ -19889,7 +19889,7 @@ window.appData = [
       "ja": "Pakman は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPakman%2520by%2520Robsoft%2520(PD)%2520%255BC%255D.gbc&name=Pakman&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPakman%2520by%2520Robsoft%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-pakman",
     "platform": "GBC",
     "retroClient": true,
@@ -19912,7 +19912,7 @@ window.appData = [
       "ja": "Pakus は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPakus%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Pakus&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPakus%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-pakus",
     "platform": "GBC",
     "retroClient": true,
@@ -19935,7 +19935,7 @@ window.appData = [
       "ja": "Pamela は Nintendo 64 のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FPAMELA.V64&name=Pamela&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FPAMELA.V64",
     "gameId": "n64-pamela",
     "platform": "N64",
     "retroClient": true,
@@ -19958,7 +19958,7 @@ window.appData = [
       "ja": "Papicommandoremix は Sega Genesis のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fpapicommandoremix.smd&name=Papicommandoremix&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fpapicommandoremix.smd",
     "gameId": "gen-papicommandoremix",
     "platform": "GEN",
     "retroClient": true,
@@ -19981,7 +19981,7 @@ window.appData = [
       "ja": "Papicommandotennis は Sega Genesis のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fpapicommandotennis.smd&name=Papicommandotennis&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fpapicommandotennis.smd",
     "gameId": "gen-papicommandotennis",
     "platform": "GEN",
     "retroClient": true,
@@ -20004,7 +20004,7 @@ window.appData = [
       "ja": "Paradox Intro Collection 1 は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpdx-coll%2Fpdx-coll.zip&name=Paradox%20Intro%20Collection%201&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpdx-coll%2Fpdx-coll.zip",
     "gameId": "psx-ia-paradox-intro-collection-1",
     "platform": "PSX",
     "retroClient": true,
@@ -20027,7 +20027,7 @@ window.appData = [
       "ja": "Parallax は PC Engine のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_pce&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FT16%2Fparallax.pce&name=Parallax&platform=T16&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_pce_fast&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FT16%2Fparallax.pce",
     "gameId": "t16-parallax",
     "platform": "T16",
     "retroClient": true,
@@ -20050,7 +20050,7 @@ window.appData = [
       "ja": "Park Paradise Vol 1 Rock Paper Scissors は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FPark%2520Paradise%2520Vol%25201%2520-%2520Rock%2520Paper%2520Scissors.gba&name=Park%20Paradise%20Vol%201%20Rock%20Paper%20Scissors&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FPark%2520Paradise%2520Vol%25201%2520-%2520Rock%2520Paper%2520Scissors.gba",
     "gameId": "gba-park-paradise-vol-1-rock-paper-scissors",
     "platform": "GBA",
     "retroClient": true,
@@ -20089,7 +20089,7 @@ window.appData = [
       "ja": "Pause は Nintendo 64 のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FPAUSE.V64&name=Pause&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FPAUSE.V64",
     "gameId": "n64-pause",
     "platform": "N64",
     "retroClient": true,
@@ -20112,7 +20112,7 @@ window.appData = [
       "ja": "Pawlov は PlayStation のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpawlov%2Fpawlov.zip&name=Pawlov&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpawlov%2Fpawlov.zip",
     "gameId": "psx-ia-pawlov",
     "platform": "PSX",
     "retroClient": true,
@@ -20135,7 +20135,7 @@ window.appData = [
       "ja": "Pazeek は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPaZeek%2520By%2520SkyRank%2520Games%2520(PD)%2520%255BC%255D.gbc&name=Pazeek&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPaZeek%2520By%2520SkyRank%2520Games%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-pazeek",
     "platform": "GBC",
     "retroClient": true,
@@ -20175,7 +20175,7 @@ window.appData = [
       "ja": "Pd Alien は Nintendo 64 のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FPD-ALIEN.V64&name=Pd%20Alien&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FPD-ALIEN.V64",
     "gameId": "n64-pd-alien",
     "platform": "N64",
     "retroClient": true,
@@ -20198,7 +20198,7 @@ window.appData = [
       "ja": "Pd Hs は Nintendo 64 のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FPD-HS.v64&name=Pd%20Hs&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FPD-HS.v64",
     "gameId": "n64-pd-hs",
     "platform": "N64",
     "retroClient": true,
@@ -20221,7 +20221,7 @@ window.appData = [
       "ja": "Pegs は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fpegs.nes&name=Pegs&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fpegs.nes",
     "gameId": "nes-pegs",
     "platform": "NES",
     "retroClient": true,
@@ -20244,7 +20244,7 @@ window.appData = [
       "ja": "Perplex Deluxe (Y2Kode) は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPerplex%2520Deluxe%2520(Y2kode)%2520(PD)%2520%255BC%255D.gbc&name=Perplex%20Deluxe%20(Y2Kode)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPerplex%2520Deluxe%2520(Y2kode)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-perplex-deluxe-y2kode",
     "platform": "GBC",
     "retroClient": true,
@@ -20267,7 +20267,7 @@ window.appData = [
       "ja": "Phoenix [Jim Bagley] は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPhoenix%2520%255BJim%2520Bagley%255D%2520(PD)%2520%255BC%255D.gbc&name=Phoenix%20%5BJim%20Bagley%5D&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPhoenix%2520%255BJim%2520Bagley%255D%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-phoenix-jim-bagley",
     "platform": "GBC",
     "retroClient": true,
@@ -20290,7 +20290,7 @@ window.appData = [
       "ja": "Pickpocket (Party Version) は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPickpocket%2520by%2520iNKA%2520and%2520Psychad%2520(Party%2520Version)%2520(PD)%2520%255BC%255D.gbc&name=Pickpocket%20(Party%20Version)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPickpocket%2520by%2520iNKA%2520and%2520Psychad%2520(Party%2520Version)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-pickpocket-party-version",
     "platform": "GBC",
     "retroClient": true,
@@ -20313,7 +20313,7 @@ window.appData = [
       "ja": "Pie Crust V1.0 (Quang2000) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPie%2520Crust%2520V1.0%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc&name=Pie%20Crust%20V1.0%20(Quang2000)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPie%2520Crust%2520V1.0%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-pie-crust-v1-0-quang2000",
     "platform": "GBC",
     "retroClient": true,
@@ -20336,7 +20336,7 @@ window.appData = [
       "ja": "Pika Killa (Quang2000) は Game Boy のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPika%2520Killa%2520(Quang2000)%2520(PD).gb&name=Pika%20Killa%20(Quang2000)&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPika%2520Killa%2520(Quang2000)%2520(PD).gb",
     "gameId": "gb-pika-killa-quang2000",
     "platform": "GB",
     "retroClient": true,
@@ -20359,7 +20359,7 @@ window.appData = [
       "ja": "Pinballoid は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpinballoid-b19-oct-2015%2Fpinballoid-b19-oct-2015.zip&name=Pinballoid&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpinballoid-b19-oct-2015%2Fpinballoid-b19-oct-2015.zip",
     "gameId": "psx-ia-pinballoid",
     "platform": "PSX",
     "retroClient": true,
@@ -20382,7 +20382,7 @@ window.appData = [
       "ja": "Pingouinbleu は Sega Genesis のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fpingouinbleu.smd&name=Pingouinbleu&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fpingouinbleu.smd",
     "gameId": "gen-pingouinbleu",
     "platform": "GEN",
     "retroClient": true,
@@ -20405,7 +20405,7 @@ window.appData = [
       "ja": "Pingouinrose は Sega Genesis のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fpingouinrose.smd&name=Pingouinrose&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fpingouinrose.smd",
     "gameId": "gen-pingouinrose",
     "platform": "GEN",
     "retroClient": true,
@@ -20428,7 +20428,7 @@ window.appData = [
       "ja": "Pip's Pong by Mr. Pips は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPip's%2520Pong%2520by%2520Mr.%2520Pips%2520(PD).z64&name=Pip's%20Pong%20by%20Mr.%20Pips&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPip's%2520Pong%2520by%2520Mr.%2520Pips%2520(PD).z64",
     "gameId": "n64-pd-pips-pong-by-mr-pips",
     "platform": "N64",
     "retroClient": true,
@@ -20451,7 +20451,7 @@ window.appData = [
       "ja": "Pitfall! は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPitfall!.nes&name=Pitfall!&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPitfall!.nes",
     "gameId": "nes-pitfall",
     "platform": "NES",
     "retroClient": true,
@@ -20556,7 +20556,7 @@ window.appData = [
       "ja": "Planet Console Intro は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPlanet%2520Console%2520Intro%2520(PD).z64&name=Planet%20Console%20Intro&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPlanet%2520Console%2520Intro%2520(PD).z64",
     "gameId": "n64-pd-planet-console-intro",
     "platform": "N64",
     "retroClient": true,
@@ -20579,7 +20579,7 @@ window.appData = [
       "ja": "Planet X は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPlanet%2520X%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Planet%20X&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPlanet%2520X%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-planet-x",
     "platform": "GBC",
     "retroClient": true,
@@ -20602,7 +20602,7 @@ window.appData = [
       "ja": "Plasma は GBA のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fplasma.gba&name=Plasma&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fplasma.gba",
     "gameId": "gba-plasma",
     "platform": "GBA",
     "retroClient": true,
@@ -20625,7 +20625,7 @@ window.appData = [
       "ja": "Plasma Demo は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：10 分。認知スコア：83/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPlasma%2520Demo%2520(PD).z64&name=Plasma%20Demo&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPlasma%2520Demo%2520(PD).z64",
     "gameId": "n64-pd-plasma-demo",
     "platform": "N64",
     "retroClient": true,
@@ -20648,7 +20648,7 @@ window.appData = [
       "ja": "Plataforma Ultimate は Sega Genesis のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fplataforma-ultimate.smd&name=Plataforma%20Ultimate&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fplataforma-ultimate.smd",
     "gameId": "gen-plataforma-ultimate",
     "platform": "GEN",
     "retroClient": true,
@@ -20671,7 +20671,7 @@ window.appData = [
       "ja": "PlayStation 1 3D Graphics Demo は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fps1-graphics-demo%2Fps1-graphics-demo.zip&name=PlayStation%201%203D%20Graphics%20Demo&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fps1-graphics-demo%2Fps1-graphics-demo.zip",
     "gameId": "psx-ia-playstation-1-3d-graphics-demo",
     "platform": "PSX",
     "retroClient": true,
@@ -20694,7 +20694,7 @@ window.appData = [
       "ja": "Plum Wars は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPlum%2520Wars%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Plum%20Wars&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPlum%2520Wars%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-plum-wars",
     "platform": "GBC",
     "retroClient": true,
@@ -20717,7 +20717,7 @@ window.appData = [
       "ja": "Plumpy は Game Boy のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPlumpy%2520(PD).gb&name=Plumpy&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPlumpy%2520(PD).gb",
     "gameId": "gb-plumpy",
     "platform": "GB",
     "retroClient": true,
@@ -20740,7 +20740,7 @@ window.appData = [
       "ja": "Pocket Enigma V1.3 (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPocket%2520Enigma%2520V1.3%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Pocket%20Enigma%20V1.3%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPocket%2520Enigma%2520V1.3%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-pocket-enigma-v1-3-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -20763,7 +20763,7 @@ window.appData = [
       "ja": "Pocket Panic は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPocket%2520Panic%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Pocket%20Panic&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPocket%2520Panic%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-pocket-panic",
     "platform": "GBC",
     "retroClient": true,
@@ -20786,7 +20786,7 @@ window.appData = [
       "ja": "PocketStation Transfer Tool は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：10 分。認知スコア：78/100。"
     },
     "category": "utilities",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsloader%2Fpsloader.zip&name=PocketStation%20Transfer%20Tool&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsloader%2Fpsloader.zip",
     "gameId": "psx-ia-pocketstation-transfer-tool",
     "platform": "PSX",
     "retroClient": true,
@@ -20809,7 +20809,7 @@ window.appData = [
       "ja": "Pogocats は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPogoCats.nes&name=Pogocats&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPogoCats.nes",
     "gameId": "nes-pogocats",
     "platform": "NES",
     "retroClient": true,
@@ -20832,7 +20832,7 @@ window.appData = [
       "ja": "Poke Da Mon は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPoke%2520Da%2520Mon%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Poke%20Da%20Mon&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPoke%2520Da%2520Mon%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-poke-da-mon",
     "platform": "GBC",
     "retroClient": true,
@@ -20855,7 +20855,7 @@ window.appData = [
       "ja": "Poke Mission '97 (Beta) は Game Boy のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPoke%2520Mission%2520'97%2520(Beta)%2520(PD).gb&name=Poke%20Mission%20'97%20(Beta)&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPoke%2520Mission%2520'97%2520(Beta)%2520(PD).gb",
     "gameId": "gb-poke-mission-97-beta",
     "platform": "GB",
     "retroClient": true,
@@ -20878,7 +20878,7 @@ window.appData = [
       "ja": "Pokémon Crazy Hit 2 は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpokemon-crazy-hit-2%2FPokemon%2520Crazy%2520Hit%25202.zip&name=Pok%C3%A9mon%20Crazy%20Hit%202&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpokemon-crazy-hit-2%2FPokemon%2520Crazy%2520Hit%25202.zip",
     "gameId": "psx-ia-pok-mon-crazy-hit-2",
     "platform": "PSX",
     "retroClient": true,
@@ -20901,7 +20901,7 @@ window.appData = [
       "ja": "Pokemon Harrier は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPokemon%2520Harrier%2520(PD)%2520%255BC%255D.gbc&name=Pokemon%20Harrier&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPokemon%2520Harrier%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-pokemon-harrier",
     "platform": "GBC",
     "retroClient": true,
@@ -20924,7 +20924,7 @@ window.appData = [
       "ja": "Pong は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPong%2520(PD).gb&name=Pong&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPong%2520(PD).gb",
     "gameId": "gb-pong-885",
     "platform": "GB",
     "retroClient": true,
@@ -20947,7 +20947,7 @@ window.appData = [
       "ja": "Pong は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPong%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Pong&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPong%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-pong",
     "platform": "GBC",
     "retroClient": true,
@@ -20970,7 +20970,7 @@ window.appData = [
       "ja": "Pong は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FPONG.V64&name=Pong&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FPONG.V64",
     "gameId": "n64-pong",
     "platform": "N64",
     "retroClient": true,
@@ -20993,7 +20993,7 @@ window.appData = [
       "ja": "Pong は Super Nintendo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FPONG.SMC&name=Pong&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FPONG.SMC",
     "gameId": "snes-pong",
     "platform": "SNES",
     "retroClient": true,
@@ -21016,7 +21016,7 @@ window.appData = [
       "ja": "Pong & Head Bounce は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPong%2520%2526%2520Head%2520Bounce.nes&name=Pong%20%26%20Head%20Bounce&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPong%2520%2526%2520Head%2520Bounce.nes",
     "gameId": "nes-pong-head-bounce",
     "platform": "NES",
     "retroClient": true,
@@ -21039,7 +21039,7 @@ window.appData = [
       "ja": "Pong by Oman は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPong%2520by%2520Oman%2520(PD).z64&name=Pong%20by%20Oman&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPong%2520by%2520Oman%2520(PD).z64",
     "gameId": "n64-pd-pong-by-oman",
     "platform": "N64",
     "retroClient": true,
@@ -21062,7 +21062,7 @@ window.appData = [
       "ja": "Pong De Las Tmnt Ii V1.1.2 (Double Z) [Unl] は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPong%2520de%2520las%2520TMNT%2520II%2520v1.1.2%2520(Double%2520Z)%2520%255BUnl%255D.nes&name=Pong%20De%20Las%20Tmnt%20Ii%20V1.1.2%20(Double%20Z)%20%5BUnl%5D&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPong%2520de%2520las%2520TMNT%2520II%2520v1.1.2%2520(Double%2520Z)%2520%255BUnl%255D.nes",
     "gameId": "nes-pong-de-las-tmnt-ii-v1-1-2-double-z-unl",
     "platform": "NES",
     "retroClient": true,
@@ -21085,7 +21085,7 @@ window.appData = [
       "ja": "Pong De Las Tmnt Iii V1.1 (Double Z) [Unl] は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPong%2520de%2520las%2520TMNT%2520III%2520v1.1%2520(Double%2520Z)%2520%255BUnl%255D.nes&name=Pong%20De%20Las%20Tmnt%20Iii%20V1.1%20(Double%20Z)%20%5BUnl%5D&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPong%2520de%2520las%2520TMNT%2520III%2520v1.1%2520(Double%2520Z)%2520%255BUnl%255D.nes",
     "gameId": "nes-pong-de-las-tmnt-iii-v1-1-double-z-unl",
     "platform": "NES",
     "retroClient": true,
@@ -21108,7 +21108,7 @@ window.appData = [
       "ja": "Pong De Las Tmnt V1.23.1 (Double Z) [Unl] は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPong%2520de%2520las%2520TMNT%2520v1.23.1%2520(Double%2520Z)%2520%255BUnl%255D.nes&name=Pong%20De%20Las%20Tmnt%20V1.23.1%20(Double%20Z)%20%5BUnl%5D&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPong%2520de%2520las%2520TMNT%2520v1.23.1%2520(Double%2520Z)%2520%255BUnl%255D.nes",
     "gameId": "nes-pong-de-las-tmnt-v1-23-1-double-z-unl",
     "platform": "NES",
     "retroClient": true,
@@ -21131,7 +21131,7 @@ window.appData = [
       "ja": "Pong V0.01 by Omsk は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPong%2520V0.01%2520by%2520Omsk%2520(PD).z64&name=Pong%20V0.01%20by%20Omsk&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPong%2520V0.01%2520by%2520Omsk%2520(PD).z64",
     "gameId": "n64-pd-pong-v0-01-by-omsk",
     "platform": "N64",
     "retroClient": true,
@@ -21154,7 +21154,7 @@ window.appData = [
       "ja": "Pong1K は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fpong1k.nes&name=Pong1K&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fpong1k.nes",
     "gameId": "nes-pong1k",
     "platform": "NES",
     "retroClient": true,
@@ -21177,7 +21177,7 @@ window.appData = [
       "ja": "Pong1K2P は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fpong1k2p.nes&name=Pong1K2P&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fpong1k2p.nes",
     "gameId": "nes-pong1k2p",
     "platform": "NES",
     "retroClient": true,
@@ -21200,7 +21200,7 @@ window.appData = [
       "ja": "Pong2Player21 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPONG2PLAYER21.NES&name=Pong2Player21&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPONG2PLAYER21.NES",
     "gameId": "nes-pong2player21",
     "platform": "NES",
     "retroClient": true,
@@ -21223,7 +21223,7 @@ window.appData = [
       "ja": "Pongram は Sega Genesis のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fpongram.smd&name=Pongram&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fpongram.smd",
     "gameId": "gen-pongram",
     "platform": "GEN",
     "retroClient": true,
@@ -21246,7 +21246,7 @@ window.appData = [
       "ja": "Pothead Pong は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPothead%2520Pong%2520(PD)%2520%255BC%255D.gbc&name=Pothead%20Pong&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPothead%2520Pong%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-pothead-pong",
     "platform": "GBC",
     "retroClient": true,
@@ -21285,7 +21285,7 @@ window.appData = [
       "ja": "Ppp3 は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FPPP3.V64&name=Ppp3&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FPPP3.V64",
     "gameId": "n64-ppp3",
     "platform": "N64",
     "retroClient": true,
@@ -21372,7 +21372,7 @@ window.appData = [
       "ja": "Pret a Porter は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpap_psx%2Fiso.zip&name=Pret%20a%20Porter&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpap_psx%2Fiso.zip",
     "gameId": "psx-ia-pret-a-porter",
     "platform": "PSX",
     "retroClient": true,
@@ -21395,7 +21395,7 @@ window.appData = [
       "ja": "Prez は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fprez.nes&name=Prez&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fprez.nes",
     "gameId": "nes-prez",
     "platform": "NES",
     "retroClient": true,
@@ -21466,7 +21466,7 @@ window.appData = [
       "ja": "Project F 19 Stealth は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FProject%2520F-19%2520Stealth%2520(PD)%2520%255BC%255D.gb&name=Project%20F%2019%20Stealth&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FProject%2520F-19%2520Stealth%2520(PD)%2520%255BC%255D.gb",
     "gameId": "gb-project-f-19-stealth",
     "platform": "GBC",
     "retroClient": true,
@@ -21489,7 +21489,7 @@ window.appData = [
       "ja": "Project Xstream は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FProject%2520XSTREAM%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Project%20Xstream&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FProject%2520XSTREAM%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-project-xstream",
     "platform": "GBC",
     "retroClient": true,
@@ -21512,7 +21512,7 @@ window.appData = [
       "ja": "Projectmd は Sega Genesis のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fprojectmd.smd&name=Projectmd&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fprojectmd.smd",
     "gameId": "gen-projectmd",
     "platform": "GEN",
     "retroClient": true,
@@ -21535,7 +21535,7 @@ window.appData = [
       "ja": "Proto Dere は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPROTO%2520DERE%2520.NES&name=Proto%20Dere&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPROTO%2520DERE%2520.NES",
     "gameId": "nes-proto-dere",
     "platform": "NES",
     "retroClient": true,
@@ -21558,7 +21558,7 @@ window.appData = [
       "ja": "Proxima は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FProxima%2520(PD)%2520%255BC%255D.gbc&name=Proxima&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FProxima%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-proxima",
     "platform": "GBC",
     "retroClient": true,
@@ -21581,7 +21581,7 @@ window.appData = [
       "ja": "PS1 Game INSTA DEATH は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fps-1-game-insta-death%2FInstaDeath-v2-fixed-kills-text.zip&name=PS1%20Game%20INSTA%20DEATH&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fps-1-game-insta-death%2FInstaDeath-v2-fixed-kills-text.zip",
     "gameId": "psx-ia-ps1-game-insta-death",
     "platform": "PSX",
     "retroClient": true,
@@ -21604,7 +21604,7 @@ window.appData = [
       "ja": "PS1CardLink は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：10 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fps-1-card-link%2FPS1CardLink.zip&name=PS1CardLink&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fps-1-card-link%2FPS1CardLink.zip",
     "gameId": "psx-ia-ps1cardlink",
     "platform": "PSX",
     "retroClient": true,
@@ -21627,7 +21627,7 @@ window.appData = [
       "ja": "PSone Miner は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：10 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsone-miner%2Fpsone-miner-main.zip&name=PSone%20Miner&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsone-miner%2Fpsone-miner-main.zip",
     "gameId": "psx-ia-psone-miner",
     "platform": "PSX",
     "retroClient": true,
@@ -21650,7 +21650,7 @@ window.appData = [
       "ja": "Psst は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPSST%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Psst&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPSST%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-psst",
     "platform": "GBC",
     "retroClient": true,
@@ -21673,7 +21673,7 @@ window.appData = [
       "ja": "PSX (PS1) BIOS Dumper は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：10 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fbios.-dumper.-2.6%2FBIOS.Dumper.2.6.zip&name=PSX%20(PS1)%20BIOS%20Dumper&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fbios.-dumper.-2.6%2FBIOS.Dumper.2.6.zip",
     "gameId": "psx-ia-psx-ps1-bios-dumper",
     "platform": "PSX",
     "retroClient": true,
@@ -21696,7 +21696,7 @@ window.appData = [
       "ja": "PSX CHIP-8 は PlayStation のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsx_chip8_v1%2Fpsx_chip8_v1.zip&name=PSX%20CHIP-8&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsx_chip8_v1%2Fpsx_chip8_v1.zip",
     "gameId": "psx-ia-psx-chip-8",
     "platform": "PSX",
     "retroClient": true,
@@ -21719,7 +21719,7 @@ window.appData = [
       "ja": "PSX Engine は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsx-engine-main%2Fpsx-engine-main.zip&name=PSX%20Engine&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsx-engine-main%2Fpsx-engine-main.zip",
     "gameId": "psx-ia-psx-engine",
     "platform": "PSX",
     "retroClient": true,
@@ -21742,7 +21742,7 @@ window.appData = [
       "ja": "PSX Hacker Kit は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：10 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsx-hacker-kit-beta-8-19in-1%2FPSX%2520Hacker%2520Kit%2520beta8%252019in1.zip&name=PSX%20Hacker%20Kit&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsx-hacker-kit-beta-8-19in-1%2FPSX%2520Hacker%2520Kit%2520beta8%252019in1.zip",
     "gameId": "psx-ia-psx-hacker-kit",
     "platform": "PSX",
     "retroClient": true,
@@ -21765,7 +21765,7 @@ window.appData = [
       "ja": "PSX Music Disk は PlayStation のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpmd_source%2Fpmd.zip&name=PSX%20Music%20Disk&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpmd_source%2Fpmd.zip",
     "gameId": "psx-ia-psx-music-disk",
     "platform": "PSX",
     "retroClient": true,
@@ -21788,7 +21788,7 @@ window.appData = [
       "ja": "PSX Net Yaroze Collection は PlayStation のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsx-net-yaroze-collection-83-games%2FPSX%2520-%2520Net%2520Yaroze%2520Collection%2520(83%2520Games).zip&name=PSX%20Net%20Yaroze%20Collection&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsx-net-yaroze-collection-83-games%2FPSX%2520-%2520Net%2520Yaroze%2520Collection%2520(83%2520Games).zip",
     "gameId": "psx-ia-psx-net-yaroze-collection",
     "platform": "PSX",
     "retroClient": true,
@@ -21811,7 +21811,7 @@ window.appData = [
       "ja": "PSX Snake は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsx-snake%2FPSX%2520Snake%2520Alpha%2520Release.zip&name=PSX%20Snake&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsx-snake%2FPSX%2520Snake%2520Alpha%2520Release.zip",
     "gameId": "psx-ia-psx-snake",
     "platform": "PSX",
     "retroClient": true,
@@ -21834,7 +21834,7 @@ window.appData = [
       "ja": "PSX-Boot CD は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：10 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fplaystation-boot-cd-play-psx-games-without-mod-chip-iso-f%2FPlaystation%2520Boot%2520Cd%2520(play%2520PSX%2520games%2520without%2520mod%2520chip)%2520ISO%2520%255Bf.zip&name=PSX-Boot%20CD&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fplaystation-boot-cd-play-psx-games-without-mod-chip-iso-f%2FPlaystation%2520Boot%2520Cd%2520(play%2520PSX%2520games%2520without%2520mod%2520chip)%2520ISO%2520%255Bf.zip",
     "gameId": "psx-ia-psx-boot-cd",
     "platform": "PSX",
     "retroClient": true,
@@ -21857,7 +21857,7 @@ window.appData = [
       "ja": "PSXFunkin は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsxfunkin.t-0.12%2FPSXFunkin.t0.12.zip&name=PSXFunkin&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsxfunkin.t-0.12%2FPSXFunkin.t0.12.zip",
     "gameId": "psx-ia-psxfunkin",
     "platform": "PSX",
     "retroClient": true,
@@ -21880,7 +21880,7 @@ window.appData = [
       "ja": "PSXTEST は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：10 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsxtest%2Fpsxtest.zip&name=PSXTEST&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsxtest%2Fpsxtest.zip",
     "gameId": "psx-ia-psxtest",
     "platform": "PSX",
     "retroClient": true,
@@ -21903,7 +21903,7 @@ window.appData = [
       "ja": "Psychic Duel (4 versions) は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FPDUEL%2FPDUEL.zip&name=Psychic%20Duel%20(4%20versions)&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FPDUEL%2FPDUEL.zip",
     "gameId": "psx-ia-psychic-duel-4-versions",
     "platform": "PSX",
     "retroClient": true,
@@ -21926,7 +21926,7 @@ window.appData = [
       "ja": "PSYCHON (3 variants) は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsychon_collection%2FPSYCHON.zip&name=PSYCHON%20(3%20variants)&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsychon_collection%2FPSYCHON.zip",
     "gameId": "psx-ia-psychon-3-variants",
     "platform": "PSX",
     "retroClient": true,
@@ -21949,7 +21949,7 @@ window.appData = [
       "ja": "Psyco は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FPsyco.v64&name=Psyco&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FPsyco.v64",
     "gameId": "n64-psyco",
     "platform": "N64",
     "retroClient": true,
@@ -21972,7 +21972,7 @@ window.appData = [
       "ja": "Pung2 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fpung2.nes&name=Pung2&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fpung2.nes",
     "gameId": "nes-pung2",
     "platform": "NES",
     "retroClient": true,
@@ -21995,7 +21995,7 @@ window.appData = [
       "ja": "Puttputt は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fputtputt.nes&name=Puttputt&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fputtputt.nes",
     "gameId": "nes-puttputt",
     "platform": "NES",
     "retroClient": true,
@@ -22018,7 +22018,7 @@ window.appData = [
       "ja": "Puzz は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPuzz%2520(Bung)%2520(PD).gb&name=Puzz&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPuzz%2520(Bung)%2520(PD).gb",
     "gameId": "gb-puzz",
     "platform": "GB",
     "retroClient": true,
@@ -22041,7 +22041,7 @@ window.appData = [
       "ja": "Puzzle (1) は Game Boy のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPuzzle%2520(1)%2520(PD).gb&name=Puzzle%20(1)&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPuzzle%2520(1)%2520(PD).gb",
     "gameId": "gb-puzzle-1",
     "platform": "GB",
     "retroClient": true,
@@ -22064,7 +22064,7 @@ window.appData = [
       "ja": "Puzzle (2) は Game Boy のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPuzzle%2520(2)%2520(PD).gb&name=Puzzle%20(2)&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPuzzle%2520(2)%2520(PD).gb",
     "gameId": "gb-puzzle-2",
     "platform": "GB",
     "retroClient": true,
@@ -22087,7 +22087,7 @@ window.appData = [
       "ja": "Puzzle Master は Nintendo 64 のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FPuzzle%2520Master.v64&name=Puzzle%20Master&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FPuzzle%2520Master.v64",
     "gameId": "n64-puzzle-master",
     "platform": "N64",
     "retroClient": true,
@@ -22110,7 +22110,7 @@ window.appData = [
       "ja": "Puzzle Master 64 by Michael Searl は Nintendo 64 のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：94/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPuzzle%2520Master%252064%2520by%2520Michael%2520Searl%2520(PD).z64&name=Puzzle%20Master%2064%20by%20Michael%20Searl&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FPuzzle%2520Master%252064%2520by%2520Michael%2520Searl%2520(PD).z64",
     "gameId": "n64-pd-puzzle-master-64-by-michael-searl",
     "platform": "N64",
     "retroClient": true,
@@ -22133,7 +22133,7 @@ window.appData = [
       "ja": "Puzzle X は Game Boy のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPuzzle%2520X%2520(Bung)%2520(PD).gb&name=Puzzle%20X&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPuzzle%2520X%2520(Bung)%2520(PD).gb",
     "gameId": "gb-puzzle-x",
     "platform": "GB",
     "retroClient": true,
@@ -22156,7 +22156,7 @@ window.appData = [
       "ja": "Puzzlex 2 は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPuzzlex%25202%2520by%2520Par%2520Johannesson%2520(PD)%2520%255BC%255D.gbc&name=Puzzlex%202&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPuzzlex%25202%2520by%2520Par%2520Johannesson%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-puzzlex-2",
     "platform": "GBC",
     "retroClient": true,
@@ -22179,7 +22179,7 @@ window.appData = [
       "ja": "Pwpoa は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FPwPoa.gba&name=Pwpoa&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FPwPoa.gba",
     "gameId": "gba-pwpoa",
     "platform": "GBA",
     "retroClient": true,
@@ -22250,7 +22250,7 @@ window.appData = [
       "ja": "Quake 64 Intro は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：84/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FQuake%252064%2520Intro%2520(PD).z64&name=Quake%2064%20Intro&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FQuake%252064%2520Intro%2520(PD).z64",
     "gameId": "n64-pd-quake-64-intro",
     "platform": "N64",
     "retroClient": true,
@@ -22306,7 +22306,7 @@ window.appData = [
       "ja": "Quick & Lame Dentro は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fquick-lame-dentro-1999-paradox-pd%2FQuick%2520%2526%2520Lame%2520Dentro%2520(1999)(Paradox)(PD).zip&name=Quick%20%26%20Lame%20Dentro&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fquick-lame-dentro-1999-paradox-pd%2FQuick%2520%2526%2520Lame%2520Dentro%2520(1999)(Paradox)(PD).zip",
     "gameId": "psx-ia-quick-lame-dentro",
     "platform": "PSX",
     "retroClient": true,
@@ -22329,7 +22329,7 @@ window.appData = [
       "ja": "Quick Push は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FQuick%2520Push%2520(PD).gb&name=Quick%20Push&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FQuick%2520Push%2520(PD).gb",
     "gameId": "gb-quick-push",
     "platform": "GB",
     "retroClient": true,
@@ -22352,7 +22352,7 @@ window.appData = [
       "ja": "Quizz は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FQuizz%2520(PD)%2520%255BC%255D.gbc&name=Quizz&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FQuizz%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-quizz",
     "platform": "GBC",
     "retroClient": true,
@@ -22375,7 +22375,7 @@ window.appData = [
       "ja": "Racer は Sega Genesis のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fracer.smd&name=Racer&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fracer.smd",
     "gameId": "gen-racer",
     "platform": "GEN",
     "retroClient": true,
@@ -22398,7 +22398,7 @@ window.appData = [
       "ja": "Radrhino は Sega Genesis のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fradrhino.smd&name=Radrhino&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fradrhino.smd",
     "gameId": "gen-radrhino",
     "platform": "GEN",
     "retroClient": true,
@@ -22421,7 +22421,7 @@ window.appData = [
       "ja": "RADWAR 2K Party Inv. Intro by Ayatolloh は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FRADWAR%25202K%2520Party%2520Inv.%2520Intro%2520by%2520Ayatolloh%2520(PD).z64&name=RADWAR%202K%20Party%20Inv.%20Intro%20by%20Ayatolloh&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FRADWAR%25202K%2520Party%2520Inv.%2520Intro%2520by%2520Ayatolloh%2520(PD).z64",
     "gameId": "n64-pd-radwar-2k-party-inv-intro-by-ayatolloh",
     "platform": "N64",
     "retroClient": true,
@@ -22444,7 +22444,7 @@ window.appData = [
       "ja": "Radwar Party Invitation は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fradwar-party-invitation-2000-haujobb-pd%2FRadwar%2520Party%2520Invitation%2520(2000)(Haujobb)(PD).zip&name=Radwar%20Party%20Invitation&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fradwar-party-invitation-2000-haujobb-pd%2FRadwar%2520Party%2520Invitation%2520(2000)(Haujobb)(PD).zip",
     "gameId": "psx-ia-radwar-party-invitation",
     "platform": "PSX",
     "retroClient": true,
@@ -22467,7 +22467,7 @@ window.appData = [
       "ja": "Ralph4 は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fralph4.nes&name=Ralph4&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fralph4.nes",
     "gameId": "nes-ralph4",
     "platform": "NES",
     "retroClient": true,
@@ -22490,7 +22490,7 @@ window.appData = [
       "ja": "Ray は GBA のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FRAY.gba&name=Ray&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FRAY.gba",
     "gameId": "gba-ray",
     "platform": "GBA",
     "retroClient": true,
@@ -22546,7 +22546,7 @@ window.appData = [
       "ja": "Red Top , Dcs & Iopop は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FRed%2520Top%2520by%2520Vodka%252C%2520DCS%2520%2526%2520iOPOP%2520(PD)%2520%255BC%255D.gbc&name=Red%20Top%20%2C%20Dcs%20%26%20Iopop&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FRed%2520Top%2520by%2520Vodka%252C%2520DCS%2520%2526%2520iOPOP%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-red-top-dcs-iopop",
     "platform": "GBC",
     "retroClient": true,
@@ -22585,7 +22585,7 @@ window.appData = [
       "ja": "Redqueenrampage は Sega Genesis のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fredqueenrampage.smd&name=Redqueenrampage&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fredqueenrampage.smd",
     "gameId": "gen-redqueenrampage",
     "platform": "GEN",
     "retroClient": true,
@@ -22608,7 +22608,7 @@ window.appData = [
       "ja": "Rest Home は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Frest-home-2001-10-08-paradox-pd%2FRest%2520Home%2520(2001-10-08)(Paradox)(PD).zip&name=Rest%20Home&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Frest-home-2001-10-08-paradox-pd%2FRest%2520Home%2520(2001-10-08)(Paradox)(PD).zip",
     "gameId": "psx-ia-rest-home",
     "platform": "PSX",
     "retroClient": true,
@@ -22680,7 +22680,7 @@ window.appData = [
       "ja": "Retrogames Collection 1 は PlayStation のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Farcade_202111%2Farcade.zip&name=Retrogames%20Collection%201&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Farcade_202111%2Farcade.zip",
     "gameId": "psx-ia-retrogames-collection-1",
     "platform": "PSX",
     "retroClient": true,
@@ -22703,7 +22703,7 @@ window.appData = [
       "ja": "Returntogenesis は Sega Genesis のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Freturntogenesis.smd&name=Returntogenesis&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Freturntogenesis.smd",
     "gameId": "gen-returntogenesis",
     "platform": "GEN",
     "retroClient": true,
@@ -22726,7 +22726,7 @@ window.appData = [
       "ja": "Rfk は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Frfk.nes&name=Rfk&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Frfk.nes",
     "gameId": "nes-rfk",
     "platform": "NES",
     "retroClient": true,
@@ -22749,7 +22749,7 @@ window.appData = [
       "ja": "Rhde は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Frhde.nes&name=Rhde&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Frhde.nes",
     "gameId": "nes-rhde",
     "platform": "NES",
     "retroClient": true,
@@ -22772,7 +22772,7 @@ window.appData = [
       "ja": "Rheat は GBA のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FRHeat.gba&name=Rheat&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FRHeat.gba",
     "gameId": "gba-rheat",
     "platform": "GBA",
     "retroClient": true,
@@ -22795,7 +22795,7 @@ window.appData = [
       "ja": "Rickdangerous は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Frickdangerous.smd&name=Rickdangerous&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Frickdangerous.smd",
     "gameId": "gen-rickdangerous",
     "platform": "GEN",
     "retroClient": true,
@@ -22818,7 +22818,7 @@ window.appData = [
       "ja": "Rickdangerous2 は Sega Genesis のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Frickdangerous2.smd&name=Rickdangerous2&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Frickdangerous2.smd",
     "gameId": "gen-rickdangerous2",
     "platform": "GEN",
     "retroClient": true,
@@ -22857,7 +22857,7 @@ window.appData = [
       "ja": "Riseofamondus は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Friseofamondus.nes&name=Riseofamondus&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Friseofamondus.nes",
     "gameId": "nes-riseofamondus",
     "platform": "NES",
     "retroClient": true,
@@ -22897,7 +22897,7 @@ window.appData = [
       "ja": "Rmosaic は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FRMosaic.gba&name=Rmosaic&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FRMosaic.gba",
     "gameId": "gba-rmosaic",
     "platform": "GBA",
     "retroClient": true,
@@ -22920,7 +22920,7 @@ window.appData = [
       "ja": "Road Wars 2000 () [X] は Sega Genesis のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2FRoad%2520Wars%25202000%2520(PD)%2520()%2520%255Bx%255D.SMD&name=Road%20Wars%202000%20()%20%5BX%5D&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2FRoad%2520Wars%25202000%2520(PD)%2520()%2520%255Bx%255D.SMD",
     "gameId": "gen-road-wars-2000-x",
     "platform": "GEN",
     "retroClient": true,
@@ -22943,7 +22943,7 @@ window.appData = [
       "ja": "Rob'S Pakman は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FRob's%2520Pakman%2520(PD)%2520%255BC%255D.gbc&name=Rob'S%20Pakman&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FRob's%2520Pakman%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-rob-s-pakman",
     "platform": "GBC",
     "retroClient": true,
@@ -22966,7 +22966,7 @@ window.appData = [
       "ja": "Robo Ninja Climb は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Frobo-ninja-climb.nes&name=Robo%20Ninja%20Climb&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Frobo-ninja-climb.nes",
     "gameId": "nes-robo-ninja-climb",
     "platform": "NES",
     "retroClient": true,
@@ -23005,7 +23005,7 @@ window.appData = [
       "ja": "Roboninjaclimb は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Froboninjaclimb.nes&name=Roboninjaclimb&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Froboninjaclimb.nes",
     "gameId": "nes-roboninjaclimb",
     "platform": "NES",
     "retroClient": true,
@@ -23028,7 +23028,7 @@ window.appData = [
       "ja": "Robot Ron は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Frobot-ron%2Fpsone_iso.zip&name=Robot%20Ron&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Frobot-ron%2Fpsone_iso.zip",
     "gameId": "psx-ia-robot-ron",
     "platform": "PSX",
     "retroClient": true,
@@ -23051,7 +23051,7 @@ window.appData = [
       "ja": "Robot War は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FRobot%2520War%2520(PD).gb&name=Robot%20War&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FRobot%2520War%2520(PD).gb",
     "gameId": "gb-robot-war",
     "platform": "GB",
     "retroClient": true,
@@ -23074,7 +23074,7 @@ window.appData = [
       "ja": "Robotech Exit Planet Dust (Lik Sang) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FRoboTech%2520-%2520Exit%2520Planet%2520Dust%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc&name=Robotech%20Exit%20Planet%20Dust%20(Lik%20Sang)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FRoboTech%2520-%2520Exit%2520Planet%2520Dust%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-robotech-exit-planet-dust-lik-sang",
     "platform": "GBC",
     "retroClient": true,
@@ -23097,7 +23097,7 @@ window.appData = [
       "ja": "Robotfindskitten は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Frobotfindskitten.nes&name=Robotfindskitten&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Frobotfindskitten.nes",
     "gameId": "nes-robotfindskitten",
     "platform": "NES",
     "retroClient": true,
@@ -23137,7 +23137,7 @@ window.appData = [
       "ja": "Rock Paper Scissors は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Frock%2520paper%2520scissors.nes&name=Rock%20Paper%20Scissors&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Frock%2520paper%2520scissors.nes",
     "gameId": "nes-rock-paper-scissors",
     "platform": "NES",
     "retroClient": true,
@@ -23160,7 +23160,7 @@ window.appData = [
       "ja": "Rock9B は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FRock9b.nes&name=Rock9B&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FRock9b.nes",
     "gameId": "nes-rock9b",
     "platform": "NES",
     "retroClient": true,
@@ -23183,7 +23183,7 @@ window.appData = [
       "ja": "Rockfall は Super Nintendo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FROCKFALL.SMC&name=Rockfall&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FROCKFALL.SMC",
     "gameId": "snes-rockfall",
     "platform": "SNES",
     "retroClient": true,
@@ -23222,7 +23222,7 @@ window.appData = [
       "ja": "Rogue Orange V1.0 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FRogue%2520Orange%2520V1.0%2520(PD)%2520%255BC%255D.gbc&name=Rogue%20Orange%20V1.0&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FRogue%2520Orange%2520V1.0%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-rogue-orange-v1-0",
     "platform": "GBC",
     "retroClient": true,
@@ -23245,7 +23245,7 @@ window.appData = [
       "ja": "Roll Boss Rush は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Frbr_111%2Frbr_111.zip&name=Roll%20Boss%20Rush&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Frbr_111%2Frbr_111.zip",
     "gameId": "psx-ia-roll-boss-rush",
     "platform": "PSX",
     "retroClient": true,
@@ -23268,7 +23268,7 @@ window.appData = [
       "ja": "Roulette は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Froulette.nes&name=Roulette&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Froulette.nes",
     "gameId": "nes-roulette",
     "platform": "NES",
     "retroClient": true,
@@ -23291,7 +23291,7 @@ window.appData = [
       "ja": "RPA Site Intro by Lem は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FRPA%2520Site%2520Intro%2520by%2520Lem%2520(PD).z64&name=RPA%20Site%20Intro%20by%20Lem&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FRPA%2520Site%2520Intro%2520by%2520Lem%2520(PD).z64",
     "gameId": "n64-pd-rpa-site-intro-by-lem",
     "platform": "N64",
     "retroClient": true,
@@ -23314,7 +23314,7 @@ window.appData = [
       "ja": "Rpsls は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Frpsls.nes&name=Rpsls&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Frpsls.nes",
     "gameId": "nes-rpsls",
     "platform": "NES",
     "retroClient": true,
@@ -23337,7 +23337,7 @@ window.appData = [
       "ja": "Rumble & Tumble は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FRumble%2520%2526%2520Tumble%2520By%2520SkyRank%2520Games%2520(PD)%2520%255BC%255D.gbc&name=Rumble%20%26%20Tumble&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FRumble%2520%2526%2520Tumble%2520By%2520SkyRank%2520Games%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-rumble-tumble",
     "platform": "GBC",
     "retroClient": true,
@@ -23360,7 +23360,7 @@ window.appData = [
       "ja": "Rx Mm64 は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FRX-MM64.V64&name=Rx%20Mm64&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FRX-MM64.V64",
     "gameId": "n64-rx-mm64",
     "platform": "N64",
     "retroClient": true,
@@ -23383,7 +23383,7 @@ window.appData = [
       "ja": "S World 2 (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FS%2520World%25202%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=S%20World%202%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FS%2520World%25202%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-s-world-2-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -23406,7 +23406,7 @@ window.appData = [
       "ja": "Sadrabbit 1.0 は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FSadRabbit%25201.0.bps&name=Sadrabbit%201.0&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FSadRabbit%25201.0.bps",
     "gameId": "n64-sadrabbit-1-0",
     "platform": "N64",
     "retroClient": true,
@@ -23429,7 +23429,7 @@ window.appData = [
       "ja": "Saf は Super Nintendo のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FSAF.smc&name=Saf&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FSAF.smc",
     "gameId": "snes-saf",
     "platform": "SNES",
     "retroClient": true,
@@ -23452,7 +23452,7 @@ window.appData = [
       "ja": "Saf Hardware は Super Nintendo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FSAF_hardware.smc&name=Saf%20Hardware&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FSAF_hardware.smc",
     "gameId": "snes-saf-hardware",
     "platform": "SNES",
     "retroClient": true,
@@ -23491,7 +23491,7 @@ window.appData = [
       "ja": "Same Or Not は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSame%2520Or%2520Not%2520(PD)%2520%255BC%255D.gbc&name=Same%20Or%20Not&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSame%2520Or%2520Not%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-same-or-not",
     "platform": "GBC",
     "retroClient": true,
@@ -23514,7 +23514,7 @@ window.appData = [
       "ja": "SAMPLE RPG は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fsample-rpg%2FSAMPLE_RPG.zip&name=SAMPLE%20RPG&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fsample-rpg%2FSAMPLE_RPG.zip",
     "gameId": "psx-ia-sample-rpg",
     "platform": "PSX",
     "retroClient": true,
@@ -23537,7 +23537,7 @@ window.appData = [
       "ja": "Samsaric Asymptotes (Net Yaroze PSX) は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpalpalpalpal-net-yaroze-playstation-games%2FSamsaricAsymptotes.zip&name=Samsaric%20Asymptotes%20(Net%20Yaroze%20PSX)&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpalpalpalpal-net-yaroze-playstation-games%2FSamsaricAsymptotes.zip",
     "gameId": "psx-ia-samsaric-asymptotes-net-yaroze-psx",
     "platform": "PSX",
     "retroClient": true,
@@ -23592,7 +23592,7 @@ window.appData = [
       "ja": "Satsmash は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsatsmash.nes&name=Satsmash&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsatsmash.nes",
     "gameId": "nes-satsmash",
     "platform": "NES",
     "retroClient": true,
@@ -23615,7 +23615,7 @@ window.appData = [
       "ja": "Sauna は PlayStation のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FPSX%2FSAUNA.zip&name=Sauna&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FPSX%2FSAUNA.zip",
     "gameId": "psx-sauna",
     "platform": "PSX",
     "retroClient": true,
@@ -23638,7 +23638,7 @@ window.appData = [
       "ja": "Saves Downloader は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：10 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fsaves_dl%2Fsaves_dl.zip&name=Saves%20Downloader&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fsaves_dl%2Fsaves_dl.zip",
     "gameId": "psx-ia-saves-downloader",
     "platform": "PSX",
     "retroClient": true,
@@ -23661,7 +23661,7 @@ window.appData = [
       "ja": "Sayoonara! は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSayoonara!.NES&name=Sayoonara!&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSayoonara!.NES",
     "gameId": "nes-sayoonara",
     "platform": "NES",
     "retroClient": true,
@@ -23684,7 +23684,7 @@ window.appData = [
       "ja": "Sblobber64 は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fsblobber64.z64&name=Sblobber64&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fsblobber64.z64",
     "gameId": "n64-sblobber64",
     "platform": "N64",
     "retroClient": true,
@@ -23707,7 +23707,7 @@ window.appData = [
       "ja": "Sci Gcrt は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Fsci_gcrt.smc&name=Sci%20Gcrt&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Fsci_gcrt.smc",
     "gameId": "snes-sci-gcrt",
     "platform": "SNES",
     "retroClient": true,
@@ -23747,7 +23747,7 @@ window.appData = [
       "ja": "Score3 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSCORE3.NES&name=Score3&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSCORE3.NES",
     "gameId": "nes-score3",
     "platform": "NES",
     "retroClient": true,
@@ -23770,7 +23770,7 @@ window.appData = [
       "ja": "Score8 は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSCORE8.NES&name=Score8&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSCORE8.NES",
     "gameId": "nes-score8",
     "platform": "NES",
     "retroClient": true,
@@ -23793,7 +23793,7 @@ window.appData = [
       "ja": "Scorpionilluminati は Sega Genesis のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fscorpionilluminati.smd&name=Scorpionilluminati&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fscorpionilluminati.smd",
     "gameId": "gen-scorpionilluminati",
     "platform": "GEN",
     "retroClient": true,
@@ -23816,7 +23816,7 @@ window.appData = [
       "ja": "Scramble は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FScramble%2520(PD)%2520%255BC%255D.gbc&name=Scramble&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FScramble%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-scramble",
     "platform": "GBC",
     "retroClient": true,
@@ -23839,7 +23839,7 @@ window.appData = [
       "ja": "Scummvm Queen 1.1.0Svn47213 は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fscummvm-queen-1.1.0svn47213.v64&name=Scummvm%20Queen%201.1.0Svn47213&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fscummvm-queen-1.1.0svn47213.v64",
     "gameId": "n64-scummvm-queen-1-1-0svn47213",
     "platform": "N64",
     "retroClient": true,
@@ -23862,7 +23862,7 @@ window.appData = [
       "ja": "Scummvm Sky 1.1.0Svn47213 は Nintendo 64 のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fscummvm-sky-1.1.0svn47213.v64&name=Scummvm%20Sky%201.1.0Svn47213&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fscummvm-sky-1.1.0svn47213.v64",
     "gameId": "n64-scummvm-sky-1-1-0svn47213",
     "platform": "N64",
     "retroClient": true,
@@ -23885,7 +23885,7 @@ window.appData = [
       "ja": "Seggala V0.06 (Jue) [X] は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2FSegGala%2520V0.06%2520(PD)%2520(JUE)%2520%255Bx%255D.SMD&name=Seggala%20V0.06%20(Jue)%20%5BX%5D&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2FSegGala%2520V0.06%2520(PD)%2520(JUE)%2520%255Bx%255D.SMD",
     "gameId": "gen-seggala-v0-06-jue-x",
     "platform": "GEN",
     "retroClient": true,
@@ -23941,7 +23941,7 @@ window.appData = [
       "ja": "Serpent Apocalypse V.6 (Quang2000) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSerpent%2520Apocalypse%2520V.6%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc&name=Serpent%20Apocalypse%20V.6%20(Quang2000)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSerpent%2520Apocalypse%2520V.6%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-serpent-apocalypse-v-6-quang2000",
     "platform": "GBC",
     "retroClient": true,
@@ -23964,7 +23964,7 @@ window.appData = [
       "ja": "Serve3 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fserve3.nes&name=Serve3&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fserve3.nes",
     "gameId": "nes-serve3",
     "platform": "NES",
     "retroClient": true,
@@ -23987,7 +23987,7 @@ window.appData = [
       "ja": "Sfight は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fsfight.gba&name=Sfight&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fsfight.gba",
     "gameId": "gba-sfight",
     "platform": "GBA",
     "retroClient": true,
@@ -24010,7 +24010,7 @@ window.appData = [
       "ja": "Sfight は PC Engine のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_pce&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FT16%2FSFIGHT.PCE&name=Sfight&platform=T16&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_pce_fast&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FT16%2FSFIGHT.PCE",
     "gameId": "t16-sfight",
     "platform": "T16",
     "retroClient": true,
@@ -24033,7 +24033,7 @@ window.appData = [
       "ja": "Sgt. Helmet Training Day (The Mojon Twins) は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSgt.%2520Helmet%2520-%2520Training%2520Day%2520(2013)(The%2520Mojon%2520Twins)%255B!%255D.nes&name=Sgt.%20Helmet%20Training%20Day%20(The%20Mojon%20Twins)&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSgt.%2520Helmet%2520-%2520Training%2520Day%2520(2013)(The%2520Mojon%2520Twins)%255B!%255D.nes",
     "gameId": "nes-sgt-helmet-training-day-the-mojon-twins",
     "platform": "NES",
     "retroClient": true,
@@ -24056,7 +24056,7 @@ window.appData = [
       "ja": "Sgthelmet は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsgthelmet.nes&name=Sgthelmet&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsgthelmet.nes",
     "gameId": "nes-sgthelmet",
     "platform": "NES",
     "retroClient": true,
@@ -24095,7 +24095,7 @@ window.appData = [
       "ja": "Shao Lin'S Road は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FShao-lin's%2520Road%2520(PD)%2520%255BC%255D.gbc&name=Shao%20Lin'S%20Road&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FShao-lin's%2520Road%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-shao-lin-s-road",
     "platform": "GBC",
     "retroClient": true,
@@ -24118,7 +24118,7 @@ window.appData = [
       "ja": "Shape は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FShape%2520by%2520Sack%2520(PD)%2520%255BC%255D.gbc&name=Shape&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FShape%2520by%2520Sack%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-shape",
     "platform": "GBC",
     "retroClient": true,
@@ -24141,7 +24141,7 @@ window.appData = [
       "ja": "Sheepie は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsheepie.nes&name=Sheepie&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsheepie.nes",
     "gameId": "nes-sheepie",
     "platform": "NES",
     "retroClient": true,
@@ -24180,7 +24180,7 @@ window.appData = [
       "ja": "Shoot は Super Nintendo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FShoot.smc&name=Shoot&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FShoot.smc",
     "gameId": "snes-shoot",
     "platform": "SNES",
     "retroClient": true,
@@ -24203,7 +24203,7 @@ window.appData = [
       "ja": "Showdown In Neo Tokyo は Game Boy のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FShowdown%2520in%2520Neo%2520Tokyo%2520(PD).gb&name=Showdown%20In%20Neo%20Tokyo&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FShowdown%2520in%2520Neo%2520Tokyo%2520(PD).gb",
     "gameId": "gb-showdown-in-neo-tokyo",
     "platform": "GB",
     "retroClient": true,
@@ -24226,7 +24226,7 @@ window.appData = [
       "ja": "Shuffle Puck 64 は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FShuffle%2520Puck%252064%2520(PD).z64&name=Shuffle%20Puck%2064&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FShuffle%2520Puck%252064%2520(PD).z64",
     "gameId": "n64-pd-shuffle-puck-64",
     "platform": "N64",
     "retroClient": true,
@@ -24249,7 +24249,7 @@ window.appData = [
       "ja": "Shuffle64 は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fshuffle64.v64&name=Shuffle64&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fshuffle64.v64",
     "gameId": "n64-shuffle64",
     "platform": "N64",
     "retroClient": true,
@@ -24272,7 +24272,7 @@ window.appData = [
       "ja": "Shygoybreakout は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FShyGoyBreakOut.z64&name=Shygoybreakout&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FShyGoyBreakOut.z64",
     "gameId": "n64-shygoybreakout",
     "platform": "N64",
     "retroClient": true,
@@ -24295,7 +24295,7 @@ window.appData = [
       "ja": "Sidmania は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FSIDMANIA.SMC&name=Sidmania&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FSIDMANIA.SMC",
     "gameId": "snes-sidmania",
     "platform": "SNES",
     "retroClient": true,
@@ -24318,7 +24318,7 @@ window.appData = [
       "ja": "Siikasaurus は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FSiikasaurus%2FSiikasaurus.zip&name=Siikasaurus&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FSiikasaurus%2FSiikasaurus.zip",
     "gameId": "psx-ia-siikasaurus",
     "platform": "PSX",
     "retroClient": true,
@@ -24373,7 +24373,7 @@ window.appData = [
       "ja": "Simburgerking (Freedom Gb Contest 2001) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSimBurgerKing%2520(Freedom%2520GB%2520Contest%25202001)%2520(PD)%2520%255BC%255D.gbc&name=Simburgerking%20(Freedom%20Gb%20Contest%202001)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSimBurgerKing%2520(Freedom%2520GB%2520Contest%25202001)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-simburgerking-freedom-gb-contest-2001",
     "platform": "GBC",
     "retroClient": true,
@@ -24480,7 +24480,7 @@ window.appData = [
       "ja": "Simon Clone は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSIMON%2520Clone%2520(PD)%2520%255BC%255D.gbc&name=Simon%20Clone&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSIMON%2520Clone%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-simon-clone",
     "platform": "GBC",
     "retroClient": true,
@@ -24503,7 +24503,7 @@ window.appData = [
       "ja": "Simon for N64 V0.1a by Jean-Luc Picard (POM '99) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：95/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FSimon%2520for%2520N64%2520V0.1a%2520by%2520Jean-Luc%2520Picard%2520(POM%2520'99)%2520(PD).z64&name=Simon%20for%20N64%20V0.1a%20by%20Jean-Luc%20Picard%20(POM%20'99)&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FSimon%2520for%2520N64%2520V0.1a%2520by%2520Jean-Luc%2520Picard%2520(POM%2520'99)%2520(PD).z64",
     "gameId": "n64-pd-simon-for-n64-v0-1a-by-jean-luc-picard-pom-99",
     "platform": "N64",
     "retroClient": true,
@@ -24526,7 +24526,7 @@ window.appData = [
       "ja": "Simonesays は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsimonesays.nes&name=Simonesays&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsimonesays.nes",
     "gameId": "nes-simonesays",
     "platform": "NES",
     "retroClient": true,
@@ -24549,7 +24549,7 @@ window.appData = [
       "ja": "Simple は GBA のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fsimple.gba&name=Simple&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fsimple.gba",
     "gameId": "gba-simple",
     "platform": "GBA",
     "retroClient": true,
@@ -24572,7 +24572,7 @@ window.appData = [
       "ja": "Simplistic は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSimplistic.nes&name=Simplistic&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSimplistic.nes",
     "gameId": "nes-simplistic",
     "platform": "NES",
     "retroClient": true,
@@ -24612,7 +24612,7 @@ window.appData = [
       "ja": "Sinkingfeeling は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSinkingFeeling.nes&name=Sinkingfeeling&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSinkingFeeling.nes",
     "gameId": "nes-sinkingfeeling",
     "platform": "NES",
     "retroClient": true,
@@ -24635,7 +24635,7 @@ window.appData = [
       "ja": "Sir Ababol (The Mojon Twins) は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSir%2520Ababol%2520(2013)(The%2520Mojon%2520Twins)%255B!%255D.nes&name=Sir%20Ababol%20(The%20Mojon%20Twins)&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSir%2520Ababol%2520(2013)(The%2520Mojon%2520Twins)%255B!%255D.nes",
     "gameId": "nes-sir-ababol-the-mojon-twins",
     "platform": "NES",
     "retroClient": true,
@@ -24658,7 +24658,7 @@ window.appData = [
       "ja": "Sir Ababol Remastered は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsir-ababol-remastered.nes&name=Sir%20Ababol%20Remastered&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsir-ababol-remastered.nes",
     "gameId": "nes-sir-ababol-remastered",
     "platform": "NES",
     "retroClient": true,
@@ -24697,7 +24697,7 @@ window.appData = [
       "ja": "Ski Style は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSki%2520Style%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Ski%20Style&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSki%2520Style%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-ski-style",
     "platform": "GBC",
     "retroClient": true,
@@ -24720,7 +24720,7 @@ window.appData = [
       "ja": "Skoardy は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSkoardy%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Skoardy&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSkoardy%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-skoardy",
     "platform": "GBC",
     "retroClient": true,
@@ -24743,7 +24743,7 @@ window.appData = [
       "ja": "Slime'S Adventure (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSlime's%2520Adventure%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Slime'S%20Adventure%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSlime's%2520Adventure%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-slime-s-adventure-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -24766,7 +24766,7 @@ window.appData = [
       "ja": "Slippy は Game Boy のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSlippy%2520(PD).gb&name=Slippy&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSlippy%2520(PD).gb",
     "gameId": "gb-slippy",
     "platform": "GB",
     "retroClient": true,
@@ -24789,7 +24789,7 @@ window.appData = [
       "ja": "Slugs (Lik Sang) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSlugs%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc&name=Slugs%20(Lik%20Sang)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSlugs%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-slugs-lik-sang",
     "platform": "GBC",
     "retroClient": true,
@@ -24812,7 +24812,7 @@ window.appData = [
       "ja": "Snail Maze は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsnail_maze.nes&name=Snail%20Maze&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsnail_maze.nes",
     "gameId": "nes-snail-maze",
     "platform": "NES",
     "retroClient": true,
@@ -24835,7 +24835,7 @@ window.appData = [
       "ja": "Snailmaze は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsnailmaze.nes&name=Snailmaze&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsnailmaze.nes",
     "gameId": "nes-snailmaze",
     "platform": "NES",
     "retroClient": true,
@@ -24858,7 +24858,7 @@ window.appData = [
       "ja": "Snake は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSnake%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Snake&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSnake%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-snake",
     "platform": "GBC",
     "retroClient": true,
@@ -24881,7 +24881,7 @@ window.appData = [
       "ja": "Snake (V1.2) は Neo Geo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=fbneo&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FSnake%2520(V1.2)%2520(PD).ngp&name=Snake%20(V1.2)&platform=NEO&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=neocd&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FSnake%2520(V1.2)%2520(PD).ngp",
     "gameId": "neo-snake-v1-2",
     "platform": "NEO",
     "retroClient": true,
@@ -24904,7 +24904,7 @@ window.appData = [
       "ja": "Snakeat (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSnakEat%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Snakeat%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSnakEat%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-snakeat-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -24927,7 +24927,7 @@ window.appData = [
       "ja": "Snakeblaster は Super Nintendo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FSnakeBlaster.smc&name=Snakeblaster&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FSnakeBlaster.smc",
     "gameId": "snes-snakeblaster",
     "platform": "SNES",
     "retroClient": true,
@@ -24950,7 +24950,7 @@ window.appData = [
       "ja": "Snaps は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSnaps%2520(PD)%2520%255BC%255D.gbc&name=Snaps&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSnaps%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-snaps",
     "platform": "GBC",
     "retroClient": true,
@@ -24973,7 +24973,7 @@ window.appData = [
       "ja": "Sneaky Snakes は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSneaky%2520Snakes%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Sneaky%20Snakes&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSneaky%2520Snakes%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-sneaky-snakes",
     "platform": "GBC",
     "retroClient": true,
@@ -24996,7 +24996,7 @@ window.appData = [
       "ja": "Snoopy Puzzle は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSnoopy%2520Puzzle%2520(PD)%2520%255BC%255D.gbc&name=Snoopy%20Puzzle&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSnoopy%2520Puzzle%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-snoopy-puzzle",
     "platform": "GBC",
     "retroClient": true,
@@ -25019,7 +25019,7 @@ window.appData = [
       "ja": "Snow は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsnow.nes&name=Snow&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsnow.nes",
     "gameId": "nes-snow",
     "platform": "NES",
     "retroClient": true,
@@ -25042,7 +25042,7 @@ window.appData = [
       "ja": "Sof V1D は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSOF_v1d.nes&name=Sof%20V1D&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSOF_v1d.nes",
     "gameId": "nes-sof-v1d",
     "platform": "NES",
     "retroClient": true,
@@ -25065,7 +25065,7 @@ window.appData = [
       "ja": "Sokoban は Game Boy のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSokoBan.gb&name=Sokoban&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSokoBan.gb",
     "gameId": "gb-sokoban",
     "platform": "GB",
     "retroClient": true,
@@ -25088,7 +25088,7 @@ window.appData = [
       "ja": "Sokoban は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSOKOBAN.NES&name=Sokoban&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSOKOBAN.NES",
     "gameId": "nes-sokoban",
     "platform": "NES",
     "retroClient": true,
@@ -25111,7 +25111,7 @@ window.appData = [
       "ja": "Sol は Neo Geo のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=fbneo&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FSOL.NGP&name=Sol&platform=NEO&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=neocd&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FSOL.NGP",
     "gameId": "neo-sol",
     "platform": "NEO",
     "retroClient": true,
@@ -25134,7 +25134,7 @@ window.appData = [
       "ja": "Solarwars2001 は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSolarWars2001.NES&name=Solarwars2001&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSolarWars2001.NES",
     "gameId": "nes-solarwars2001",
     "platform": "NES",
     "retroClient": true,
@@ -25224,7 +25224,7 @@ window.appData = [
       "ja": "Sos は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSOS%2520by%2520R-Lab%2520(PD)%2520%255BC%255D.gbc&name=Sos&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSOS%2520by%2520R-Lab%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-sos",
     "platform": "GBC",
     "retroClient": true,
@@ -25263,7 +25263,7 @@ window.appData = [
       "ja": "Sound2 は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsound2.nes&name=Sound2&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsound2.nes",
     "gameId": "nes-sound2",
     "platform": "NES",
     "retroClient": true,
@@ -25286,7 +25286,7 @@ window.appData = [
       "ja": "South Pong は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSouth%2520Pong%2520(PD).gb&name=South%20Pong&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSouth%2520Pong%2520(PD).gb",
     "gameId": "gb-south-pong",
     "platform": "GB",
     "retroClient": true,
@@ -25309,7 +25309,7 @@ window.appData = [
       "ja": "Space は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpace%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Space&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpace%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-space",
     "platform": "GBC",
     "retroClient": true,
@@ -25332,7 +25332,7 @@ window.appData = [
       "ja": "Space Debris は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpace%2520Debris%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Space%20Debris&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpace%2520Debris%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-space-debris",
     "platform": "GBC",
     "retroClient": true,
@@ -25355,7 +25355,7 @@ window.appData = [
       "ja": "Space Faces (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpace%2520Faces%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Space%20Faces%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpace%2520Faces%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-space-faces-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -25378,7 +25378,7 @@ window.appData = [
       "ja": "Space Fighter (V1.01) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpace%2520Fighter%2520(V1.01)%2520(PD)%2520%255BC%255D.gbc&name=Space%20Fighter%20(V1.01)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpace%2520Fighter%2520(V1.01)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-space-fighter-v1-01",
     "platform": "GBC",
     "retroClient": true,
@@ -25417,7 +25417,7 @@ window.appData = [
       "ja": "Space Invaders は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpace%2520Invaders%2520(PD).gb&name=Space%20Invaders&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpace%2520Invaders%2520(PD).gb",
     "gameId": "gb-space-invaders",
     "platform": "GB",
     "retroClient": true,
@@ -25440,7 +25440,7 @@ window.appData = [
       "ja": "Space Lemmings は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fspace-lemmings-psx-demo-hi-gh-society%2FSpace_Lemmings-PSX_Demo-HiGH_SOCIETY.zip&name=Space%20Lemmings&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fspace-lemmings-psx-demo-hi-gh-society%2FSpace_Lemmings-PSX_Demo-HiGH_SOCIETY.zip",
     "gameId": "psx-ia-space-lemmings",
     "platform": "PSX",
     "retroClient": true,
@@ -25463,7 +25463,7 @@ window.appData = [
       "ja": "Space Mission Dx (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpace%2520Mission%2520DX%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Space%20Mission%20Dx%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpace%2520Mission%2520DX%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-space-mission-dx-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -25502,7 +25502,7 @@ window.appData = [
       "ja": "Spacecube64 は Nintendo 64 のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fspacecube64.z64&name=Spacecube64&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fspacecube64.z64",
     "gameId": "n64-spacecube64",
     "platform": "N64",
     "retroClient": true,
@@ -25525,7 +25525,7 @@ window.appData = [
       "ja": "Spacer by Memir (POM '99) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FSpacer%2520by%2520Memir%2520(POM%2520'99)%2520(PD).z64&name=Spacer%20by%20Memir%20(POM%20'99)&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FSpacer%2520by%2520Memir%2520(POM%2520'99)%2520(PD).z64",
     "gameId": "n64-pd-spacer-by-memir-pom-99",
     "platform": "N64",
     "retroClient": true,
@@ -25548,7 +25548,7 @@ window.appData = [
       "ja": "Spaceymcracey は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FspaceyMcRacey.nes&name=Spaceymcracey&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FspaceyMcRacey.nes",
     "gameId": "nes-spaceymcracey",
     "platform": "NES",
     "retroClient": true,
@@ -25571,7 +25571,7 @@ window.appData = [
       "ja": "Spacies は Neo Geo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=fbneo&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FSPACIES.NGP&name=Spacies&platform=NEO&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=neocd&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FSPACIES.NGP",
     "gameId": "neo-spacies",
     "platform": "NEO",
     "retroClient": true,
@@ -25594,7 +25594,7 @@ window.appData = [
       "ja": "Speed Finger V0.01 は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpeed%2520Finger%2520V0.01%2520(Bung)%2520(PD).gb&name=Speed%20Finger%20V0.01&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpeed%2520Finger%2520V0.01%2520(Bung)%2520(PD).gb",
     "gameId": "gb-speed-finger-v0-01",
     "platform": "GB",
     "retroClient": true,
@@ -25634,7 +25634,7 @@ window.appData = [
       "ja": "Spong は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpong%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Spong&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpong%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-spong",
     "platform": "GBC",
     "retroClient": true,
@@ -25657,7 +25657,7 @@ window.appData = [
       "ja": "Sporting Clays は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fsporting-clays-2000-doty-charles-iso%2FSporting%2520Clays%2520(2000)(Doty%252C%2520Charles)%255BISO%255D.zip&name=Sporting%20Clays&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fsporting-clays-2000-doty-charles-iso%2FSporting%2520Clays%2520(2000)(Doty%252C%2520Charles)%255BISO%255D.zip",
     "gameId": "psx-ia-sporting-clays",
     "platform": "PSX",
     "retroClient": true,
@@ -25680,7 +25680,7 @@ window.appData = [
       "ja": "Sporting Clays by Charles Doty は Nintendo 64 のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FSporting%2520Clays%2520by%2520Charles%2520Doty%2520(PD).z64&name=Sporting%20Clays%20by%20Charles%20Doty&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FSporting%2520Clays%2520by%2520Charles%2520Doty%2520(PD).z64",
     "gameId": "n64-pd-sporting-clays-by-charles-doty",
     "platform": "N64",
     "retroClient": true,
@@ -25703,7 +25703,7 @@ window.appData = [
       "ja": "Sqrxz (V1.1) は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSQRXZ%2520(V1.1)%2520(PD).gb&name=Sqrxz%20(V1.1)&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSQRXZ%2520(V1.1)%2520(PD).gb",
     "gameId": "gb-sqrxz-v1-1",
     "platform": "GB",
     "retroClient": true,
@@ -25726,7 +25726,7 @@ window.appData = [
       "ja": "SQRXZ 4 は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fsqrxz4-v.latest-psx%2Fsqrxz4-v.latest-psx.zip&name=SQRXZ%204&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fsqrxz4-v.latest-psx%2Fsqrxz4-v.latest-psx.zip",
     "gameId": "psx-ia-sqrxz-4",
     "platform": "PSX",
     "retroClient": true,
@@ -25749,7 +25749,7 @@ window.appData = [
       "ja": "Sqrxz Color (V0.95) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSQRXZ%2520Color%2520(V0.95)%2520(PD)%2520%255BC%255D.gbc&name=Sqrxz%20Color%20(V0.95)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSQRXZ%2520Color%2520(V0.95)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-sqrxz-color-v0-95",
     "platform": "GBC",
     "retroClient": true,
@@ -25772,7 +25772,7 @@ window.appData = [
       "ja": "Sqrxz Color (V0.96) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSQRXZ%2520Color%2520(V0.96)%2520(PD)%2520%255BC%255D.gbc&name=Sqrxz%20Color%20(V0.96)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSQRXZ%2520Color%2520(V0.96)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-sqrxz-color-v0-96",
     "platform": "GBC",
     "retroClient": true,
@@ -25795,7 +25795,7 @@ window.appData = [
       "ja": "Stadin Brankkari (Party Version) は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FStadin%2520Brankkari%2520(Party%2520Version)%2520(PD)%2520%255BC%255D.gbc&name=Stadin%20Brankkari%20(Party%20Version)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FStadin%2520Brankkari%2520(Party%2520Version)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-stadin-brankkari-party-version",
     "platform": "GBC",
     "retroClient": true,
@@ -25818,7 +25818,7 @@ window.appData = [
       "ja": "Stalker は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FStalker%2520by%2520Jorge%2520Persiva%2520(PD)%2520%255BC%255D.gbc&name=Stalker&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FStalker%2520by%2520Jorge%2520Persiva%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-stalker",
     "platform": "GBC",
     "retroClient": true,
@@ -25841,7 +25841,7 @@ window.appData = [
       "ja": "Star Evil は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fstar_evil.nes&name=Star%20Evil&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fstar_evil.nes",
     "gameId": "nes-star-evil",
     "platform": "NES",
     "retroClient": true,
@@ -25864,7 +25864,7 @@ window.appData = [
       "ja": "Star Fighter は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FStar%2520Fighter%2520by%2520Jonathan%2520Waugh%2520(PD)%2520%255BC%255D.gbc&name=Star%20Fighter&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FStar%2520Fighter%2520by%2520Jonathan%2520Waugh%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-star-fighter",
     "platform": "GBC",
     "retroClient": true,
@@ -25887,7 +25887,7 @@ window.appData = [
       "ja": "Starchaser は Sega Genesis のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fstarchaser.smd&name=Starchaser&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fstarchaser.smd",
     "gameId": "gen-starchaser",
     "platform": "GEN",
     "retroClient": true,
@@ -25910,7 +25910,7 @@ window.appData = [
       "ja": "Starevil は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fstarevil.nes&name=Starevil&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fstarevil.nes",
     "gameId": "nes-starevil",
     "platform": "NES",
     "retroClient": true,
@@ -25933,7 +25933,7 @@ window.appData = [
       "ja": "Starfight は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FStarfight%2520(PD)%2520%255BC%255D.gbc&name=Starfight&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FStarfight%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-starfight",
     "platform": "GBC",
     "retroClient": true,
@@ -25956,7 +25956,7 @@ window.appData = [
       "ja": "Starfisher は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FStarFisher%2520(PD).gb&name=Starfisher&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FStarFisher%2520(PD).gb",
     "gameId": "gb-starfisher",
     "platform": "GB",
     "retroClient": true,
@@ -26011,7 +26011,7 @@ window.appData = [
       "ja": "Stars は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FStars.NES&name=Stars&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FStars.NES",
     "gameId": "nes-stars",
     "platform": "NES",
     "retroClient": true,
@@ -26034,7 +26034,7 @@ window.appData = [
       "ja": "Stars Biology は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FStars_Biology.nes&name=Stars%20Biology&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FStars_Biology.nes",
     "gameId": "nes-stars-biology",
     "platform": "NES",
     "retroClient": true,
@@ -26057,7 +26057,7 @@ window.appData = [
       "ja": "Stars Field は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FStars_Field.NES&name=Stars%20Field&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FStars_Field.NES",
     "gameId": "nes-stars-field",
     "platform": "NES",
     "retroClient": true,
@@ -26080,7 +26080,7 @@ window.appData = [
       "ja": "Ste Fw は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FSte-FW.v64&name=Ste%20Fw&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FSte-FW.v64",
     "gameId": "n64-ste-fw",
     "platform": "N64",
     "retroClient": true,
@@ -26103,7 +26103,7 @@ window.appData = [
       "ja": "Sting は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSTING.nes&name=Sting&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSTING.nes",
     "gameId": "nes-sting",
     "platform": "NES",
     "retroClient": true,
@@ -26126,7 +26126,7 @@ window.appData = [
       "ja": "Stomp The Slime は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FStomp%2520the%2520Slime%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Stomp%20The%20Slime&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FStomp%2520the%2520Slime%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-stomp-the-slime",
     "platform": "GBC",
     "retroClient": true,
@@ -26149,7 +26149,7 @@ window.appData = [
       "ja": "Streemerz Bundle は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FStreemerz_bundle.nes&name=Streemerz%20Bundle&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FStreemerz_bundle.nes",
     "gameId": "nes-streemerz-bundle",
     "platform": "NES",
     "retroClient": true,
@@ -26172,7 +26172,7 @@ window.appData = [
       "ja": "Streemerz V02 は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fstreemerz-v02.nes&name=Streemerz%20V02&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fstreemerz-v02.nes",
     "gameId": "nes-streemerz-v02",
     "platform": "NES",
     "retroClient": true,
@@ -26195,7 +26195,7 @@ window.appData = [
       "ja": "Stretch は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FStretch.NES&name=Stretch&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FStretch.NES",
     "gameId": "nes-stretch",
     "platform": "NES",
     "retroClient": true,
@@ -26234,7 +26234,7 @@ window.appData = [
       "ja": "Styx は Nintendo 64 のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fstyx.z64&name=Styx&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fstyx.z64",
     "gameId": "n64-styx",
     "platform": "N64",
     "retroClient": true,
@@ -26257,7 +26257,7 @@ window.appData = [
       "ja": "Styx (1) は Nintendo 64 のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fstyx%2520(1).z64&name=Styx%20(1)&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fstyx%2520(1).z64",
     "gameId": "n64-styx-1",
     "platform": "N64",
     "retroClient": true,
@@ -26280,7 +26280,7 @@ window.appData = [
       "ja": "Subby'S Place は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FSubby's%2520Place.gba&name=Subby'S%20Place&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FSubby's%2520Place.gba",
     "gameId": "gba-subby-s-place",
     "platform": "GBA",
     "retroClient": true,
@@ -26303,7 +26303,7 @@ window.appData = [
       "ja": "Sudoku は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsudoku.nes&name=Sudoku&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsudoku.nes",
     "gameId": "nes-sudoku",
     "platform": "NES",
     "retroClient": true,
@@ -26359,7 +26359,7 @@ window.appData = [
       "ja": "Summer は Nintendo 64 のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fsummer.z64&name=Summer&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fsummer.z64",
     "gameId": "n64-summer",
     "platform": "N64",
     "retroClient": true,
@@ -26382,7 +26382,7 @@ window.appData = [
       "ja": "Super Bomberman 2 by Rider (POM '99) は Nintendo 64 のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FSuper%2520Bomberman%25202%2520by%2520Rider%2520(POM%2520'99)%2520(PD).z64&name=Super%20Bomberman%202%20by%20Rider%20(POM%20'99)&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FSuper%2520Bomberman%25202%2520by%2520Rider%2520(POM%2520'99)%2520(PD).z64",
     "gameId": "n64-pd-super-bomberman-2-by-rider-pom-99",
     "platform": "N64",
     "retroClient": true,
@@ -26405,7 +26405,7 @@ window.appData = [
       "ja": "Super Boss Gaiden (J) (V1.2) は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FSuper%2520Boss%2520Gaiden%2520(J)%2520(V1.2).sfc&name=Super%20Boss%20Gaiden%20(J)%20(V1.2)&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FSuper%2520Boss%2520Gaiden%2520(J)%2520(V1.2).sfc",
     "gameId": "snes-super-boss-gaiden-j-v1-2",
     "platform": "SNES",
     "retroClient": true,
@@ -26428,7 +26428,7 @@ window.appData = [
       "ja": "Super Homebrew War は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsuper-homebrew-war.nes&name=Super%20Homebrew%20War&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsuper-homebrew-war.nes",
     "gameId": "nes-super-homebrew-war",
     "platform": "NES",
     "retroClient": true,
@@ -26451,7 +26451,7 @@ window.appData = [
       "ja": "Super Ninja A Tornpocket Production (Wip) (Y2Kode) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSuper%2520Ninja%2520-%2520a%2520TornPocket%2520Production%2520(WIP)%2520(Y2kode)%2520(PD)%2520%255BC%255D.gbc&name=Super%20Ninja%20A%20Tornpocket%20Production%20(Wip)%20(Y2Kode)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSuper%2520Ninja%2520-%2520a%2520TornPocket%2520Production%2520(WIP)%2520(Y2kode)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-super-ninja-a-tornpocket-production-wip-y2kode",
     "platform": "GBC",
     "retroClient": true,
@@ -26474,7 +26474,7 @@ window.appData = [
       "ja": "Super Nintendo Custom Mario Party 2 は Nintendo 64 のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FSuper%2520Nintendo%2520Custom%2520Mario%2520Party%25202.z64&name=Super%20Nintendo%20Custom%20Mario%20Party%202&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FSuper%2520Nintendo%2520Custom%2520Mario%2520Party%25202.z64",
     "gameId": "n64-super-nintendo-custom-mario-party-2",
     "platform": "N64",
     "retroClient": true,
@@ -26497,7 +26497,7 @@ window.appData = [
       "ja": "Super Sheep は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fsupersheeppsx-iso-no-emu%2Fsupersheep(psx-iso)-no-emu.zip&name=Super%20Sheep&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fsupersheeppsx-iso-no-emu%2Fsupersheep(psx-iso)-no-emu.zip",
     "gameId": "psx-ia-super-sheep",
     "platform": "PSX",
     "retroClient": true,
@@ -26536,7 +26536,7 @@ window.appData = [
       "ja": "Super Tilt Bro は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsuper-tilt-bro.nes&name=Super%20Tilt%20Bro&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsuper-tilt-bro.nes",
     "gameId": "nes-super-tilt-bro",
     "platform": "NES",
     "retroClient": true,
@@ -26559,7 +26559,7 @@ window.appData = [
       "ja": "Super Tilt Bro (E) は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSuper_Tilt_Bro_(E).nes&name=Super%20Tilt%20Bro%20(E)&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSuper_Tilt_Bro_(E).nes",
     "gameId": "nes-super-tilt-bro-e",
     "platform": "NES",
     "retroClient": true,
@@ -26582,7 +26582,7 @@ window.appData = [
       "ja": "Super Tilt Bro V4 %28E%29 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSuper_Tilt_Bro_v4_%252528E%252529.nes&name=Super%20Tilt%20Bro%20V4%20%2528E%2529&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSuper_Tilt_Bro_v4_%252528E%252529.nes",
     "gameId": "nes-super-tilt-bro-v4-28e-29",
     "platform": "NES",
     "retroClient": true,
@@ -26605,7 +26605,7 @@ window.appData = [
       "ja": "Supermarioclouds は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSuperMarioClouds.nes&name=Supermarioclouds&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSuperMarioClouds.nes",
     "gameId": "nes-supermarioclouds",
     "platform": "NES",
     "retroClient": true,
@@ -26628,7 +26628,7 @@ window.appData = [
       "ja": "Superoman は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsuperoman.nes&name=Superoman&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsuperoman.nes",
     "gameId": "nes-superoman",
     "platform": "NES",
     "retroClient": true,
@@ -26651,7 +26651,7 @@ window.appData = [
       "ja": "Superpainter V1.0 は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSuperPainter_v1.0.nes&name=Superpainter%20V1.0&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSuperPainter_v1.0.nes",
     "gameId": "nes-superpainter-v1-0",
     "platform": "NES",
     "retroClient": true,
@@ -26674,7 +26674,7 @@ window.appData = [
       "ja": "Superpakpak は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsuperpakpak.nes&name=Superpakpak&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsuperpakpak.nes",
     "gameId": "nes-superpakpak",
     "platform": "NES",
     "retroClient": true,
@@ -26697,7 +26697,7 @@ window.appData = [
       "ja": "Supersnake は GBA のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fsupersnake.gba&name=Supersnake&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fsupersnake.gba",
     "gameId": "gba-supersnake",
     "platform": "GBA",
     "retroClient": true,
@@ -26720,7 +26720,7 @@ window.appData = [
       "ja": "Superuwol は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsuperuwol.nes&name=Superuwol&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsuperuwol.nes",
     "gameId": "nes-superuwol",
     "platform": "NES",
     "retroClient": true,
@@ -26743,7 +26743,7 @@ window.appData = [
       "ja": "Survive Phantom Estate は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fphantom-estate-ldjam-version%2FPhantomEstate-LDJamVersion.zip&name=Survive%20Phantom%20Estate&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fphantom-estate-ldjam-version%2FPhantomEstate-LDJamVersion.zip",
     "gameId": "psx-ia-survive-phantom-estate",
     "platform": "PSX",
     "retroClient": true,
@@ -26766,7 +26766,7 @@ window.appData = [
       "ja": "Sworld (Lik Sang) は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSWorld%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc&name=Sworld%20(Lik%20Sang)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSWorld%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-sworld-lik-sang",
     "platform": "GBC",
     "retroClient": true,
@@ -26821,7 +26821,7 @@ window.appData = [
       "ja": "Tank Rush は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTank%2520Rush%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Tank%20Rush&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTank%2520Rush%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-tank-rush",
     "platform": "GBC",
     "retroClient": true,
@@ -26844,7 +26844,7 @@ window.appData = [
       "ja": "Tanks! は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTanks!%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Tanks!&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTanks!%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-tanks",
     "platform": "GBC",
     "retroClient": true,
@@ -26867,7 +26867,7 @@ window.appData = [
       "ja": "Targetblitz は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FTargetBlitz.nes&name=Targetblitz&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FTargetBlitz.nes",
     "gameId": "nes-targetblitz",
     "platform": "NES",
     "retroClient": true,
@@ -26890,7 +26890,7 @@ window.appData = [
       "ja": "Tarot は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftarot.nes&name=Tarot&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftarot.nes",
     "gameId": "nes-tarot",
     "platform": "NES",
     "retroClient": true,
@@ -26930,7 +26930,7 @@ window.appData = [
       "ja": "Tchou は Super Nintendo のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Ftchou.smc&name=Tchou&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Ftchou.smc",
     "gameId": "snes-tchou",
     "platform": "SNES",
     "retroClient": true,
@@ -26953,7 +26953,7 @@ window.appData = [
       "ja": "Tchouv2 は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Ftchouv2.smc&name=Tchouv2&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2Ftchouv2.smc",
     "gameId": "snes-tchouv2",
     "platform": "SNES",
     "retroClient": true,
@@ -27024,7 +27024,7 @@ window.appData = [
       "ja": "Tertrablox 2000 は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTertrablox%25202000%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Tertrablox%202000&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTertrablox%25202000%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-tertrablox-2000",
     "platform": "GBC",
     "retroClient": true,
@@ -27063,7 +27063,7 @@ window.appData = [
       "ja": "Test9 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FTEST9.NES&name=Test9&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FTEST9.NES",
     "gameId": "nes-test9",
     "platform": "NES",
     "retroClient": true,
@@ -27086,7 +27086,7 @@ window.appData = [
       "ja": "Test11 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FTEST11.NES&name=Test11&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FTEST11.NES",
     "gameId": "nes-test11",
     "platform": "NES",
     "retroClient": true,
@@ -27109,7 +27109,7 @@ window.appData = [
       "ja": "Test16 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FTEST16.NES&name=Test16&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FTEST16.NES",
     "gameId": "nes-test16",
     "platform": "NES",
     "retroClient": true,
@@ -27132,7 +27132,7 @@ window.appData = [
       "ja": "Tetris は GBA のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FTetris.gba&name=Tetris&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FTetris.gba",
     "gameId": "gba-tetris",
     "platform": "GBA",
     "retroClient": true,
@@ -27155,7 +27155,7 @@ window.appData = [
       "ja": "Tetris は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTetris%2520(PD)%2520%255BC%255D.gbc&name=Tetris&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTetris%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-tetris",
     "platform": "GBC",
     "retroClient": true,
@@ -27178,7 +27178,7 @@ window.appData = [
       "ja": "Tetris は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftetris.nes&name=Tetris&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftetris.nes",
     "gameId": "nes-tetris",
     "platform": "NES",
     "retroClient": true,
@@ -27201,7 +27201,7 @@ window.appData = [
       "ja": "Textlight Demo by Horizon64 は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FTextlight%2520Demo%2520by%2520Horizon64%2520(PD).z64&name=Textlight%20Demo%20by%20Horizon64&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FTextlight%2520Demo%2520by%2520Horizon64%2520(PD).z64",
     "gameId": "n64-pd-textlight-demo-by-horizon64",
     "platform": "N64",
     "retroClient": true,
@@ -27240,7 +27240,7 @@ window.appData = [
       "ja": "Tgun Forweb は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftgun_forweb.nes&name=Tgun%20Forweb&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftgun_forweb.nes",
     "gameId": "nes-tgun-forweb",
     "platform": "NES",
     "retroClient": true,
@@ -27263,7 +27263,7 @@ window.appData = [
       "ja": "Tgunii は Sega Genesis のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Ftgunii.smd&name=Tgunii&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Ftgunii.smd",
     "gameId": "gen-tgunii",
     "platform": "GEN",
     "retroClient": true,
@@ -27302,7 +27302,7 @@ window.appData = [
       "ja": "That'S Whack は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FThat's%2520Whack.nes&name=That'S%20Whack&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FThat's%2520Whack.nes",
     "gameId": "nes-that-s-whack",
     "platform": "NES",
     "retroClient": true,
@@ -27325,7 +27325,7 @@ window.appData = [
       "ja": "Thatswhack は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fthatswhack.nes&name=Thatswhack&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fthatswhack.nes",
     "gameId": "nes-thatswhack",
     "platform": "NES",
     "retroClient": true,
@@ -27364,7 +27364,7 @@ window.appData = [
       "ja": "The Invasion は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FThe%2520Invasion.nes&name=The%20Invasion&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FThe%2520Invasion.nes",
     "gameId": "nes-the-invasion",
     "platform": "NES",
     "retroClient": true,
@@ -27451,7 +27451,7 @@ window.appData = [
       "ja": "The Rise Of Amondus は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FThe%2520Rise%2520of%2520Amondus.nes&name=The%20Rise%20Of%20Amondus&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FThe%2520Rise%2520of%2520Amondus.nes",
     "gameId": "nes-the-rise-of-amondus",
     "platform": "NES",
     "retroClient": true,
@@ -27474,7 +27474,7 @@ window.appData = [
       "ja": "The Roots は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Froots-the-1999-hitmen-pd%2FRoots%252C%2520The%2520(1999)(Hitmen)(PD).zip&name=The%20Roots&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Froots-the-1999-hitmen-pd%2FRoots%252C%2520The%2520(1999)(Hitmen)(PD).zip",
     "gameId": "psx-ia-the-roots",
     "platform": "PSX",
     "retroClient": true,
@@ -27497,7 +27497,7 @@ window.appData = [
       "ja": "The Ultimate Collection 1 は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fultimate-collection-1-the-1998-hitmen-pd%2FUltimate%2520Collection%25201%252C%2520The%2520(1998)(Hitmen)(PD).zip&name=The%20Ultimate%20Collection%201&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fultimate-collection-1-the-1998-hitmen-pd%2FUltimate%2520Collection%25201%252C%2520The%2520(1998)(Hitmen)(PD).zip",
     "gameId": "psx-ia-the-ultimate-collection-1",
     "platform": "PSX",
     "retroClient": true,
@@ -27520,7 +27520,7 @@ window.appData = [
       "ja": "Theinvasion は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftheinvasion.nes&name=Theinvasion&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftheinvasion.nes",
     "gameId": "nes-theinvasion",
     "platform": "NES",
     "retroClient": true,
@@ -27543,7 +27543,7 @@ window.appData = [
       "ja": "Themadwizard は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fthemadwizard.nes&name=Themadwizard&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fthemadwizard.nes",
     "gameId": "nes-themadwizard",
     "platform": "NES",
     "retroClient": true,
@@ -27582,7 +27582,7 @@ window.appData = [
       "ja": "Theonewiththewalls は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftheonewiththewalls.nes&name=Theonewiththewalls&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftheonewiththewalls.nes",
     "gameId": "nes-theonewiththewalls",
     "platform": "NES",
     "retroClient": true,
@@ -27605,7 +27605,7 @@ window.appData = [
       "ja": "Thepathsofbridewell(Compo3) は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FThePathsofBridewell(Compo3).nes&name=Thepathsofbridewell(Compo3)&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FThePathsofBridewell(Compo3).nes",
     "gameId": "nes-thepathsofbridewell-compo3",
     "platform": "NES",
     "retroClient": true,
@@ -27628,7 +27628,7 @@ window.appData = [
       "ja": "Thewit は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fthewit.nes&name=Thewit&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fthewit.nes",
     "gameId": "nes-thewit",
     "platform": "NES",
     "retroClient": true,
@@ -27651,7 +27651,7 @@ window.appData = [
       "ja": "They Came From Outer Space [S] は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FThey%2520Came%2520from%2520Outer%2520Space%2520(PD)%2520%255BS%255D.gb&name=They%20Came%20From%20Outer%20Space%20%5BS%5D&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FThey%2520Came%2520from%2520Outer%2520Space%2520(PD)%2520%255BS%255D.gb",
     "gameId": "gb-they-came-from-outer-space-s",
     "platform": "GB",
     "retroClient": true,
@@ -27674,7 +27674,7 @@ window.appData = [
       "ja": "Thieves は Neo Geo のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=fbneo&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FTHIEVES.NGP&name=Thieves&platform=NEO&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=neocd&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FTHIEVES.NGP",
     "gameId": "neo-thieves",
     "platform": "NEO",
     "retroClient": true,
@@ -27697,7 +27697,7 @@ window.appData = [
       "ja": "Thrust (V13 02 2000) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FThrust%2520(V13-02-2000)%2520(PD)%2520%255BC%255D.gbc&name=Thrust%20(V13%2002%202000)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FThrust%2520(V13-02-2000)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-thrust-v13-02-2000",
     "platform": "GBC",
     "retroClient": true,
@@ -27720,7 +27720,7 @@ window.appData = [
       "ja": "Thrust Dx は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FThrust%2520DX%2520(PD)%2520%255BC%255D.gbc&name=Thrust%20Dx&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FThrust%2520DX%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-thrust-dx",
     "platform": "GBC",
     "retroClient": true,
@@ -27743,7 +27743,7 @@ window.appData = [
       "ja": "Thwaite は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fthwaite.nes&name=Thwaite&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fthwaite.nes",
     "gameId": "nes-thwaite",
     "platform": "NES",
     "retroClient": true,
@@ -27766,7 +27766,7 @@ window.appData = [
       "ja": "Tictactwop は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftictactwop.nes&name=Tictactwop&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftictactwop.nes",
     "gameId": "nes-tictactwop",
     "platform": "NES",
     "retroClient": true,
@@ -27789,7 +27789,7 @@ window.appData = [
       "ja": "Tictacxo は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftictacxo.nes&name=Tictacxo&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftictacxo.nes",
     "gameId": "nes-tictacxo",
     "platform": "NES",
     "retroClient": true,
@@ -27812,7 +27812,7 @@ window.appData = [
       "ja": "Tiger 1 は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftiger_1.nes&name=Tiger%201&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftiger_1.nes",
     "gameId": "nes-tiger-1",
     "platform": "NES",
     "retroClient": true,
@@ -27835,7 +27835,7 @@ window.appData = [
       "ja": "Tigerjenny は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftigerjenny.nes&name=Tigerjenny&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftigerjenny.nes",
     "gameId": "nes-tigerjenny",
     "platform": "NES",
     "retroClient": true,
@@ -27890,7 +27890,7 @@ window.appData = [
       "ja": "Tochi (Quang2000) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTochi%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc&name=Tochi%20(Quang2000)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTochi%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-tochi-quang2000",
     "platform": "GBC",
     "retroClient": true,
@@ -27945,7 +27945,7 @@ window.appData = [
       "ja": "Top Shelf Challenge は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTop%2520Shelf%2520Challenge%2520(PD)%2520%255BC%255D.gbc&name=Top%20Shelf%20Challenge&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTop%2520Shelf%2520Challenge%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-top-shelf-challenge",
     "platform": "GBC",
     "retroClient": true,
@@ -27968,7 +27968,7 @@ window.appData = [
       "ja": "Trabant 600 は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Ftrabant-600-2000-ntsc-pd%2FTrabant%2520600%2520(2000)(NTSC)(PD).zip&name=Trabant%20600&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Ftrabant-600-2000-ntsc-pd%2FTrabant%2520600%2520(2000)(NTSC)(PD).zip",
     "gameId": "psx-ia-trabant-600",
     "platform": "PSX",
     "retroClient": true,
@@ -28008,7 +28008,7 @@ window.appData = [
       "ja": "Trid Ball (Quang2000) は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTrid%2520Ball%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc&name=Trid%20Ball%20(Quang2000)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTrid%2520Ball%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-trid-ball-quang2000",
     "platform": "GBC",
     "retroClient": true,
@@ -28031,7 +28031,7 @@ window.appData = [
       "ja": "Tristar and Lightforce Quake Intro by Ayatollah & Mike は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：84/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FTristar%2520and%2520Lightforce%2520Quake%2520Intro%2520by%2520Ayatollah%2520%2526%2520Mike%2520(PD).z64&name=Tristar%20and%20Lightforce%20Quake%20Intro%20by%20Ayatollah%20%26%20Mike&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FTristar%2520and%2520Lightforce%2520Quake%2520Intro%2520by%2520Ayatollah%2520%2526%2520Mike%2520(PD).z64",
     "gameId": "n64-pd-tristar-and-lightforce-quake-intro-by-ayatollah-mike",
     "platform": "N64",
     "retroClient": true,
@@ -28054,7 +28054,7 @@ window.appData = [
       "ja": "Tronow は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Ftronow.smd&name=Tronow&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Ftronow.smd",
     "gameId": "gen-tronow",
     "platform": "GEN",
     "retroClient": true,
@@ -28077,7 +28077,7 @@ window.appData = [
       "ja": "TRSI Intro by Ayatollah (POM '99) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FTRSI%2520Intro%2520by%2520Ayatollah%2520(POM%2520'99)%2520(PD).z64&name=TRSI%20Intro%20by%20Ayatollah%20(POM%20'99)&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FTRSI%2520Intro%2520by%2520Ayatollah%2520(POM%2520'99)%2520(PD).z64",
     "gameId": "n64-pd-trsi-intro-by-ayatollah-pom-99",
     "platform": "N64",
     "retroClient": true,
@@ -28116,7 +28116,7 @@ window.appData = [
       "ja": "Tt64 は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Ftt64.z64&name=Tt64&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Ftt64.z64",
     "gameId": "n64-tt64",
     "platform": "N64",
     "retroClient": true,
@@ -28139,7 +28139,7 @@ window.appData = [
       "ja": "Ttt は Super Nintendo のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FTTT.SMC&name=Ttt&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FTTT.SMC",
     "gameId": "snes-ttt",
     "platform": "SNES",
     "retroClient": true,
@@ -28162,7 +28162,7 @@ window.appData = [
       "ja": "Ttxo は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fttxo.nes&name=Ttxo&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fttxo.nes",
     "gameId": "nes-ttxo",
     "platform": "NES",
     "retroClient": true,
@@ -28201,7 +28201,7 @@ window.appData = [
       "ja": "Turret Duty は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTurret%2520Duty%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Turret%20Duty&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTurret%2520Duty%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-turret-duty",
     "platform": "GBC",
     "retroClient": true,
@@ -28224,7 +28224,7 @@ window.appData = [
       "ja": "Tursi Final Compilation は PlayStation のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Funbenannt_202112%2FCompilation_Full.zip&name=Tursi%20Final%20Compilation&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Funbenannt_202112%2FCompilation_Full.zip",
     "gameId": "psx-ia-tursi-final-compilation",
     "platform": "PSX",
     "retroClient": true,
@@ -28263,7 +28263,7 @@ window.appData = [
       "ja": "Twindragons は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftwindragons.nes&name=Twindragons&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftwindragons.nes",
     "gameId": "nes-twindragons",
     "platform": "NES",
     "retroClient": true,
@@ -28286,7 +28286,7 @@ window.appData = [
       "ja": "Twintris は Nintendo 64 のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FTwintris.v64&name=Twintris&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FTwintris.v64",
     "gameId": "n64-twintris",
     "platform": "N64",
     "retroClient": true,
@@ -28309,7 +28309,7 @@ window.appData = [
       "ja": "Twintris by Twinsen (POM '98) は Nintendo 64 のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：95/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FTwintris%2520by%2520Twinsen%2520(POM%2520'98)%2520(PD).z64&name=Twintris%20by%20Twinsen%20(POM%20'98)&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FTwintris%2520by%2520Twinsen%2520(POM%2520'98)%2520(PD).z64",
     "gameId": "n64-pd-twintris-by-twinsen-pom-98",
     "platform": "N64",
     "retroClient": true,
@@ -28332,7 +28332,7 @@ window.appData = [
       "ja": "Twist (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTwist%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc&name=Twist%20(Bung%20V4)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTwist%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-twist-bung-v4",
     "platform": "GBC",
     "retroClient": true,
@@ -28355,7 +28355,7 @@ window.appData = [
       "ja": "Twocyclops は Sega Genesis のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Ftwocyclops.smd&name=Twocyclops&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Ftwocyclops.smd",
     "gameId": "gen-twocyclops",
     "platform": "GEN",
     "retroClient": true,
@@ -28378,7 +28378,7 @@ window.appData = [
       "ja": "Twocyclops Fight は Sega Genesis のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Ftwocyclops-fight.smd&name=Twocyclops%20Fight&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Ftwocyclops-fight.smd",
     "gameId": "gen-twocyclops-fight",
     "platform": "GEN",
     "retroClient": true,
@@ -28401,7 +28401,7 @@ window.appData = [
       "ja": "Ujn Wiggles は GBA のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fujn_wiggles.gba&name=Ujn%20Wiggles&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fujn_wiggles.gba",
     "gameId": "gba-ujn-wiggles",
     "platform": "GBA",
     "retroClient": true,
@@ -28424,7 +28424,7 @@ window.appData = [
       "ja": "Ultetris は Sega Genesis のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2FULTETRIS.smd&name=Ultetris&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2FULTETRIS.smd",
     "gameId": "gen-ultetris",
     "platform": "GEN",
     "retroClient": true,
@@ -28447,7 +28447,7 @@ window.appData = [
       "ja": "Ultima 3 は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FUltima%25203%2520by%2520Sven%2520Carlberg%2520V0.995%2520(PD)%2520%255BC%255D.gbc&name=Ultima%203&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FUltima%25203%2520by%2520Sven%2520Carlberg%2520V0.995%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-ultima-3-1075",
     "platform": "GBC",
     "retroClient": true,
@@ -28470,7 +28470,7 @@ window.appData = [
       "ja": "Ultima 3 は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FUltima%25203%2520by%2520Sven%2520Carlberg%2520V0.99x%2520(PD)%2520%255BC%255D.gbc&name=Ultima%203&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FUltima%25203%2520by%2520Sven%2520Carlberg%2520V0.99x%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-ultima-3-1076",
     "platform": "GBC",
     "retroClient": true,
@@ -28493,7 +28493,7 @@ window.appData = [
       "ja": "Ultima 3 は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FUltima%25203%2520by%2520Sven%2520Carlberg%2520V0.993%2520(PD)%2520%255BC%255D.gbc&name=Ultima%203&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FUltima%25203%2520by%2520Sven%2520Carlberg%2520V0.993%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-ultima-3",
     "platform": "GBC",
     "retroClient": true,
@@ -28516,7 +28516,7 @@ window.appData = [
       "ja": "Ultimatetetris は Sega Genesis のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fultimatetetris.smd&name=Ultimatetetris&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fultimatetetris.smd",
     "gameId": "gen-ultimatetetris",
     "platform": "GEN",
     "retroClient": true,
@@ -28539,7 +28539,7 @@ window.appData = [
       "ja": "Ultrafox 64 by Megahawks は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FUltrafox%252064%2520by%2520Megahawks%2520(PD).z64&name=Ultrafox%2064%20by%20Megahawks&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FUltrafox%252064%2520by%2520Megahawks%2520(PD).z64",
     "gameId": "n64-pd-ultrafox-64-by-megahawks",
     "platform": "N64",
     "retroClient": true,
@@ -28578,7 +28578,7 @@ window.appData = [
       "ja": "Unholy 2, The は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FUnholy%25202%252C%2520The%2520by%2520SkyBaby%2520(PD)%2520%255BC%255D.gbc&name=Unholy%202%2C%20The&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FUnholy%25202%252C%2520The%2520by%2520SkyBaby%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-unholy-2-the",
     "platform": "GBC",
     "retroClient": true,
@@ -28601,7 +28601,7 @@ window.appData = [
       "ja": "Uranus0Ev Fix は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Furanus0ev_fix.gba&name=Uranus0Ev%20Fix&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Furanus0ev_fix.gba",
     "gameId": "gba-uranus0ev-fix",
     "platform": "GBA",
     "retroClient": true,
@@ -28624,7 +28624,7 @@ window.appData = [
       "ja": "Uranus2 は GBA のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Furanus2.gba&name=Uranus2&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Furanus2.gba",
     "gameId": "gba-uranus2",
     "platform": "GBA",
     "retroClient": true,
@@ -28647,7 +28647,7 @@ window.appData = [
       "ja": "Uranuszero は GBA のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Furanuszero.gba&name=Uranuszero&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Furanuszero.gba",
     "gameId": "gba-uranuszero",
     "platform": "GBA",
     "retroClient": true,
@@ -28670,7 +28670,7 @@ window.appData = [
       "ja": "Utaco は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Futaco.nes&name=Utaco&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Futaco.nes",
     "gameId": "nes-utaco",
     "platform": "NES",
     "retroClient": true,
@@ -28693,7 +28693,7 @@ window.appData = [
       "ja": "Uwolquestformoney は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FUwolQuestForMoney.sfc&name=Uwolquestformoney&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FUwolQuestForMoney.sfc",
     "gameId": "snes-uwolquestformoney",
     "platform": "SNES",
     "retroClient": true,
@@ -28716,7 +28716,7 @@ window.appData = [
       "ja": "Video Poker は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FVideo%2520Poker%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Video%20Poker&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FVideo%2520Poker%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-video-poker",
     "platform": "GBC",
     "retroClient": true,
@@ -28739,7 +28739,7 @@ window.appData = [
       "ja": "Viewn64 は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fviewn64.v64&name=Viewn64&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fviewn64.v64",
     "gameId": "n64-viewn64",
     "platform": "N64",
     "retroClient": true,
@@ -28762,7 +28762,7 @@ window.appData = [
       "ja": "Vig2 Full は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FVig2-Full.nes&name=Vig2%20Full&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FVig2-Full.nes",
     "gameId": "nes-vig2-full",
     "platform": "NES",
     "retroClient": true,
@@ -28785,7 +28785,7 @@ window.appData = [
       "ja": "Vigd は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FVIGD.NES&name=Vigd&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FVIGD.NES",
     "gameId": "nes-vigd",
     "platform": "NES",
     "retroClient": true,
@@ -28808,7 +28808,7 @@ window.appData = [
       "ja": "Vigilanteninja は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fvigilanteninja.nes&name=Vigilanteninja&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fvigilanteninja.nes",
     "gameId": "nes-vigilanteninja",
     "platform": "NES",
     "retroClient": true,
@@ -28831,7 +28831,7 @@ window.appData = [
       "ja": "Vila Caldan Color は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FVila%2520Caldan%2520Color%2520(PD)%2520%255BC%255D.gbc&name=Vila%20Caldan%20Color&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FVila%2520Caldan%2520Color%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-vila-caldan-color",
     "platform": "GBC",
     "retroClient": true,
@@ -28854,7 +28854,7 @@ window.appData = [
       "ja": "Vilq は Sega Genesis のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fvilq.smd&name=Vilq&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fvilq.smd",
     "gameId": "gen-vilq",
     "platform": "GEN",
     "retroClient": true,
@@ -28877,7 +28877,7 @@ window.appData = [
       "ja": "Vilqadventure は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fvilqadventure.smd&name=Vilqadventure&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fvilqadventure.smd",
     "gameId": "gen-vilqadventure",
     "platform": "GEN",
     "retroClient": true,
@@ -28900,7 +28900,7 @@ window.appData = [
       "ja": "Violencepingouin は Sega Genesis のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fviolencepingouin.smd&name=Violencepingouin&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fviolencepingouin.smd",
     "gameId": "gen-violencepingouin",
     "platform": "GEN",
     "retroClient": true,
@@ -28923,7 +28923,7 @@ window.appData = [
       "ja": "Viper は Game Boy のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FViper%2520(Bung)%2520(PD).gb&name=Viper&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FViper%2520(Bung)%2520(PD).gb",
     "gameId": "gb-viper",
     "platform": "GB",
     "retroClient": true,
@@ -28946,7 +28946,7 @@ window.appData = [
       "ja": "Virtual Springfield Site Intro by Presten は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：82/100。"
     },
     "category": "apps",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FVirtual%2520Springfield%2520Site%2520Intro%2520by%2520Presten%2520(PD).z64&name=Virtual%20Springfield%20Site%20Intro%20by%20Presten&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FVirtual%2520Springfield%2520Site%2520Intro%2520by%2520Presten%2520(PD).z64",
     "gameId": "n64-pd-virtual-springfield-site-intro-by-presten",
     "platform": "N64",
     "retroClient": true,
@@ -28985,7 +28985,7 @@ window.appData = [
       "ja": "Virtuaworm は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fvirtuaworm.smd&name=Virtuaworm&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fvirtuaworm.smd",
     "gameId": "gen-virtuaworm",
     "platform": "GEN",
     "retroClient": true,
@@ -29008,7 +29008,7 @@ window.appData = [
       "ja": "Virtuaworm2 は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fvirtuaworm2.smd&name=Virtuaworm2&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fvirtuaworm2.smd",
     "gameId": "gen-virtuaworm2",
     "platform": "GEN",
     "retroClient": true,
@@ -29031,7 +29031,7 @@ window.appData = [
       "ja": "Viruscleaner は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fviruscleaner.nes&name=Viruscleaner&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fviruscleaner.nes",
     "gameId": "nes-viruscleaner",
     "platform": "NES",
     "retroClient": true,
@@ -29054,7 +29054,7 @@ window.appData = [
       "ja": "Voidblade は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fvoidblade.z64&name=Voidblade&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fvoidblade.z64",
     "gameId": "n64-voidblade",
     "platform": "N64",
     "retroClient": true,
@@ -29158,7 +29158,7 @@ window.appData = [
       "ja": "Voxide Psx は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FPSX%2Fvoxide-psx.zip&name=Voxide%20Psx&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FPSX%2Fvoxide-psx.zip",
     "gameId": "psx-voxide-psx",
     "platform": "PSX",
     "retroClient": true,
@@ -29213,7 +29213,7 @@ window.appData = [
       "ja": "Wackywilly は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fwackywilly.smd&name=Wackywilly&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fwackywilly.smd",
     "gameId": "gen-wackywilly",
     "platform": "GEN",
     "retroClient": true,
@@ -29236,7 +29236,7 @@ window.appData = [
       "ja": "Walk は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FWalk%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Walk&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FWalk%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-walk",
     "platform": "GBC",
     "retroClient": true,
@@ -29259,7 +29259,7 @@ window.appData = [
       "ja": "Wall は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fwall.nes&name=Wall&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fwall.nes",
     "gameId": "nes-wall",
     "platform": "NES",
     "retroClient": true,
@@ -29282,7 +29282,7 @@ window.appData = [
       "ja": "Wam は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FWAM.nes&name=Wam&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FWAM.nes",
     "gameId": "nes-wam",
     "platform": "NES",
     "retroClient": true,
@@ -29370,7 +29370,7 @@ window.appData = [
       "ja": "Wartris は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fwartris%2Fwartris.zip&name=Wartris&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fwartris%2Fwartris.zip",
     "gameId": "psx-ia-wartris",
     "platform": "PSX",
     "retroClient": true,
@@ -29393,7 +29393,7 @@ window.appData = [
       "ja": "Wartris++ は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fwartris_beta190819%2Fwartris%252B%252B_beta190819.zip&name=Wartris%2B%2B&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fwartris_beta190819%2Fwartris%252B%252B_beta190819.zip",
     "gameId": "psx-ia-wartris-2",
     "platform": "PSX",
     "retroClient": true,
@@ -29416,7 +29416,7 @@ window.appData = [
       "ja": "Water Basketball は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FWater%2520Basketball%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Water%20Basketball&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FWater%2520Basketball%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-water-basketball",
     "platform": "GBC",
     "retroClient": true,
@@ -29471,7 +29471,7 @@ window.appData = [
       "ja": "Wet Dreams Readme by Immortal (POM '99) は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：81/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FWet%2520Dreams%2520Readme%2520by%2520Immortal%2520(POM%2520'99)%2520(PD).z64&name=Wet%20Dreams%20Readme%20by%20Immortal%20(POM%20'99)&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FWet%2520Dreams%2520Readme%2520by%2520Immortal%2520(POM%2520'99)%2520(PD).z64",
     "gameId": "n64-pd-wet-dreams-readme-by-immortal-pom-99",
     "platform": "N64",
     "retroClient": true,
@@ -29494,7 +29494,7 @@ window.appData = [
       "ja": "Whackemon (Quang2000) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FWhackemon%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc&name=Whackemon%20(Quang2000)&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FWhackemon%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-whackemon-quang2000",
     "platform": "GBC",
     "retroClient": true,
@@ -29517,7 +29517,7 @@ window.appData = [
       "ja": "Whatremains 1.0 は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fwhatremains-1.0.nes&name=Whatremains%201.0&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fwhatremains-1.0.nes",
     "gameId": "nes-whatremains-1-0",
     "platform": "NES",
     "retroClient": true,
@@ -29540,7 +29540,7 @@ window.appData = [
       "ja": "Where's Derpy は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fwheres-derpy-ps1-port-by-gameblabla-v11%2Fwheres-derpy-ps1-port-by-gameblabla-v11.zip&name=Where's%20Derpy&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fwheres-derpy-ps1-port-by-gameblabla-v11%2Fwheres-derpy-ps1-port-by-gameblabla-v11.zip",
     "gameId": "psx-ia-where-s-derpy",
     "platform": "PSX",
     "retroClient": true,
@@ -29563,7 +29563,7 @@ window.appData = [
       "ja": "Willy Wonderworm は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FWilly%2520Wonderworm%2520(Bung)%2520(PD)%2520%255BC%255D.gbc&name=Willy%20Wonderworm&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FWilly%2520Wonderworm%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-willy-wonderworm",
     "platform": "GBC",
     "retroClient": true,
@@ -29719,7 +29719,7 @@ window.appData = [
       "ja": "Winpuz は GBA のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fwinpuz.gba&name=Winpuz&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fwinpuz.gba",
     "gameId": "gba-winpuz",
     "platform": "GBA",
     "retroClient": true,
@@ -29758,7 +29758,7 @@ window.appData = [
       "ja": "Wizard Of The Board 1 0 Ntsc は Nintendo 64 のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：83/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FWizard_of_the_Board_1_0_NTSC.z64&name=Wizard%20Of%20The%20Board%201%200%20Ntsc&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FWizard_of_the_Board_1_0_NTSC.z64",
     "gameId": "n64-wizard-of-the-board-1-0-ntsc",
     "platform": "N64",
     "retroClient": true,
@@ -29797,7 +29797,7 @@ window.appData = [
       "ja": "Wizards は GBA のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fwizards.gba&name=Wizards&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fwizards.gba",
     "gameId": "gba-wizards",
     "platform": "GBA",
     "retroClient": true,
@@ -29820,7 +29820,7 @@ window.appData = [
       "ja": "Wo Xiang Niao Niao は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：85/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fwo-xiang-niao-niao.nes&name=Wo%20Xiang%20Niao%20Niao&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fwo-xiang-niao-niao.nes",
     "gameId": "nes-wo-xiang-niao-niao",
     "platform": "NES",
     "retroClient": true,
@@ -29843,7 +29843,7 @@ window.appData = [
       "ja": "Wolf64 は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fwolf64.v64&name=Wolf64&platform=N64&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fwolf64.v64",
     "gameId": "n64-wolf64",
     "platform": "N64",
     "retroClient": true,
@@ -29898,7 +29898,7 @@ window.appData = [
       "ja": "Wolfling14 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fwolfling14.nes&name=Wolfling14&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fwolfling14.nes",
     "gameId": "nes-wolfling14",
     "platform": "NES",
     "retroClient": true,
@@ -29921,7 +29921,7 @@ window.appData = [
       "ja": "Wondertopia は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：90/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FWonderTopia%2520(PD)%2520%255BC%255D.gbc&name=Wondertopia&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FWonderTopia%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-wondertopia",
     "platform": "GBC",
     "retroClient": true,
@@ -29960,7 +29960,7 @@ window.appData = [
       "ja": "Work Master Bios 2.2 は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FWork%2520Master%2520BIOS%25202.2%2520(PD)%2520%255BC%255D.gbc&name=Work%20Master%20Bios%202.2&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FWork%2520Master%2520BIOS%25202.2%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-work-master-bios-2-2",
     "platform": "GBC",
     "retroClient": true,
@@ -29983,7 +29983,7 @@ window.appData = [
       "ja": "Work Master V1.00 Multitask Os For Gameboy は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：84/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FWork%2520Master%2520v1.00%2520-%2520Multitask%2520OS%2520for%2520Gameboy%2520(PD)%2520%255BC%255D.gbc&name=Work%20Master%20V1.00%20Multitask%20Os%20For%20Gameboy&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FWork%2520Master%2520v1.00%2520-%2520Multitask%2520OS%2520for%2520Gameboy%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-work-master-v1-00-multitask-os-for-gameboy",
     "platform": "GBC",
     "retroClient": true,
@@ -30022,7 +30022,7 @@ window.appData = [
       "ja": "Wraith は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fwraith.nes&name=Wraith&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fwraith.nes",
     "gameId": "nes-wraith",
     "platform": "NES",
     "retroClient": true,
@@ -30061,7 +30061,7 @@ window.appData = [
       "ja": "Wrecking Balls (Wip) は NES のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FWrecking%2520Balls%2520(WIP).nes&name=Wrecking%20Balls%20(Wip)&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FWrecking%2520Balls%2520(WIP).nes",
     "gameId": "nes-wrecking-balls-wip",
     "platform": "NES",
     "retroClient": true,
@@ -30116,7 +30116,7 @@ window.appData = [
       "ja": "X-Flash は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：10 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Funbenannt_20211205%2Fxflashcd.zip&name=X-Flash&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Funbenannt_20211205%2Fxflashcd.zip",
     "gameId": "psx-ia-x-flash",
     "platform": "PSX",
     "retroClient": true,
@@ -30203,7 +30203,7 @@ window.appData = [
       "ja": "Xevious Millennium は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FXevious%2520Millennium%2520(PD)%2520%255BC%255D.gbc&name=Xevious%20Millennium&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FXevious%2520Millennium%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-xevious-millennium",
     "platform": "GBC",
     "retroClient": true,
@@ -30226,7 +30226,7 @@ window.appData = [
       "ja": "Xfade は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fxfade.gba&name=Xfade&platform=GBA&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fxfade.gba",
     "gameId": "gba-xfade",
     "platform": "GBA",
     "retroClient": true,
@@ -30249,7 +30249,7 @@ window.appData = [
       "ja": "Xmas2000 は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FXmas2000%2520(PD)%2520%255BC%255D.gbc&name=Xmas2000&platform=GBC&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FXmas2000%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-xmas2000",
     "platform": "GBC",
     "retroClient": true,
@@ -30272,7 +30272,7 @@ window.appData = [
       "ja": "Xmas2001 は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FXMAS2001.NES&name=Xmas2001&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FXMAS2001.NES",
     "gameId": "nes-xmas2001",
     "platform": "NES",
     "retroClient": true,
@@ -30311,7 +30311,7 @@ window.appData = [
       "ja": "Xump2 は Sega Genesis のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：89/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fxump2.smd&name=Xump2&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fxump2.smd",
     "gameId": "gen-xump2",
     "platform": "GEN",
     "retroClient": true,
@@ -30334,7 +30334,7 @@ window.appData = [
       "ja": "Yar'S Revenge The Quotile Ultimatum は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FYar's%2520Revenge%2520-%2520The%2520Quotile%2520Ultimatum%2520(PD).gb&name=Yar'S%20Revenge%20The%20Quotile%20Ultimatum&platform=GB&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FYar's%2520Revenge%2520-%2520The%2520Quotile%2520Ultimatum%2520(PD).gb",
     "gameId": "gb-yar-s-revenge-the-quotile-ultimatum",
     "platform": "GB",
     "retroClient": true,
@@ -30357,7 +30357,7 @@ window.appData = [
       "ja": "Yarmico は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fyarmico%2Fyarmico-4bit-16-colors-SCEI-PlayStation.zip&name=Yarmico&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fyarmico%2Fyarmico-4bit-16-colors-SCEI-PlayStation.zip",
     "gameId": "psx-ia-yarmico",
     "platform": "PSX",
     "retroClient": true,
@@ -30380,7 +30380,7 @@ window.appData = [
       "ja": "Yarmico2 は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FYarmico2%2Fyarmico2.zip&name=Yarmico2&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FYarmico2%2Fyarmico2.zip",
     "gameId": "psx-ia-yarmico2",
     "platform": "PSX",
     "retroClient": true,
@@ -30403,7 +30403,7 @@ window.appData = [
       "ja": "Yopaz IceStar は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fyopazicestar-1%2Fyopazicestar-1.zip&name=Yopaz%20IceStar&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fyopazicestar-1%2Fyopazicestar-1.zip",
     "gameId": "psx-ia-yopaz-icestar",
     "platform": "PSX",
     "retroClient": true,
@@ -30426,7 +30426,7 @@ window.appData = [
       "ja": "Youareinsignificant は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FYouAreInsignificant.nes&name=Youareinsignificant&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FYouAreInsignificant.nes",
     "gameId": "nes-youareinsignificant",
     "platform": "NES",
     "retroClient": true,
@@ -30481,7 +30481,7 @@ window.appData = [
       "ja": "Yume Nikki Ps1 Ps1 は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FPSX%2Fyume-nikki-ps1-ps1.zip&name=Yume%20Nikki%20Ps1%20Ps1&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FPSX%2Fyume-nikki-ps1-ps1.zip",
     "gameId": "psx-yume-nikki-ps1-ps1",
     "platform": "PSX",
     "retroClient": true,
@@ -30504,7 +30504,7 @@ window.appData = [
       "ja": "Yun は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fyun.nes&name=Yun&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fyun.nes",
     "gameId": "nes-yun",
     "platform": "NES",
     "retroClient": true,
@@ -30527,7 +30527,7 @@ window.appData = [
       "ja": "zblast は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fzblast%2Fpsxzb.zip&name=zblast&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fzblast%2Fpsxzb.zip",
     "gameId": "psx-ia-zblast",
     "platform": "PSX",
     "retroClient": true,
@@ -30550,7 +30550,7 @@ window.appData = [
       "ja": "Zcp Standalone は NES のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
     },
     "category": "rts",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fzcp-standalone.nes&name=Zcp%20Standalone&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fzcp-standalone.nes",
     "gameId": "nes-zcp-standalone",
     "platform": "NES",
     "retroClient": true,
@@ -30573,7 +30573,7 @@ window.appData = [
       "ja": "Zd2Yr は Super Nintendo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FZD2YR.SMC&name=Zd2Yr&platform=SNES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FZD2YR.SMC",
     "gameId": "snes-zd2yr",
     "platform": "SNES",
     "retroClient": true,
@@ -30612,7 +30612,7 @@ window.appData = [
       "ja": "Zero2 は Sega Genesis のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：87/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fzero2.smd&name=Zero2&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fzero2.smd",
     "gameId": "gen-zero2",
     "platform": "GEN",
     "retroClient": true,
@@ -30635,7 +30635,7 @@ window.appData = [
       "ja": "Zerotol は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
     "category": "multimedia",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2FZEROTOL.smd&name=Zerotol&platform=GEN&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2FZEROTOL.smd",
     "gameId": "gen-zerotol",
     "platform": "GEN",
     "retroClient": true,
@@ -30658,7 +30658,7 @@ window.appData = [
       "ja": "Zooming Secretary は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FZooming_Secretary.nes&name=Zooming%20Secretary&platform=NES&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FZooming_Secretary.nes",
     "gameId": "nes-zooming-secretary",
     "platform": "NES",
     "retroClient": true,
@@ -30681,7 +30681,7 @@ window.appData = [
       "ja": "Капитан Пронин: Один против всех は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fcaptain-pronin%2Fcaptain-pronin.zip&name=%D0%9A%D0%B0%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%20%D0%9F%D1%80%D0%BE%D0%BD%D0%B8%D0%BD%3A%20%D0%9E%D0%B4%D0%B8%D0%BD%20%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%20%D0%B2%D1%81%D0%B5%D1%85&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fcaptain-pronin%2Fcaptain-pronin.zip",
     "gameId": "psx-ia-captain-pronin",
     "platform": "PSX",
     "retroClient": true,
@@ -30704,7 +30704,7 @@ window.appData = [
       "ja": "Ну, погоди! は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
     },
     "category": "games",
-    "link": "https://ifilex.github.io/WineBOX-Store/emulator.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnu-pogodi-11%2FNuPogodi_11.zip&name=%D0%9D%D1%83%2C%20%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B8!&platform=PSX&hideTouch=1",
+    "link": "https://binbashbanana.github.io/webretro/?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnu-pogodi-11%2FNuPogodi_11.zip",
     "gameId": "psx-ia-nu-pogodi-11",
     "platform": "PSX",
     "retroClient": true,
