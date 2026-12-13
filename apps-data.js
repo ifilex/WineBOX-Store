@@ -830,29 +830,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Akiretris/PSX",
-    "image": "https://archive.org/download/akiretris_psx_demo1/aki.PNG",
-    "description": {
-      "es": "Akiretris/PSX es un juego de puzzle y encaje espacial estilo Tetris para PlayStation creado por Akirahedgehog, Tails92, DarkWarrior (2008), verificado en formato .ZIP compatible. (Homebrew version of Tetris for PlayStation 1.) Impacto cognitivo: entrena la rotación mental, la planificación ejecutiva anticipatoria, la memoria visoespacial y el freno inhibitorio frente a decisiones impulsivas. Enfoque cognitivo: planificacion_ejecutiva. Sesión recomendada: 15 min. Puntuación cognitiva: 91/100.",
-      "en": "Akiretris/PSX is a PlayStation homebrew game. Cognitive focus: planificacion_ejecutiva. Recommended session: 15 minutes. Cognitive score: 91/100.",
-      "fr": "Akiretris/PSX est un jeu homebrew PlayStation. Axe cognitif : planificacion_ejecutiva. Session recommandée : 15 minutes. Score cognitif : 91/100.",
-      "de": "Akiretris/PSX ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: planificacion_ejecutiva. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 91/100.",
-      "pt": "Akiretris/PSX é um jogo homebrew de PlayStation. Foco cognitivo: planificacion_ejecutiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 91/100.",
-      "ru": "Akiretris/PSX — homebrew-игра для PlayStation. Когнитивный акцент: planificacion_ejecutiva. Рекомендуемая сессия: 15 минут. Когнитивный балл: 91/100.",
-      "zh": "Akiretris/PSX 是一款 PlayStation homebrew 游戏。认知重点：planificacion_ejecutiva。建议每次 15 分钟。认知评分：91/100。",
-      "ja": "Akiretris/PSX は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：91/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fakiretris_psx_demo1%2Fakiretris_psx_demo1.zip",
-    "gameId": "psx-ia-akiretris-psx",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 91,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Aladdin",
     "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Game_Boy_Advance@master/Named_Snaps/Aladdin%20(USA)%20(En%2CFr%2CDe%2CEs).png",
     "description": {
@@ -1280,29 +1257,6 @@ window.appData = [
     "platform": "GBC",
     "retroClient": true,
     "score": 83,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Another World / Out of this World (rawpsx)",
-    "image": "https://archive.org/download/rawpsx_demo/00cover_itemimage.jpg",
-    "description": {
-      "es": "Another World / Out of this World (rawpsx) es un port jugable del clásico de aventura y puzles ambientales para PlayStation creado por fgsfdsfgs (2001), verificado en formato .ZIP compatible. (Port of the engine used in Another World / Out of this World. This iso contains the playable demo only. Source and updates can be found at: https://github.com/fgsfdsfgs/rawpsx) Impacto cognitivo: fortalece la coordinación motora fina, el aprendizaje adaptativo por ensayo y error, la anticipación espacial y la tolerancia a la frustración. Enfoque cognitivo: flexibilidad cognitiva. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Another World / Out of this World (rawpsx) is a PlayStation homebrew game. Cognitive focus: cognitive flexibility. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Another World / Out of this World (rawpsx) est un jeu homebrew PlayStation. Axe cognitif : flexibilité cognitive. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Another World / Out of this World (rawpsx) ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: kognitive Flexibilität. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Another World / Out of this World (rawpsx) é um jogo homebrew de PlayStation. Foco cognitivo: flexibilidade cognitiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Another World / Out of this World (rawpsx) — homebrew-игра для PlayStation. Когнитивный акцент: когнитивная гибкость. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Another World / Out of this World (rawpsx) 是一款 PlayStation homebrew 游戏。认知重点：认知灵活性。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Another World / Out of this World (rawpsx) は PlayStation のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Frawpsx_demo%2Frawpsx_demo.zip",
-    "gameId": "psx-ia-another-world-out-of-this-world-rawpsx",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 86,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -6578,29 +6532,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Dash (Net Yaroze PSX)",
-    "image": "https://archive.org/download/games-by-OLEONE/Screenshot%20from%202023-01-24%2021-38-56.png",
-    "description": {
-      "es": "Dash (Net Yaroze PSX) es un juego arcade de conducción y navegación dinámica para PlayStation creado por Ramon De Abreu Ventoso (1998), verificado en formato .ZIP compatible. (Ramon's homepage was: http://www.netyaroze-europe.com/~oleone/ One on One (hero) Info: One on One by OLEONE.txt Source: hero-20230114T014929Z-001.zip cue/bin (SCEE PAL): One on One by OLEONE.zip Video: https://...) Impacto cognitivo: entrena la atención selectiva sobre blancos móviles, el control de impulsos motores y la regulación emocional bajo ritmo dinámico moderado. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Dash (Net Yaroze PSX) is a PlayStation homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Dash (Net Yaroze PSX) est un jeu homebrew PlayStation. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Dash (Net Yaroze PSX) ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Dash (Net Yaroze PSX) é um jogo homebrew de PlayStation. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Dash (Net Yaroze PSX) — homebrew-игра для PlayStation. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Dash (Net Yaroze PSX) 是一款 PlayStation homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Dash (Net Yaroze PSX) は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fgames-by-OLEONE%2FDash%2520by%2520OLEONE.zip",
-    "gameId": "psx-ia-dash-net-yaroze-psx",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Dave",
     "image": "https://ifilex.github.io/WineBOX-Store/box/dave.jpg",
     "description": {
@@ -7486,29 +7417,6 @@ window.appData = [
     "platform": "NES",
     "retroClient": true,
     "score": 89,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Dragon's Lair Trilogy (PSX Homebrew)",
-    "image": "https://archive.org/download/PSX_Homebrew_Dragons_Lair_Trilogy/00cover_itemimage.JPG",
-    "description": {
-      "es": "Dragon's Lair Trilogy (PSX Homebrew) es un juego homebrew de lógica, memoria visoespacial y resolución secuencial para PlayStation creado por Comunidad Homebrew PSX (2024), verificado en formato .ZIP compatible. (This is a homebrew port of Dragon's Lair Trilogy for the first PlayStation developed in the year 2024. This is no cancelled beta or leaked prototype. If you see pirates selling \"limited editions\", \"reproduction...) Impacto cognitivo: entrena la rotación mental, la planificación ejecutiva anticipatoria, la memoria visoespacial y el freno inhibitorio frente a decisiones impulsivas. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 91/100.",
-      "en": "Dragon's Lair Trilogy (PSX Homebrew) is a PlayStation homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 91/100.",
-      "fr": "Dragon's Lair Trilogy (PSX Homebrew) est un jeu homebrew PlayStation. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 91/100.",
-      "de": "Dragon's Lair Trilogy (PSX Homebrew) ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 91/100.",
-      "pt": "Dragon's Lair Trilogy (PSX Homebrew) é um jogo homebrew de PlayStation. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 91/100.",
-      "ru": "Dragon's Lair Trilogy (PSX Homebrew) — homebrew-игра для PlayStation. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 91/100.",
-      "zh": "Dragon's Lair Trilogy (PSX Homebrew) 是一款 PlayStation homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：91/100。",
-      "ja": "Dragon's Lair Trilogy (PSX Homebrew) は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FPSX_Homebrew_Dragons_Lair_Trilogy%2FPSX%2520Dragons%2520Lair%2520Trilogy.zip",
-    "gameId": "psx-ia-dragon-s-lair-trilogy-psx-homebrew",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 91,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -12413,29 +12321,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "He-Run-PSX",
-    "image": "https://archive.org/download/He-Run-PSX/Unbenannt.PNG",
-    "description": {
-      "es": "He-Run-PSX es un juego de plataformas de precisión y coordinación espacial para PlayStation creado por emymin (2021), verificado en formato .ZIP compatible. Impacto cognitivo: fortalece la coordinación motora fina, el aprendizaje adaptativo por ensayo y error, la anticipación espacial y la tolerancia a la frustración. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "He-Run-PSX is a PlayStation homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "He-Run-PSX est un jeu homebrew PlayStation. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "He-Run-PSX ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "He-Run-PSX é um jogo homebrew de PlayStation. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "He-Run-PSX — homebrew-игра для PlayStation. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "He-Run-PSX 是一款 PlayStation homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "He-Run-PSX は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FHe-Run-PSX%2FHERUN.zip",
-    "gameId": "psx-ia-he-run-psx",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Headship",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sega-Genesis-Mod2-Set.jpg/960px-Sega-Genesis-Mod2-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -13164,29 +13049,6 @@ window.appData = [
     "platform": "NES",
     "retroClient": true,
     "score": 84,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Invs (Net Yaroze PSX)",
-    "image": "https://archive.org/download/palpalpalpal-net-yaroze-playstation-games/invs-0.png",
-    "description": {
-      "es": "Invs (Net Yaroze PSX) es un título arcade de acción, puntería y reflejos controlados para PlayStation creado por palpalpalpal (2002), verificado en formato .ZIP compatible. (Bootable PlayStation cue/bin Signed SCEE (EU/UK/PAL regions) Videogames Invs (video) Samsaric Asymptotes (video) By http://palpalpalpal.free.fr/) Impacto cognitivo: entrena la atención selectiva sobre blancos móviles, el control de impulsos motores y la regulación emocional bajo ritmo dinámico moderado. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Invs (Net Yaroze PSX) is a PlayStation homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Invs (Net Yaroze PSX) est un jeu homebrew PlayStation. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Invs (Net Yaroze PSX) ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Invs (Net Yaroze PSX) é um jogo homebrew de PlayStation. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Invs (Net Yaroze PSX) — homebrew-игра для PlayStation. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Invs (Net Yaroze PSX) 是一款 PlayStation homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Invs (Net Yaroze PSX) は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpalpalpalpal-net-yaroze-playstation-games%2FInvs.zip",
-    "gameId": "psx-ia-invs-net-yaroze-psx",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 86,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -17397,29 +17259,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Mud 'N' Blood (Net Yaroze PSX)",
-    "image": "https://archive.org/download/net-yaroze-games-by-nick-ferguson/mudblud1.JPG",
-    "description": {
-      "es": "Mud 'N' Blood (Net Yaroze PSX) es un juego de plataformas de precisión y coordinación espacial para PlayStation creado por Nick Ferguson (1998), verificado en formato .ZIP compatible. (Net Yaroze games by Nick Ferguson http://www.netyaroze-europe.com/~rookie1/ Nick is a great writer, funny and informative, even in his source code! He wrote a diary detailing how he learnt C and made his games....) Impacto cognitivo: fortalece la coordinación motora fina, el aprendizaje adaptativo por ensayo y error, la anticipación espacial y la tolerancia a la frustración. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Mud 'N' Blood (Net Yaroze PSX) is a PlayStation homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Mud 'N' Blood (Net Yaroze PSX) est un jeu homebrew PlayStation. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Mud 'N' Blood (Net Yaroze PSX) ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Mud 'N' Blood (Net Yaroze PSX) é um jogo homebrew de PlayStation. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Mud 'N' Blood (Net Yaroze PSX) — homebrew-игра для PlayStation. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Mud 'N' Blood (Net Yaroze PSX) 是一款 PlayStation homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Mud 'N' Blood (Net Yaroze PSX) は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnet-yaroze-games-by-nick-ferguson%2FMUD-N-BLOOD_SCEE-CUE-BIN.zip",
-    "gameId": "psx-ia-mud-n-blood-net-yaroze-psx",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Multi Puzzle",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/multi-puzzle/Multi%20Puzzle%20(PD).png",
     "description": {
@@ -19078,29 +18917,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Nyan Cat PSX",
-    "image": "https://archive.org/download/nyan_cat_PSX/Unbenannt.PNG",
-    "description": {
-      "es": "Nyan Cat PSX es una producción musical rítmica e interactiva para PlayStation creado por Haunted (2012), verificado en formato .ZIP compatible. Impacto cognitivo: fortalece la sincronización auditivo-motora, el procesamiento secuencial de patrones rítmicos y la regulación afectiva que reduce la rumiación ansiosa. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "Nyan Cat PSX is a PlayStation homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "Nyan Cat PSX est un jeu homebrew PlayStation. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "Nyan Cat PSX ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Nyan Cat PSX é um jogo homebrew de PlayStation. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Nyan Cat PSX — homebrew-игра для PlayStation. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "Nyan Cat PSX 是一款 PlayStation homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "Nyan Cat PSX は PlayStation のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "multimedia",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fnyan_cat_PSX%2Fnyan_cat_PSX.zip",
-    "gameId": "psx-ia-nyan-cat-psx",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Nyorai",
     "image": "https://archive.org/download/nyorai/00cover_itemimage.jpg",
     "description": {
@@ -19419,29 +19235,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/omf.html"
   },
   {
-    "name": "One on One (Net Yaroze PSX)",
-    "image": "https://archive.org/download/games-by-OLEONE/Screenshot%20from%202023-01-24%2021-40-28.png",
-    "description": {
-      "es": "One on One (Net Yaroze PSX) es un título arcade de acción, puntería y reflejos controlados para PlayStation creado por Ramon De Abreu Ventoso (1998), verificado en formato .ZIP compatible. (Ramon's homepage was: http://www.netyaroze-europe.com/~oleone/ One on One (hero) Info: One on One by OLEONE.txt Source: hero-20230114T014929Z-001.zip cue/bin (SCEE PAL): One on One by OLEONE.zip Video: https://...) Impacto cognitivo: entrena la atención selectiva sobre blancos móviles, el control de impulsos motores y la regulación emocional bajo ritmo dinámico moderado. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "One on One (Net Yaroze PSX) is a PlayStation homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "One on One (Net Yaroze PSX) est un jeu homebrew PlayStation. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "One on One (Net Yaroze PSX) ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "One on One (Net Yaroze PSX) é um jogo homebrew de PlayStation. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "One on One (Net Yaroze PSX) — homebrew-игра для PlayStation. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "One on One (Net Yaroze PSX) 是一款 PlayStation homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "One on One (Net Yaroze PSX) は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fgames-by-OLEONE%2FOne%2520on%2520One%2520by%2520OLEONE.zip",
-    "gameId": "psx-ia-one-on-one-net-yaroze-psx",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Ooga",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sega-Genesis-Mod2-Set.jpg/960px-Sega-Genesis-Mod2-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -19518,29 +19311,6 @@ window.appData = [
     },
     "category": "rts",
     "link": "https://pelya.github.io/openttd-touch-webapp/openttd.html"
-  },
-  {
-    "name": "Open95Keygen PSX",
-    "image": "https://archive.org/download/open95keygen-psx_1.0_jp/Unbenannt.PNG",
-    "description": {
-      "es": "Open95Keygen PSX es una utilidad técnica y herramienta de diagnóstico o gestión para PlayStation creado por Alex Free (2021), verificado en formato .ZIP compatible. (Playstation 1 homebrew program that generates random valid Product Keys (both OEM and Retail types) for Microsoft's Windows 95 and Windows NT 4.0.) Impacto cognitivo: entrena el seguimiento secuencial de procedimientos técnicos, lectura estructurada y verificación atencional de parámetros. Enfoque cognitivo: planificacion_ejecutiva. Sesión recomendada: 10 min. Puntuación cognitiva: 78/100.",
-      "en": "Open95Keygen PSX is a PlayStation homebrew game. Cognitive focus: planificacion_ejecutiva. Recommended session: 10 minutes. Cognitive score: 78/100.",
-      "fr": "Open95Keygen PSX est un jeu homebrew PlayStation. Axe cognitif : planificacion_ejecutiva. Session recommandée : 10 minutes. Score cognitif : 78/100.",
-      "de": "Open95Keygen PSX ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: planificacion_ejecutiva. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 78/100.",
-      "pt": "Open95Keygen PSX é um jogo homebrew de PlayStation. Foco cognitivo: planificacion_ejecutiva. Sessão recomendada: 10 minutos. Pontuação cognitiva: 78/100.",
-      "ru": "Open95Keygen PSX — homebrew-игра для PlayStation. Когнитивный акцент: planificacion_ejecutiva. Рекомендуемая сессия: 10 минут. Когнитивный балл: 78/100.",
-      "zh": "Open95Keygen PSX 是一款 PlayStation homebrew 游戏。认知重点：planificacion_ejecutiva。建议每次 10 分钟。认知评分：78/100。",
-      "ja": "Open95Keygen PSX は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：10 分。認知スコア：78/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fopen95keygen-psx_1.0_jp%2Fopen95keygen-psx_1.0_us.zip",
-    "gameId": "psx-ia-open95keygen-psx",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 78,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
   },
   {
     "name": "OpenBSD 6.6",
@@ -21660,121 +21430,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "PSX (PS1) BIOS Dumper",
-    "image": "https://archive.org/download/bios.-dumper.-2.6/Unbenannt.PNG",
-    "description": {
-      "es": "PSX (PS1) BIOS Dumper es una utilidad técnica y herramienta de diagnóstico o gestión para PlayStation creado por ShendoXT (2013), verificado en formato .ZIP compatible. Impacto cognitivo: entrena el seguimiento secuencial de procedimientos técnicos, lectura estructurada y verificación atencional de parámetros. Enfoque cognitivo: planificacion_ejecutiva. Sesión recomendada: 10 min. Puntuación cognitiva: 78/100.",
-      "en": "PSX (PS1) BIOS Dumper is a PlayStation homebrew game. Cognitive focus: planificacion_ejecutiva. Recommended session: 10 minutes. Cognitive score: 78/100.",
-      "fr": "PSX (PS1) BIOS Dumper est un jeu homebrew PlayStation. Axe cognitif : planificacion_ejecutiva. Session recommandée : 10 minutes. Score cognitif : 78/100.",
-      "de": "PSX (PS1) BIOS Dumper ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: planificacion_ejecutiva. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 78/100.",
-      "pt": "PSX (PS1) BIOS Dumper é um jogo homebrew de PlayStation. Foco cognitivo: planificacion_ejecutiva. Sessão recomendada: 10 minutos. Pontuação cognitiva: 78/100.",
-      "ru": "PSX (PS1) BIOS Dumper — homebrew-игра для PlayStation. Когнитивный акцент: planificacion_ejecutiva. Рекомендуемая сессия: 10 минут. Когнитивный балл: 78/100.",
-      "zh": "PSX (PS1) BIOS Dumper 是一款 PlayStation homebrew 游戏。认知重点：planificacion_ejecutiva。建议每次 10 分钟。认知评分：78/100。",
-      "ja": "PSX (PS1) BIOS Dumper は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：10 分。認知スコア：78/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fbios.-dumper.-2.6%2FBIOS.Dumper.2.6.zip",
-    "gameId": "psx-ia-psx-ps1-bios-dumper",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 78,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "PSX CHIP-8",
-    "image": "https://archive.org/download/psx_chip8_v1/HASH-7A9CCAF6AF655345_2021-11-28_08-35-59.png",
-    "description": {
-      "es": "PSX CHIP-8 es un entorno de emulación e intérprete retro ejecutado sobre hardware PlayStation creado por Giuseppe Gatta (nextvolume/tails92) (2011), verificado en formato .ZIP compatible. (Chip-8 emulator for PlayStation.) Impacto cognitivo: promueve la flexibilidad cognitiva y la memoria de trabajo mediante sistemas clásicos de 8 bits de baja saturación visual. Enfoque cognitivo: flexibilidad cognitiva. Sesión recomendada: 15 min. Puntuación cognitiva: 83/100.",
-      "en": "PSX CHIP-8 is a PlayStation homebrew game. Cognitive focus: cognitive flexibility. Recommended session: 15 minutes. Cognitive score: 83/100.",
-      "fr": "PSX CHIP-8 est un jeu homebrew PlayStation. Axe cognitif : flexibilité cognitive. Session recommandée : 15 minutes. Score cognitif : 83/100.",
-      "de": "PSX CHIP-8 ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: kognitive Flexibilität. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 83/100.",
-      "pt": "PSX CHIP-8 é um jogo homebrew de PlayStation. Foco cognitivo: flexibilidade cognitiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "PSX CHIP-8 — homebrew-игра для PlayStation. Когнитивный акцент: когнитивная гибкость. Рекомендуемая сессия: 15 минут. Когнитивный балл: 83/100.",
-      "zh": "PSX CHIP-8 是一款 PlayStation homebrew 游戏。认知重点：认知灵活性。建议每次 15 分钟。认知评分：83/100。",
-      "ja": "PSX CHIP-8 は PlayStation のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：83/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsx_chip8_v1%2Fpsx_chip8_v1.zip",
-    "gameId": "psx-ia-psx-chip-8",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "PSX Engine",
-    "image": "https://archive.org/download/psx-engine-main/Unbenannt.PNG",
-    "description": {
-      "es": "PSX Engine es una demo técnica y producción audiovisual demoscene en 3D para PlayStation creado por sk-io (2020), verificado en formato .ZIP compatible. (FPS engine for PlayStation 1.) Impacto cognitivo: favorece pausas breves de descompresión y anclaje perceptivo sostenido mediante gráficos poligonales retro de cadencia estable. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 80/100.",
-      "en": "PSX Engine is a PlayStation homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 80/100.",
-      "fr": "PSX Engine est un jeu homebrew PlayStation. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 80/100.",
-      "de": "PSX Engine ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 80/100.",
-      "pt": "PSX Engine é um jogo homebrew de PlayStation. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 80/100.",
-      "ru": "PSX Engine — homebrew-игра для PlayStation. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 80/100.",
-      "zh": "PSX Engine 是一款 PlayStation homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：80/100。",
-      "ja": "PSX Engine は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：80/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsx-engine-main%2Fpsx-engine-main.zip",
-    "gameId": "psx-ia-psx-engine",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 80,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "PSX Hacker Kit",
-    "image": "https://archive.org/download/psx-hacker-kit-beta-8-19in-1/PSX-HKITPAV_2021-11-26_06-56-05.png",
-    "description": {
-      "es": "PSX Hacker Kit es una utilidad técnica y herramienta de diagnóstico o gestión para PlayStation creado por Pavlik (2006), verificado en formato .ZIP compatible. (Collection of homebrew utilities for PlayStation.) Impacto cognitivo: entrena el seguimiento secuencial de procedimientos técnicos, lectura estructurada y verificación atencional de parámetros. Enfoque cognitivo: planificacion_ejecutiva. Sesión recomendada: 10 min. Puntuación cognitiva: 78/100.",
-      "en": "PSX Hacker Kit is a PlayStation homebrew game. Cognitive focus: planificacion_ejecutiva. Recommended session: 10 minutes. Cognitive score: 78/100.",
-      "fr": "PSX Hacker Kit est un jeu homebrew PlayStation. Axe cognitif : planificacion_ejecutiva. Session recommandée : 10 minutes. Score cognitif : 78/100.",
-      "de": "PSX Hacker Kit ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: planificacion_ejecutiva. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 78/100.",
-      "pt": "PSX Hacker Kit é um jogo homebrew de PlayStation. Foco cognitivo: planificacion_ejecutiva. Sessão recomendada: 10 minutos. Pontuação cognitiva: 78/100.",
-      "ru": "PSX Hacker Kit — homebrew-игра для PlayStation. Когнитивный акцент: planificacion_ejecutiva. Рекомендуемая сессия: 10 минут. Когнитивный балл: 78/100.",
-      "zh": "PSX Hacker Kit 是一款 PlayStation homebrew 游戏。认知重点：planificacion_ejecutiva。建议每次 10 分钟。认知评分：78/100。",
-      "ja": "PSX Hacker Kit は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：10 分。認知スコア：78/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsx-hacker-kit-beta-8-19in-1%2FPSX%2520Hacker%2520Kit%2520beta8%252019in1.zip",
-    "gameId": "psx-ia-psx-hacker-kit",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 78,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "PSX Music Disk",
-    "image": "https://archive.org/download/pmd_source/Unbenannt.PNG",
-    "description": {
-      "es": "PSX Music Disk es una aplicación musical y secuenciador chiptune/MOD para PlayStation creado por Avanaboy (2012), verificado en formato .ZIP compatible. (Music disk app for PlayStation 1.) Impacto cognitivo: fortalece la sincronización auditivo-motora, el procesamiento secuencial de patrones rítmicos y la regulación afectiva que reduce la rumiación ansiosa. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "PSX Music Disk is a PlayStation homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "PSX Music Disk est un jeu homebrew PlayStation. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "PSX Music Disk ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "PSX Music Disk é um jogo homebrew de PlayStation. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "PSX Music Disk — homebrew-игра для PlayStation. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "PSX Music Disk 是一款 PlayStation homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "PSX Music Disk は PlayStation のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "multimedia",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpmd_source%2Fpmd.zip",
-    "gameId": "psx-ia-psx-music-disk",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "PSX Net Yaroze Collection",
     "image": "https://archive.org/download/psx-net-yaroze-collection-83-games/HASH-C24CF5EAEB5CAD4B_2021-12-05_18-49-36.png",
     "description": {
@@ -21821,29 +21476,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "PSX-Boot CD",
-    "image": "https://archive.org/download/playstation-boot-cd-play-psx-games-without-mod-chip-iso-f/Unbenannt.PNG",
-    "description": {
-      "es": "PSX-Boot CD es una utilidad técnica y herramienta de diagnóstico o gestión para PlayStation creado por Smersh Console Division (2001), verificado en formato .ZIP compatible. Impacto cognitivo: entrena el seguimiento secuencial de procedimientos técnicos, lectura estructurada y verificación atencional de parámetros. Enfoque cognitivo: planificacion_ejecutiva. Sesión recomendada: 10 min. Puntuación cognitiva: 78/100.",
-      "en": "PSX-Boot CD is a PlayStation homebrew game. Cognitive focus: planificacion_ejecutiva. Recommended session: 10 minutes. Cognitive score: 78/100.",
-      "fr": "PSX-Boot CD est un jeu homebrew PlayStation. Axe cognitif : planificacion_ejecutiva. Session recommandée : 10 minutes. Score cognitif : 78/100.",
-      "de": "PSX-Boot CD ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: planificacion_ejecutiva. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 78/100.",
-      "pt": "PSX-Boot CD é um jogo homebrew de PlayStation. Foco cognitivo: planificacion_ejecutiva. Sessão recomendada: 10 minutos. Pontuação cognitiva: 78/100.",
-      "ru": "PSX-Boot CD — homebrew-игра для PlayStation. Когнитивный акцент: planificacion_ejecutiva. Рекомендуемая сессия: 10 минут. Когнитивный балл: 78/100.",
-      "zh": "PSX-Boot CD 是一款 PlayStation homebrew 游戏。认知重点：planificacion_ejecutiva。建议每次 10 分钟。认知评分：78/100。",
-      "ja": "PSX-Boot CD は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：10 分。認知スコア：78/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fplaystation-boot-cd-play-psx-games-without-mod-chip-iso-f%2FPlaystation%2520Boot%2520Cd%2520(play%2520PSX%2520games%2520without%2520mod%2520chip)%2520ISO%2520%255Bf.zip",
-    "gameId": "psx-ia-psx-boot-cd",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 78,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "PSXFunkin",
     "image": "https://archive.org/download/psxfunkin.t-0.12/Unbenannt.PNG",
     "description": {
@@ -21863,29 +21495,6 @@ window.appData = [
     "retroClient": true,
     "score": 90,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "PSXTEST",
-    "image": "https://archive.org/download/psxtest/Unbenannt.PNG",
-    "description": {
-      "es": "PSXTEST es una utilidad técnica y herramienta de diagnóstico o gestión para PlayStation creado por Haunted360 (2012), verificado en formato .ZIP compatible. (Test app for PlayStation 1.) Impacto cognitivo: entrena el seguimiento secuencial de procedimientos técnicos, lectura estructurada y verificación atencional de parámetros. Enfoque cognitivo: planificacion_ejecutiva. Sesión recomendada: 10 min. Puntuación cognitiva: 78/100.",
-      "en": "PSXTEST is a PlayStation homebrew game. Cognitive focus: planificacion_ejecutiva. Recommended session: 10 minutes. Cognitive score: 78/100.",
-      "fr": "PSXTEST est un jeu homebrew PlayStation. Axe cognitif : planificacion_ejecutiva. Session recommandée : 10 minutes. Score cognitif : 78/100.",
-      "de": "PSXTEST ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: planificacion_ejecutiva. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 78/100.",
-      "pt": "PSXTEST é um jogo homebrew de PlayStation. Foco cognitivo: planificacion_ejecutiva. Sessão recomendada: 10 minutos. Pontuação cognitiva: 78/100.",
-      "ru": "PSXTEST — homebrew-игра для PlayStation. Когнитивный акцент: planificacion_ejecutiva. Рекомендуемая сессия: 10 минут. Когнитивный балл: 78/100.",
-      "zh": "PSXTEST 是一款 PlayStation homebrew 游戏。认知重点：planificacion_ejecutiva。建议每次 10 分钟。认知评分：78/100。",
-      "ja": "PSXTEST は PlayStation のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：10 分。認知スコア：78/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsxtest%2Fpsxtest.zip",
-    "gameId": "psx-ia-psxtest",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 78,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
