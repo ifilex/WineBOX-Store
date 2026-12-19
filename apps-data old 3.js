@@ -1915,52 +1915,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/ber.html"
   },
   {
-    "name": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.0)",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/beauty-girls-volume-1/beauty-girls-volume-1.png",
-    "description": {
-      "es": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.0): Promueve la pausa reflexiva motora e inhibición de respuestas automáticas prepotentes, entrenando la paciencia y sincronización precisa. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 83/100.",
-      "en": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.0) is a Game Boy Color homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 83/100.",
-      "fr": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.0) est un jeu homebrew Game Boy Color. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 83/100.",
-      "de": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.0) ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.0) é um jogo homebrew de Game Boy Color. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.0) — homebrew-игра для Game Boy Color. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 83/100.",
-      "zh": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.0) 是一款 Game Boy Color homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：83/100。",
-      "ja": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.0) は Game Boy Color のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：83/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBeauty%2520Girls%2520Volume%25201%2520(Anna%2520Kurnikova)%2520(V1.0)%2520(PD)%2520%255BC%255D.gbc",
-    "gameId": "gb-beauty-girls-volume-1-anna-kurnikova-v1-0",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.01)",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/beauty-girls-volume-1/beauty-girls-volume-1.png",
-    "description": {
-      "es": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.01): Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 82/100.",
-      "en": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.01) is a Game Boy Color homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 82/100.",
-      "fr": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.01) est un jeu homebrew Game Boy Color. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 82/100.",
-      "de": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.01) ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.01) é um jogo homebrew de Game Boy Color. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.01) — homebrew-игра для Game Boy Color. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 82/100.",
-      "zh": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.01) 是一款 Game Boy Color homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：82/100。",
-      "ja": "Beauty Girls Volume 1 (Anna Kurnikova) (V1.01) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBeauty%2520Girls%2520Volume%25201%2520(Anna%2520Kurnikova)%2520(V1.01)%2520(PD)%2520%255BC%255D.gbc",
-    "gameId": "gb-beauty-girls-volume-1-anna-kurnikova-v1-01",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Ben Hur",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Commodore_64.jpg/960px-Commodore_64.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
