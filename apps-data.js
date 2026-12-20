@@ -9724,29 +9724,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "HIPTHRUST by MooglyGuy",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Wireframe_3D_Model_by_Camille_Kleinman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "description": {
-      "es": "Producción homebrew / cracktro temática (HIPTHRUST) programada por MooglyGuy (1999) y preservado en la colección pública de Dextrose/N64, con homenaje visual y animaciones 2D/3D clásicas en Nintendo 64. Estimula: foco atencional visual sostenido, seguimiento de textos en movimiento y transición cognitiva entre secuencias. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 84/100.",
-      "en": "HIPTHRUST by MooglyGuy is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 84/100.",
-      "fr": "HIPTHRUST by MooglyGuy est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 84/100.",
-      "de": "HIPTHRUST by MooglyGuy ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 84/100.",
-      "pt": "HIPTHRUST by MooglyGuy é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 84/100.",
-      "ru": "HIPTHRUST by MooglyGuy — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 84/100.",
-      "zh": "HIPTHRUST by MooglyGuy 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：84/100。",
-      "ja": "HIPTHRUST by MooglyGuy は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：84/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FHIPTHRUST%2520by%2520MooglyGuy%2520(PD).z64",
-    "gameId": "n64-pd-hipthrust-by-mooglyguy",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 84,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Hl",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -9880,29 +9857,6 @@ window.appData = [
     "platform": "NES",
     "retroClient": true,
     "score": 89,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Hover Racing",
-    "image": "https://archive.org/download/hover_202203/Unbenannt.PNG",
-    "description": {
-      "es": "Hover Racing es un juego arcade de conducción y navegación dinámica para PlayStation creado por Tomokazu Sato [佐藤　智和] (1997), verificado en formato .ZIP compatible. Impacto cognitivo: entrena la atención selectiva sobre blancos móviles, el control de impulsos motores y la regulación emocional bajo ritmo dinámico moderado. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Hover Racing is a PlayStation homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Hover Racing est un jeu homebrew PlayStation. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Hover Racing ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Hover Racing é um jogo homebrew de PlayStation. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Hover Racing — homebrew-игра для PlayStation. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Hover Racing 是一款 PlayStation homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Hover Racing は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fhover_202203%2FHOVER.zip",
-    "gameId": "psx-ia-hover-racing",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 86,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -11203,29 +11157,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Lag",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg/960px-Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Lag: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 83/100.",
-      "en": "Lag is a GBA homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 83/100.",
-      "fr": "Lag est un jeu homebrew GBA. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 83/100.",
-      "de": "Lag ist ein GBA-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Lag é um jogo homebrew de GBA. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Lag — homebrew-игра для GBA. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 83/100.",
-      "zh": "Lag 是一款 GBA homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：83/100。",
-      "ja": "Lag は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：83/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Flag.gba",
-    "gameId": "gba-lag",
-    "platform": "GBA",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Lala",
     "image": "https://www.mojontwins.com/wp-content/uploads/2022/07/lala05.png",
     "description": {
@@ -11336,98 +11267,6 @@ window.appData = [
     "platform": "GBC",
     "retroClient": true,
     "score": 87,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Lawson Loppi Np Menu",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Nintendo-Game-Boy-Color-FL.jpg/960px-Nintendo-Game-Boy-Color-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Lawson Loppi Np Menu: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 84/100.",
-      "en": "Lawson Loppi Np Menu is a Game Boy Color homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 84/100.",
-      "fr": "Lawson Loppi Np Menu est un jeu homebrew Game Boy Color. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 84/100.",
-      "de": "Lawson Loppi Np Menu ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 84/100.",
-      "pt": "Lawson Loppi Np Menu é um jogo homebrew de Game Boy Color. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 84/100.",
-      "ru": "Lawson Loppi Np Menu — homebrew-игра для Game Boy Color. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 84/100.",
-      "zh": "Lawson Loppi Np Menu 是一款 Game Boy Color homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：84/100。",
-      "ja": "Lawson Loppi Np Menu は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLAWSON%2520Loppi%2520NP%2520Menu%2520(PD)%2520%255BC%255D.gbc",
-    "gameId": "gb-lawson-loppi-np-menu",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 84,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Lawson Loppi Pma 1",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Nintendo-Game-Boy-Color-FL.jpg/960px-Nintendo-Game-Boy-Color-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Lawson Loppi Pma 1: Desarrolla la adaptabilidad mental frente a reglas dinámicas y contingencias lúdicas imprevistas sin generar sobrecarga sensorial. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: flexibilidad cognitiva. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Lawson Loppi Pma 1 is a Game Boy Color homebrew game. Cognitive focus: cognitive flexibility. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Lawson Loppi Pma 1 est un jeu homebrew Game Boy Color. Axe cognitif : flexibilité cognitive. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Lawson Loppi Pma 1 ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: kognitive Flexibilität. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Lawson Loppi Pma 1 é um jogo homebrew de Game Boy Color. Foco cognitivo: flexibilidade cognitiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Lawson Loppi Pma 1 — homebrew-игра для Game Boy Color. Когнитивный акцент: когнитивная гибкость. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Lawson Loppi Pma 1 是一款 Game Boy Color homebrew 游戏。认知重点：认知灵活性。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Lawson Loppi Pma 1 は Game Boy Color のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLAWSON%2520Loppi%2520PMA%25201%2520(PD)%2520%255BC%255D.gbc",
-    "gameId": "gb-lawson-loppi-pma-1",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Lawson Loppi Pma 2",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/darkfader-demos/MacGB%20Demo%20by%20DarkFader%20(PD)%20%5BC%5D.png",
-    "description": {
-      "es": "Lawson Loppi Pma 2: Entrena la capacidad de secuenciar estrategias a mediano plazo, anticipar movimientos adversos y optimizar recursos cognitivos. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: planificacion_ejecutiva. Sesión recomendada: 15 min. Puntuación cognitiva: 84/100.",
-      "en": "Lawson Loppi Pma 2 is a Game Boy Color homebrew game. Cognitive focus: planificacion_ejecutiva. Recommended session: 15 minutes. Cognitive score: 84/100.",
-      "fr": "Lawson Loppi Pma 2 est un jeu homebrew Game Boy Color. Axe cognitif : planificacion_ejecutiva. Session recommandée : 15 minutes. Score cognitif : 84/100.",
-      "de": "Lawson Loppi Pma 2 ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: planificacion_ejecutiva. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 84/100.",
-      "pt": "Lawson Loppi Pma 2 é um jogo homebrew de Game Boy Color. Foco cognitivo: planificacion_ejecutiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 84/100.",
-      "ru": "Lawson Loppi Pma 2 — homebrew-игра для Game Boy Color. Когнитивный акцент: planificacion_ejecutiva. Рекомендуемая сессия: 15 минут. Когнитивный балл: 84/100.",
-      "zh": "Lawson Loppi Pma 2 是一款 Game Boy Color homebrew 游戏。认知重点：planificacion_ejecutiva。建议每次 15 分钟。认知评分：84/100。",
-      "ja": "Lawson Loppi Pma 2 は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：84/100。"
-    },
-    "category": "rts",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLAWSON%2520Loppi%2520PMA%25202%2520(PD)%2520%255BC%255D.gbc",
-    "gameId": "gb-lawson-loppi-pma-2",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 84,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Lawson Loppi Pmb 1",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/darkfader-demos/MacGB%20Demo%20by%20DarkFader%20(PD)%20%5BC%5D.png",
-    "description": {
-      "es": "Lawson Loppi Pmb 1: Entrena la capacidad de secuenciar estrategias a mediano plazo, anticipar movimientos adversos y optimizar recursos cognitivos. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: planificacion_ejecutiva. Sesión recomendada: 15 min. Puntuación cognitiva: 81/100.",
-      "en": "Lawson Loppi Pmb 1 is a Game Boy Color homebrew game. Cognitive focus: planificacion_ejecutiva. Recommended session: 15 minutes. Cognitive score: 81/100.",
-      "fr": "Lawson Loppi Pmb 1 est un jeu homebrew Game Boy Color. Axe cognitif : planificacion_ejecutiva. Session recommandée : 15 minutes. Score cognitif : 81/100.",
-      "de": "Lawson Loppi Pmb 1 ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: planificacion_ejecutiva. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 81/100.",
-      "pt": "Lawson Loppi Pmb 1 é um jogo homebrew de Game Boy Color. Foco cognitivo: planificacion_ejecutiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 81/100.",
-      "ru": "Lawson Loppi Pmb 1 — homebrew-игра для Game Boy Color. Когнитивный акцент: planificacion_ejecutiva. Рекомендуемая сессия: 15 минут. Когнитивный балл: 81/100.",
-      "zh": "Lawson Loppi Pmb 1 是一款 Game Boy Color homebrew 游戏。认知重点：planificacion_ejecutiva。建议每次 15 分钟。认知评分：81/100。",
-      "ja": "Lawson Loppi Pmb 1 は Game Boy Color のホームブリューゲームです。認知の焦点：planificacion_ejecutiva。推奨セッション：15 分。認知スコア：81/100。"
-    },
-    "category": "rts",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLAWSON%2520Loppi%2520PMB%25201%2520(PD)%2520%255BC%255D.gbc",
-    "gameId": "gb-lawson-loppi-pmb-1",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 81,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -11562,29 +11401,6 @@ window.appData = [
     "name": "Life",
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Gospers_glider_gun.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "description": {
-      "es": "Life: Desarrolla la adaptabilidad mental frente a reglas dinámicas y contingencias lúdicas imprevistas sin generar sobrecarga sensorial. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: flexibilidad cognitiva. Sesión recomendada: 15 min. Puntuación cognitiva: 87/100.",
-      "en": "Life is a Game Boy homebrew game. Cognitive focus: cognitive flexibility. Recommended session: 15 minutes. Cognitive score: 87/100.",
-      "fr": "Life est un jeu homebrew Game Boy. Axe cognitif : flexibilité cognitive. Session recommandée : 15 minutes. Score cognitif : 87/100.",
-      "de": "Life ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: kognitive Flexibilität. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 87/100.",
-      "pt": "Life é um jogo homebrew de Game Boy. Foco cognitivo: flexibilidade cognitiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 87/100.",
-      "ru": "Life — homebrew-игра для Game Boy. Когнитивный акцент: когнитивная гибкость. Рекомендуемая сессия: 15 минут. Когнитивный балл: 87/100.",
-      "zh": "Life 是一款 Game Boy homebrew 游戏。认知重点：认知灵活性。建议每次 15 分钟。认知评分：87/100。",
-      "ja": "Life は Game Boy のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：87/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLife%2520(PD).gb",
-    "gameId": "gb-life",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 87,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Life",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Gospers_glider_gun.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "description": {
       "es": "Life: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 91/100.",
       "en": "Life is a NES homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 91/100.",
       "fr": "Life est un jeu homebrew NES. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 91/100.",
@@ -11600,29 +11416,6 @@ window.appData = [
     "platform": "NES",
     "retroClient": true,
     "score": 91,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Life 2",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Gospers_glider_gun.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "description": {
-      "es": "Life 2: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 92/100.",
-      "en": "Life 2 is a Game Boy homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 92/100.",
-      "fr": "Life 2 est un jeu homebrew Game Boy. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 92/100.",
-      "de": "Life 2 ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 92/100.",
-      "pt": "Life 2 é um jogo homebrew de Game Boy. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 92/100.",
-      "ru": "Life 2 — homebrew-игра для Game Boy. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 92/100.",
-      "zh": "Life 2 是一款 Game Boy homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：92/100。",
-      "ja": "Life 2 は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLife%25202%2520(PD).gb",
-    "gameId": "gb-life-2",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 92,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -11646,75 +11439,6 @@ window.appData = [
     "platform": "NES",
     "retroClient": true,
     "score": 91,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Line",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sega_astro_city_candy_cab.jpg/960px-Sega_astro_city_candy_cab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Line: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 90/100.",
-      "en": "Line is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 90/100.",
-      "fr": "Line est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 90/100.",
-      "de": "Line ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 90/100.",
-      "pt": "Line é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 90/100.",
-      "ru": "Line — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 90/100.",
-      "zh": "Line 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：90/100。",
-      "ja": "Line は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FLINE.V64",
-    "gameId": "n64-line",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 90,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Liner V1.00 by Colin Phillipps of Memir",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sega_astro_city_candy_cab.jpg/960px-Sega_astro_city_candy_cab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Puzle arcade de trazado y líneas geométricas desarrollado por Colin Phillipps (Memir), centrado en desplazamientos precisos en cuadrícula limpia. Estimula: planificación visoespacial, anticipación de rutas sin bloqueo y concentración sosegada. Enfoque cognitivo: flexibilidad cognitiva. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Liner V1.00 by Colin Phillipps of Memir is a Nintendo 64 homebrew game. Cognitive focus: cognitive flexibility. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Liner V1.00 by Colin Phillipps of Memir est un jeu homebrew Nintendo 64. Axe cognitif : flexibilité cognitive. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Liner V1.00 by Colin Phillipps of Memir ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: kognitive Flexibilität. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Liner V1.00 by Colin Phillipps of Memir é um jogo homebrew de Nintendo 64. Foco cognitivo: flexibilidade cognitiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Liner V1.00 by Colin Phillipps of Memir — homebrew-игра для Nintendo 64. Когнитивный акцент: когнитивная гибкость. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Liner V1.00 by Colin Phillipps of Memir 是一款 Nintendo 64 homebrew 游戏。认知重点：认知灵活性。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Liner V1.00 by Colin Phillipps of Memir は Nintendo 64 のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FLiner%2520V1.00%2520by%2520Colin%2520Phillipps%2520of%2520Memir%2520(PD).z64",
-    "gameId": "n64-pd-liner-v1-00-by-colin-phillipps-of-memir",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Liner V1.02 by Colin Phillipps of Memir",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/N64-Console-Set.png/960px-N64-Console-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Revisión v1.02 de Liner por Colin Phillipps (Memir) con ajustes de jugabilidad y estabilidad gráfica para Nintendo 64. Estimula: pensamiento lógico secuencial, flexibilidad cognitiva al reorganizar trayectorias y calma visual. Enfoque cognitivo: flexibilidad cognitiva. Sesión recomendada: 15 min. Puntuación cognitiva: 88/100.",
-      "en": "Liner V1.02 by Colin Phillipps of Memir is a Nintendo 64 homebrew game. Cognitive focus: cognitive flexibility. Recommended session: 15 minutes. Cognitive score: 88/100.",
-      "fr": "Liner V1.02 by Colin Phillipps of Memir est un jeu homebrew Nintendo 64. Axe cognitif : flexibilité cognitive. Session recommandée : 15 minutes. Score cognitif : 88/100.",
-      "de": "Liner V1.02 by Colin Phillipps of Memir ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: kognitive Flexibilität. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 88/100.",
-      "pt": "Liner V1.02 by Colin Phillipps of Memir é um jogo homebrew de Nintendo 64. Foco cognitivo: flexibilidade cognitiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 88/100.",
-      "ru": "Liner V1.02 by Colin Phillipps of Memir — homebrew-игра для Nintendo 64. Когнитивный акцент: когнитивная гибкость. Рекомендуемая сессия: 15 минут. Когнитивный балл: 88/100.",
-      "zh": "Liner V1.02 by Colin Phillipps of Memir 是一款 Nintendo 64 homebrew 游戏。认知重点：认知灵活性。建议每次 15 分钟。认知评分：88/100。",
-      "ja": "Liner V1.02 by Colin Phillipps of Memir は Nintendo 64 のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：88/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FLiner%2520V1.02%2520by%2520Colin%2520Phillipps%2520of%2520Memir%2520(PD).z64",
-    "gameId": "n64-pd-liner-v1-02-by-colin-phillipps-of-memir",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 88,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -11914,29 +11638,7 @@ window.appData = [
     "romAvailable": true,
     "romHttpStatus": 200
   },
-  {
-    "name": "Ludum Dare.22 04 2017%4016 22 26.12",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Ludum Dare.22 04 2017%4016 22 26.12: Desarrolla la adaptabilidad mental frente a reglas dinámicas y contingencias lúdicas imprevistas sin generar sobrecarga sensorial. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: flexibilidad cognitiva. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Ludum Dare.22 04 2017%4016 22 26.12 is a NES homebrew game. Cognitive focus: cognitive flexibility. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Ludum Dare.22 04 2017%4016 22 26.12 est un jeu homebrew NES. Axe cognitif : flexibilité cognitive. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Ludum Dare.22 04 2017%4016 22 26.12 ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: kognitive Flexibilität. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Ludum Dare.22 04 2017%4016 22 26.12 é um jogo homebrew de NES. Foco cognitivo: flexibilidade cognitiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Ludum Dare.22 04 2017%4016 22 26.12 — homebrew-игра для NES. Когнитивный акцент: когнитивная гибкость. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Ludum Dare.22 04 2017%4016 22 26.12 是一款 NES homebrew 游戏。认知重点：认知灵活性。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Ludum Dare.22 04 2017%4016 22 26.12 は NES のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fludum_dare.22-04-2017%25254016-22-26.12.nes",
-    "gameId": "nes-ludum-dare-22-04-2017-4016-22-26-12",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
+
   {
     "name": "Ludum Dare.22 04 2017%4017 20 44.87",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12945,29 +12647,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Megamanjet",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Megamanjet: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 92/100.",
-      "en": "Megamanjet is a NES homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 92/100.",
-      "fr": "Megamanjet est un jeu homebrew NES. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 92/100.",
-      "de": "Megamanjet ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 92/100.",
-      "pt": "Megamanjet é um jogo homebrew de NES. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 92/100.",
-      "ru": "Megamanjet — homebrew-игра для NES. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 92/100.",
-      "zh": "Megamanjet 是一款 NES homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：92/100。",
-      "ja": "Megamanjet は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FMegaManJet.nes",
-    "gameId": "nes-megamanjet",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 92,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Megamindtris",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/minitris/gameover.png",
     "description": {
@@ -13175,29 +12854,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Midnightjogger",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Midnightjogger: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 92/100.",
-      "en": "Midnightjogger is a NES homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 92/100.",
-      "fr": "Midnightjogger est un jeu homebrew NES. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 92/100.",
-      "de": "Midnightjogger ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 92/100.",
-      "pt": "Midnightjogger é um jogo homebrew de NES. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 92/100.",
-      "ru": "Midnightjogger — homebrew-игра для NES. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 92/100.",
-      "zh": "Midnightjogger 是一款 NES homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：92/100。",
-      "ja": "Midnightjogger は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmidnightjogger.nes",
-    "gameId": "nes-midnightjogger",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 92,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Miedow",
     "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System@master/Named_Snaps/MiedoW%20(World)%20(Aftermarket)%20(Unl).png",
     "description": {
@@ -13302,29 +12958,6 @@ window.appData = [
     "platform": "GBC",
     "retroClient": true,
     "score": 78,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Mines",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/mines-gbc/20110402_mines.png",
-    "description": {
-      "es": "Mines: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 82/100.",
-      "en": "Mines is a Neo Geo homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 82/100.",
-      "fr": "Mines est un jeu homebrew Neo Geo. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 82/100.",
-      "de": "Mines ist ein Neo Geo-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Mines é um jogo homebrew de Neo Geo. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Mines — homebrew-игра для Neo Geo. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 82/100.",
-      "zh": "Mines 是一款 Neo Geo homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：82/100。",
-      "ja": "Mines は Neo Geo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=neocd&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FMINES.NGP",
-    "gameId": "neo-mines",
-    "platform": "NEO",
-    "retroClient": true,
-    "score": 82,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -13571,29 +13204,6 @@ window.appData = [
     "platform": "NES",
     "retroClient": true,
     "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Mmr",
-    "image": "https://n64squid.com/wp-content/uploads/2024/11/mmr-4.png",
-    "description": {
-      "es": "Mmr: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 91/100.",
-      "en": "Mmr is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 91/100.",
-      "fr": "Mmr est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 91/100.",
-      "de": "Mmr ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 91/100.",
-      "pt": "Mmr é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 91/100.",
-      "ru": "Mmr — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 91/100.",
-      "zh": "Mmr 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：91/100。",
-      "ja": "Mmr は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fmmr.v64",
-    "gameId": "n64-mmr",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 91,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -14511,29 +14121,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Nes Tennis",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/demiforce-demo/Demiforce%20Demo%20(PD)%20%5BC%5D.png",
-    "description": {
-      "es": "Nes Tennis: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "Nes Tennis is a Game Boy Color homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "Nes Tennis est un jeu homebrew Game Boy Color. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "Nes Tennis ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Nes Tennis é um jogo homebrew de Game Boy Color. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Nes Tennis — homebrew-игра для Game Boy Color. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "Nes Tennis 是一款 Game Boy Color homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "Nes Tennis は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNES%2520Tennis%2520(PD)%2520%255BC%255D.gbc",
-    "gameId": "gb-nes-tennis",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Nes Urban Champion",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/darkfader-demos/MacGB%20Demo%20by%20DarkFader%20(PD)%20%5BC%5D.png",
     "description": {
@@ -15212,29 +14799,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Nok 01",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg/960px-Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Nok 01: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 87/100.",
-      "en": "Nok 01 is a GBA homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 87/100.",
-      "fr": "Nok 01 est un jeu homebrew GBA. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 87/100.",
-      "de": "Nok 01 ist ein GBA-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 87/100.",
-      "pt": "Nok 01 é um jogo homebrew de GBA. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 87/100.",
-      "ru": "Nok 01 — homebrew-игра для GBA. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 87/100.",
-      "zh": "Nok 01 是一款 GBA homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：87/100。",
-      "ja": "Nok 01 は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FNok_01.gba",
-    "gameId": "gba-nok-01",
-    "platform": "GBA",
-    "retroClient": true,
-    "score": 87,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Nomm",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/N64-Console-Set.png/960px-N64-Console-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -15570,52 +15134,6 @@ window.appData = [
     "platform": "GB",
     "retroClient": true,
     "score": 91,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Obstacle Trek",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Obstacle Trek: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "Obstacle Trek is a NES homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "Obstacle Trek est un jeu homebrew NES. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "Obstacle Trek ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Obstacle Trek é um jogo homebrew de NES. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Obstacle Trek — homebrew-игра для NES. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "Obstacle Trek 是一款 NES homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "Obstacle Trek は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FObstacle%2520Trek.nes",
-    "gameId": "nes-obstacle-trek",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Obstacletrek",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Obstacletrek: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 88/100.",
-      "en": "Obstacletrek is a NES homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 88/100.",
-      "fr": "Obstacletrek est un jeu homebrew NES. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 88/100.",
-      "de": "Obstacletrek ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 88/100.",
-      "pt": "Obstacletrek é um jogo homebrew de NES. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 88/100.",
-      "ru": "Obstacletrek — homebrew-игра для NES. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 88/100.",
-      "zh": "Obstacletrek 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：88/100。",
-      "ja": "Obstacletrek は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
-    },
-    "category": "games",
-    "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fobstacletrek.nes",
-    "gameId": "nes-obstacletrek",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 88,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -16863,52 +16381,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Pong",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/gameboy-pong/gbpong.png",
-    "description": {
-      "es": "Pong: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 92/100.",
-      "en": "Pong is a Super Nintendo homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 92/100.",
-      "fr": "Pong est un jeu homebrew Super Nintendo. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 92/100.",
-      "de": "Pong ist ein Super Nintendo-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 92/100.",
-      "pt": "Pong é um jogo homebrew de Super Nintendo. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 92/100.",
-      "ru": "Pong — homebrew-игра для Super Nintendo. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 92/100.",
-      "zh": "Pong 是一款 Super Nintendo homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：92/100。",
-      "ja": "Pong は Super Nintendo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FPONG.SMC",
-    "gameId": "snes-pong",
-    "platform": "SNES",
-    "retroClient": true,
-    "score": 92,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Pong & Head Bounce",
-    "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System@master/Named_Snaps/Pong%20and%20Head%20Bounce%20(2004)(Rost%2C%20Bob)(PD).png",
-    "description": {
-      "es": "Pong & Head Bounce: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 92/100.",
-      "en": "Pong & Head Bounce is a NES homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 92/100.",
-      "fr": "Pong & Head Bounce est un jeu homebrew NES. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 92/100.",
-      "de": "Pong & Head Bounce ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 92/100.",
-      "pt": "Pong & Head Bounce é um jogo homebrew de NES. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 92/100.",
-      "ru": "Pong & Head Bounce — homebrew-игра для NES. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 92/100.",
-      "zh": "Pong & Head Bounce 是一款 NES homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：92/100。",
-      "ja": "Pong & Head Bounce は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FPong%2520%2526%2520Head%2520Bounce.nes",
-    "gameId": "nes-pong-head-bounce",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 92,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Pong De Las Tmnt Ii V1.1.2 (Double Z) [Unl]",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/gameboy-pong/gbpong.png",
     "description": {
@@ -16946,29 +16418,6 @@ window.appData = [
     },
     "category": "games",
     "link": "https://ifilex.github.io/WineBOX-Store/powerslave.html"
-  },
-  {
-    "name": "Ppp3",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/N64-Console-Set.png/960px-N64-Console-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Ppp3: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 89/100.",
-      "en": "Ppp3 is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 89/100.",
-      "fr": "Ppp3 est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 89/100.",
-      "de": "Ppp3 ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 89/100.",
-      "pt": "Ppp3 é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 89/100.",
-      "ru": "Ppp3 — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 89/100.",
-      "zh": "Ppp3 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：89/100。",
-      "ja": "Ppp3 は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：89/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FPPP3.V64",
-    "gameId": "n64-ppp3",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 89,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
   },
   {
     "name": "Pray for Death",
@@ -17706,29 +17155,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/quake.html"
   },
   {
-    "name": "Quake 64 Intro",
-    "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Nintendo_64@master/Named_Snaps/Quake%20(USA).png",
-    "description": {
-      "es": "Producción homebrew / cracktro temática (Quake 64 Intro) programada por Comunidad N64 Public Domain (1999) y preservado en la colección pública de Dextrose/N64, con homenaje visual y animaciones 2D/3D clásicas en Nintendo 64. Estimula: foco atencional visual sostenido, seguimiento de textos en movimiento y transición cognitiva entre secuencias. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 84/100.",
-      "en": "Quake 64 Intro is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 84/100.",
-      "fr": "Quake 64 Intro est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 84/100.",
-      "de": "Quake 64 Intro ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 84/100.",
-      "pt": "Quake 64 Intro é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 84/100.",
-      "ru": "Quake 64 Intro — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 84/100.",
-      "zh": "Quake 64 Intro 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：84/100。",
-      "ja": "Quake 64 Intro は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：84/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FQuake%252064%2520Intro%2520(PD).z64",
-    "gameId": "n64-pd-quake-64-intro",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 84,
-    "recommendedMinutes": 10,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Quarantine",
     "image": "https://ifilex.github.io/WineBOX-Store/box/qua.jpg",
     "description": {
@@ -17954,29 +17380,6 @@ window.appData = [
     },
     "category": "multimedia",
     "link": "https://ifilex.github.io/WineBOX-Store/webapps/recorder/index.html"
-  },
-  {
-    "name": "Red Top , Dcs & Iopop",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Nintendo-Game-Boy-Color-FL.jpg/960px-Nintendo-Game-Boy-Color-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Red Top , Dcs & Iopop: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 84/100.",
-      "en": "Red Top , Dcs & Iopop is a Game Boy Color homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 84/100.",
-      "fr": "Red Top , Dcs & Iopop est un jeu homebrew Game Boy Color. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 84/100.",
-      "de": "Red Top , Dcs & Iopop ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 84/100.",
-      "pt": "Red Top , Dcs & Iopop é um jogo homebrew de Game Boy Color. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 84/100.",
-      "ru": "Red Top , Dcs & Iopop — homebrew-игра для Game Boy Color. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 84/100.",
-      "zh": "Red Top , Dcs & Iopop 是一款 Game Boy Color homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：84/100。",
-      "ja": "Red Top , Dcs & Iopop は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：84/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FRed%2520Top%2520by%2520Vodka%252C%2520DCS%2520%2526%2520iOPOP%2520(PD)%2520%255BC%255D.gbc",
-    "gameId": "gb-red-top-dcs-iopop",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 84,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
   },
   {
     "name": "Redox",
@@ -18284,29 +17687,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/webapps/rivals/index.html"
   },
   {
-    "name": "Rmosaic",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg/960px-Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Rmosaic: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 82/100.",
-      "en": "Rmosaic is a GBA homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 82/100.",
-      "fr": "Rmosaic est un jeu homebrew GBA. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 82/100.",
-      "de": "Rmosaic ist ein GBA-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 82/100.",
-      "pt": "Rmosaic é um jogo homebrew de GBA. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 82/100.",
-      "ru": "Rmosaic — homebrew-игра для GBA. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 82/100.",
-      "zh": "Rmosaic 是一款 GBA homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：82/100。",
-      "ja": "Rmosaic は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：82/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2FRMosaic.gba",
-    "gameId": "gba-rmosaic",
-    "platform": "GBA",
-    "retroClient": true,
-    "score": 82,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Road Wars 2000 () [X]",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sega-Genesis-Mod2-Set.jpg/960px-Sega-Genesis-Mod2-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -18410,29 +17790,6 @@ window.appData = [
     "platform": "NES",
     "retroClient": true,
     "score": 82,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Robot Ron",
-    "image": "https://archive.org/download/robot-ron/Unbenannt.PNG",
-    "description": {
-      "es": "Robot Ron es un título arcade de acción, puntería y reflejos controlados para PlayStation creado por Matt Verran (2001), verificado en formato .ZIP compatible. Impacto cognitivo: entrena la atención selectiva sobre blancos móviles, el control de impulsos motores y la regulación emocional bajo ritmo dinámico moderado. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Robot Ron is a PlayStation homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Robot Ron est un jeu homebrew PlayStation. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Robot Ron ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Robot Ron é um jogo homebrew de PlayStation. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Robot Ron — homebrew-игра для PlayStation. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Robot Ron 是一款 PlayStation homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Robot Ron は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Frobot-ron%2Fpsone_iso.zip",
-    "gameId": "psx-ia-robot-ron",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 86,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -18632,29 +17989,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Roll Boss Rush",
-    "image": "https://archive.org/download/rbr_111/Unbenannt.PNG",
-    "description": {
-      "es": "Roll Boss Rush es un título arcade de acción, puntería y reflejos controlados para PlayStation creado por Isufje (2015), verificado en formato .ZIP compatible. Impacto cognitivo: entrena la atención selectiva sobre blancos móviles, el control de impulsos motores y la regulación emocional bajo ritmo dinámico moderado. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Roll Boss Rush is a PlayStation homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Roll Boss Rush est un jeu homebrew PlayStation. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Roll Boss Rush ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Roll Boss Rush é um jogo homebrew de PlayStation. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Roll Boss Rush — homebrew-игра для PlayStation. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Roll Boss Rush 是一款 PlayStation homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Roll Boss Rush は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Frbr_111%2Frbr_111.zip",
-    "gameId": "psx-ia-roll-boss-rush",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Roulette",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -18717,29 +18051,6 @@ window.appData = [
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FRumble%2520%2526%2520Tumble%2520By%2520SkyRank%2520Games%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-rumble-tumble",
     "platform": "GBC",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Rx Mm64",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/N64-Console-Set.png/960px-N64-Console-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Rx Mm64: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Rx Mm64 is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Rx Mm64 est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Rx Mm64 ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Rx Mm64 é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Rx Mm64 — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Rx Mm64 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Rx Mm64 は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FRX-MM64.V64",
-    "gameId": "n64-rx-mm64",
-    "platform": "N64",
     "retroClient": true,
     "score": 86,
     "recommendedMinutes": 15,
@@ -19305,52 +18616,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Sfight",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg/960px-Nintendo-Game-Boy-Advance-Milky-Blue-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Sfight: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 92/100.",
-      "en": "Sfight is a GBA homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 92/100.",
-      "fr": "Sfight est un jeu homebrew GBA. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 92/100.",
-      "de": "Sfight ist ein GBA-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 92/100.",
-      "pt": "Sfight é um jogo homebrew de GBA. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 92/100.",
-      "ru": "Sfight — homebrew-игра для GBA. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 92/100.",
-      "zh": "Sfight 是一款 GBA homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：92/100。",
-      "ja": "Sfight は GBA のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGBA%2Fsfight.gba",
-    "gameId": "gba-sfight",
-    "platform": "GBA",
-    "retroClient": true,
-    "score": 92,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Sfight",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/TurboGrafx16-Console-Set.jpg/960px-TurboGrafx16-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Sfight: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 92/100.",
-      "en": "Sfight is a PC Engine homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 92/100.",
-      "fr": "Sfight est un jeu homebrew PC Engine. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 92/100.",
-      "de": "Sfight ist ein PC Engine-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 92/100.",
-      "pt": "Sfight é um jogo homebrew de PC Engine. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 92/100.",
-      "ru": "Sfight — homebrew-игра для PC Engine. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 92/100.",
-      "zh": "Sfight 是一款 PC Engine homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：92/100。",
-      "ja": "Sfight は PC Engine のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_pce_fast&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FT16%2FSFIGHT.PCE",
-    "gameId": "t16-sfight",
-    "platform": "T16",
-    "retroClient": true,
-    "score": 92,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Sgt. Helmet Training Day (The Mojon Twins)",
     "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System@master/Named_Snaps/Sgt.%20Helmet%20Training%20Day%20(USA%2C%20Europe)%20(Aftermarket)%20(Unl).png",
     "description": {
@@ -19498,29 +18763,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/winefile.html"
   },
   {
-    "name": "Shoot",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Microwar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "description": {
-      "es": "Shoot: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Shoot is a Super Nintendo homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Shoot est un jeu homebrew Super Nintendo. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Shoot ist ein Super Nintendo-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Shoot é um jogo homebrew de Super Nintendo. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Shoot — homebrew-игра для Super Nintendo. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Shoot 是一款 Super Nintendo homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Shoot は Super Nintendo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FShoot.smc",
-    "gameId": "snes-shoot",
-    "platform": "SNES",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Showdown In Neo Tokyo",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Game-Boy-FL.jpg/960px-Game-Boy-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -19544,29 +18786,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Shuffle Puck 64",
-    "image": "https://n64squid.com/wp-content/uploads/2024/12/shufflepuck-64-9.jpg",
-    "description": {
-      "es": "Juego de hockey de mesa / Pong con barreras protectoras desarrollado por High Society para Nintendo 64, inspirado en el clásico Shufflepuck Café. Estimula: coordinación mano-ojo bilateral, cálculo de ángulos de rebote y control rápido de impulsos. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 90/100.",
-      "en": "Shuffle Puck 64 is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 90/100.",
-      "fr": "Shuffle Puck 64 est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 90/100.",
-      "de": "Shuffle Puck 64 ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 90/100.",
-      "pt": "Shuffle Puck 64 é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 90/100.",
-      "ru": "Shuffle Puck 64 — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 90/100.",
-      "zh": "Shuffle Puck 64 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：90/100。",
-      "ja": "Shuffle Puck 64 は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FShuffle%2520Puck%252064%2520(PD).z64",
-    "gameId": "n64-pd-shuffle-puck-64",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 90,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Shuffle64",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/N64-Console-Set.png/960px-N64-Console-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -19585,29 +18804,6 @@ window.appData = [
     "platform": "N64",
     "retroClient": true,
     "score": 88,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Shygoybreakout",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/breakout-demo/20110402_breakout_demo.png",
-    "description": {
-      "es": "Shygoybreakout: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 87/100.",
-      "en": "Shygoybreakout is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 87/100.",
-      "fr": "Shygoybreakout est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 87/100.",
-      "de": "Shygoybreakout ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 87/100.",
-      "pt": "Shygoybreakout é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 87/100.",
-      "ru": "Shygoybreakout — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 87/100.",
-      "zh": "Shygoybreakout 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：87/100。",
-      "ja": "Shygoybreakout は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FShyGoyBreakOut.z64",
-    "gameId": "n64-shygoybreakout",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 87,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -20199,29 +19395,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Snake (V1.2)",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/snake-gb/screenshot.png",
-    "description": {
-      "es": "Snake (V1.2): Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 90/100.",
-      "en": "Snake (V1.2) is a Neo Geo homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 90/100.",
-      "fr": "Snake (V1.2) est un jeu homebrew Neo Geo. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 90/100.",
-      "de": "Snake (V1.2) ist ein Neo Geo-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 90/100.",
-      "pt": "Snake (V1.2) é um jogo homebrew de Neo Geo. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 90/100.",
-      "ru": "Snake (V1.2) — homebrew-игра для Neo Geo. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 90/100.",
-      "zh": "Snake (V1.2) 是一款 Neo Geo homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：90/100。",
-      "ja": "Snake (V1.2) は Neo Geo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=neocd&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FSnake%2520(V1.2)%2520(PD).ngp",
-    "gameId": "neo-snake-v1-2",
-    "platform": "NEO",
-    "retroClient": true,
-    "score": 90,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Snakeat (Bung V4)",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/snakeat/20110402_snakeat.png",
     "description": {
@@ -20696,29 +19869,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Space Fighter (V1.01)",
-    "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Game_Boy_Color@master/Named_Snaps/Space%20Invaders%20(USA%2C%20Europe)%20(GB%20Compatible).png",
-    "description": {
-      "es": "Space Fighter (V1.01): Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 91/100.",
-      "en": "Space Fighter (V1.01) is a Game Boy Color homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 91/100.",
-      "fr": "Space Fighter (V1.01) est un jeu homebrew Game Boy Color. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 91/100.",
-      "de": "Space Fighter (V1.01) ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 91/100.",
-      "pt": "Space Fighter (V1.01) é um jogo homebrew de Game Boy Color. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 91/100.",
-      "ru": "Space Fighter (V1.01) — homebrew-игра для Game Boy Color. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 91/100.",
-      "zh": "Space Fighter (V1.01) 是一款 Game Boy Color homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：91/100。",
-      "ja": "Space Fighter (V1.01) は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：91/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpace%2520Fighter%2520(V1.01)%2520(PD)%2520%255BC%255D.gbc",
-    "gameId": "gb-space-fighter-v1-01",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 91,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Space Invaders",
     "image": "https://ifilex.github.io/WineBOX-Store/box/spaceinvaders.png",
     "description": {
@@ -20733,29 +19883,6 @@ window.appData = [
     },
     "category": "arcade",
     "link": "https://ifilex.github.io/WineBOX-Store/webapps/space/index.html"
-  },
-  {
-    "name": "Space Invaders",
-    "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Game_Boy@master/Named_Snaps/Space%20Invaders%20(Europe)%20(SGB%20Enhanced).png",
-    "description": {
-      "es": "Space Invaders: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 92/100.",
-      "en": "Space Invaders is a Game Boy homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 92/100.",
-      "fr": "Space Invaders est un jeu homebrew Game Boy. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 92/100.",
-      "de": "Space Invaders ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 92/100.",
-      "pt": "Space Invaders é um jogo homebrew de Game Boy. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 92/100.",
-      "ru": "Space Invaders — homebrew-игра для Game Boy. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 92/100.",
-      "zh": "Space Invaders 是一款 Game Boy homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：92/100。",
-      "ja": "Space Invaders は Game Boy のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpace%2520Invaders%2520(PD).gb",
-    "gameId": "gb-space-invaders",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 92,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
   },
   {
     "name": "Space Lemmings",
@@ -20889,29 +20016,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Spacies",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Neo-Geo-Pocket-Color-Blue-Left.jpg/960px-Neo-Geo-Pocket-Color-Blue-Left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Spacies: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 87/100.",
-      "en": "Spacies is a Neo Geo homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 87/100.",
-      "fr": "Spacies est un jeu homebrew Neo Geo. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 87/100.",
-      "de": "Spacies ist ein Neo Geo-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 87/100.",
-      "pt": "Spacies é um jogo homebrew de Neo Geo. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 87/100.",
-      "ru": "Spacies — homebrew-игра для Neo Geo. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 87/100.",
-      "zh": "Spacies 是一款 Neo Geo homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：87/100。",
-      "ja": "Spacies は Neo Geo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：87/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=neocd&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2FSPACIES.NGP",
-    "gameId": "neo-spacies",
-    "platform": "NEO",
-    "retroClient": true,
-    "score": 87,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Speed Finger V0.01",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/speedfinger/Speed%20Finger-0.png",
     "description": {
@@ -20950,75 +20054,6 @@ window.appData = [
     },
     "category": "rts",
     "link": "https://ifilex.github.io/WineBOX-Store/spider.html"
-  },
-  {
-    "name": "Spong",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/spong/20110402_spong.png",
-    "description": {
-      "es": "Spong: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 90/100.",
-      "en": "Spong is a Game Boy Color homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 90/100.",
-      "fr": "Spong est un jeu homebrew Game Boy Color. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 90/100.",
-      "de": "Spong ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 90/100.",
-      "pt": "Spong é um jogo homebrew de Game Boy Color. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 90/100.",
-      "ru": "Spong — homebrew-игра для Game Boy Color. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 90/100.",
-      "zh": "Spong 是一款 Game Boy Color homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：90/100。",
-      "ja": "Spong は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSpong%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
-    "gameId": "gb-spong",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 90,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Sporting Clays",
-    "image": "https://archive.org/download/sporting-clays-2000-doty-charles-iso/Unbenannt.PNG",
-    "description": {
-      "es": "Sporting Clays es un título arcade de acción, puntería y reflejos controlados para PlayStation creado por Charles Doty (2000), verificado en formato .ZIP compatible. Impacto cognitivo: entrena la atención selectiva sobre blancos móviles, el control de impulsos motores y la regulación emocional bajo ritmo dinámico moderado. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Sporting Clays is a PlayStation homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Sporting Clays est un jeu homebrew PlayStation. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Sporting Clays ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Sporting Clays é um jogo homebrew de PlayStation. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Sporting Clays — homebrew-игра для PlayStation. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Sporting Clays 是一款 PlayStation homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Sporting Clays は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fsporting-clays-2000-doty-charles-iso%2FSporting%2520Clays%2520(2000)(Doty%252C%2520Charles)%255BISO%255D.zip",
-    "gameId": "psx-ia-sporting-clays",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Sporting Clays by Charles Doty",
-    "image": "https://n64squid.com/wp-content/uploads/2026/01/sporting-clays-4.jpg",
-    "description": {
-      "es": "Galería de tiro al plato sobre distintos paisajes diseñada por Charles Doty (septiembre de 1999) para Nintendo 64, que exige apuntar en el instante exacto del vuelo. Estimula: discriminación señal-ruido visual, inhibición de disparo prematuro y precisión temporal. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 89/100.",
-      "en": "Sporting Clays by Charles Doty is a Nintendo 64 homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 89/100.",
-      "fr": "Sporting Clays by Charles Doty est un jeu homebrew Nintendo 64. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 89/100.",
-      "de": "Sporting Clays by Charles Doty ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 89/100.",
-      "pt": "Sporting Clays by Charles Doty é um jogo homebrew de Nintendo 64. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 89/100.",
-      "ru": "Sporting Clays by Charles Doty — homebrew-игра для Nintendo 64. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 89/100.",
-      "zh": "Sporting Clays by Charles Doty 是一款 Nintendo 64 homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：89/100。",
-      "ja": "Sporting Clays by Charles Doty は Nintendo 64 のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：89/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FSporting%2520Clays%2520by%2520Charles%2520Doty%2520(PD).z64",
-    "gameId": "n64-pd-sporting-clays-by-charles-doty",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 89,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
   },
   {
     "name": "Sqrxz (V1.1)",
@@ -21108,29 +20143,6 @@ window.appData = [
     "platform": "NES",
     "retroClient": true,
     "score": 92,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Star Fighter",
-    "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Game_Boy_Color@master/Named_Snaps/Space%20Invaders%20(USA%2C%20Europe)%20(GB%20Compatible).png",
-    "description": {
-      "es": "Star Fighter: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 88/100.",
-      "en": "Star Fighter is a Game Boy Color homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 88/100.",
-      "fr": "Star Fighter est un jeu homebrew Game Boy Color. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 88/100.",
-      "de": "Star Fighter ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 88/100.",
-      "pt": "Star Fighter é um jogo homebrew de Game Boy Color. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 88/100.",
-      "ru": "Star Fighter — homebrew-игра для Game Boy Color. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 88/100.",
-      "zh": "Star Fighter 是一款 Game Boy Color homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：88/100。",
-      "ja": "Star Fighter は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：88/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FStar%2520Fighter%2520by%2520Jonathan%2520Waugh%2520(PD)%2520%255BC%255D.gbc",
-    "gameId": "gb-star-fighter",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 88,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -21226,22 +20238,6 @@ window.appData = [
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
-  },
-  {
-    "name": "Stargunner",
-    "image": "https://ifilex.github.io/WineBOX-Store/box/starg.jpg",
-    "description": {
-      "es": "Juego de guerra espacial.",
-      "de": "Weltraumkriegsspiel.",
-      "fr": "Jeu de guerre spatiale.",
-      "it": "Gioco di guerra spaziale.",
-      "pt": "Jogo de guerra espacial.",
-      "ru": "Космическая военная игра.",
-      "zh": "太空战争游戏。",
-      "ja": "宇宙戦争ゲーム。"
-    },
-    "category": "arcade",
-    "link": "https://ifilex.github.io/WineBOX-Store/stargunner.html"
   },
   {
     "name": "Stargunner",
@@ -21672,29 +20668,6 @@ window.appData = [
     "platform": "SNES",
     "retroClient": true,
     "score": 81,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Super Homebrew War",
-    "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System@master/Named_Snaps/Super%20Homebrew%20War%20(World)%20(Aftermarket)%20(Unl).png",
-    "description": {
-      "es": "Super Homebrew War: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 90/100.",
-      "en": "Super Homebrew War is a NES homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 90/100.",
-      "fr": "Super Homebrew War est un jeu homebrew NES. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 90/100.",
-      "de": "Super Homebrew War ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 90/100.",
-      "pt": "Super Homebrew War é um jogo homebrew de NES. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 90/100.",
-      "ru": "Super Homebrew War — homebrew-игра для NES. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 90/100.",
-      "zh": "Super Homebrew War 是一款 NES homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：90/100。",
-      "ja": "Super Homebrew War は NES のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsuper-homebrew-war.nes",
-    "gameId": "nes-super-homebrew-war",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 90,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -22987,29 +21960,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/tombrider.html"
   },
   {
-    "name": "Top Shelf Challenge",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Nintendo-Game-Boy-Color-FL.jpg/960px-Nintendo-Game-Boy-Color-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Top Shelf Challenge: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 92/100.",
-      "en": "Top Shelf Challenge is a Game Boy Color homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 92/100.",
-      "fr": "Top Shelf Challenge est un jeu homebrew Game Boy Color. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 92/100.",
-      "de": "Top Shelf Challenge ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 92/100.",
-      "pt": "Top Shelf Challenge é um jogo homebrew de Game Boy Color. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 92/100.",
-      "ru": "Top Shelf Challenge — homebrew-игра для Game Boy Color. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 92/100.",
-      "zh": "Top Shelf Challenge 是一款 Game Boy Color homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：92/100。",
-      "ja": "Top Shelf Challenge は Game Boy Color のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：92/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTop%2520Shelf%2520Challenge%2520(PD)%2520%255BC%255D.gbc",
-    "gameId": "gb-top-shelf-challenge",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 92,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Traders: The Intergalactic Trading Game",
     "image": "https://ifilex.github.io/WineBOX-Store/box/traders.jpg",
     "description": {
@@ -23046,29 +21996,6 @@ window.appData = [
     "retroClient": true,
     "score": 91,
     "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Tristar and Lightforce Quake Intro by Ayatollah & Mike",
-    "image": "https://cdn.jsdelivr.net/gh/libretro-thumbnails/Nintendo_-_Nintendo_64@master/Named_Snaps/Quake%20II%20(USA).png",
-    "description": {
-      "es": "Producción homebrew / cracktro temática (Tristar and Lightforce Quake Intro) programada por Ayatollah & Mike (1999) y preservado en la colección pública de Dextrose/N64, con homenaje visual y animaciones 2D/3D clásicas en Nintendo 64. Estimula: foco atencional visual sostenido, seguimiento de textos en movimiento y transición cognitiva entre secuencias. Enfoque cognitivo: atención sostenida. Sesión recomendada: 10 min. Puntuación cognitiva: 84/100.",
-      "en": "Tristar and Lightforce Quake Intro by Ayatollah & Mike is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 10 minutes. Cognitive score: 84/100.",
-      "fr": "Tristar and Lightforce Quake Intro by Ayatollah & Mike est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 10 minutes. Score cognitif : 84/100.",
-      "de": "Tristar and Lightforce Quake Intro by Ayatollah & Mike ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 10 Minuten. Kognitiver Score: 84/100.",
-      "pt": "Tristar and Lightforce Quake Intro by Ayatollah & Mike é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 10 minutos. Pontuação cognitiva: 84/100.",
-      "ru": "Tristar and Lightforce Quake Intro by Ayatollah & Mike — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 10 минут. Когнитивный балл: 84/100.",
-      "zh": "Tristar and Lightforce Quake Intro by Ayatollah & Mike 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 10 分钟。认知评分：84/100。",
-      "ja": "Tristar and Lightforce Quake Intro by Ayatollah & Mike は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：10 分。認知スコア：84/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FTristar%2520and%2520Lightforce%2520Quake%2520Intro%2520by%2520Ayatollah%2520%2526%2520Mike%2520(PD).z64",
-    "gameId": "n64-pd-tristar-and-lightforce-quake-intro-by-ayatollah-mike",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 84,
-    "recommendedMinutes": 10,
     "romAvailable": true,
     "romHttpStatus": 200
   },
@@ -23638,29 +22565,6 @@ window.appData = [
     "platform": "SNES",
     "retroClient": true,
     "score": 80,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Viewn64",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/N64-Console-Set.png/960px-N64-Console-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Viewn64: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "Viewn64 is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "Viewn64 est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "Viewn64 ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Viewn64 é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Viewn64 — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "Viewn64 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "Viewn64 は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fviewn64.v64",
-    "gameId": "n64-viewn64",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 85,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -25245,29 +24149,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Yarmico2",
-    "image": "https://archive.org/download/Yarmico2/Screenshot1.png",
-    "description": {
-      "es": "Yarmico2 es un título arcade de acción, puntería y reflejos controlados para PlayStation creado por gwald (2023), verificado en formato .ZIP compatible. (Net Yaroze game jam game Yarmico 2 Source on the cdrom and: https://github.com/gwald/yarmico2 HTML version here: https://gwald.github.io/yarmico2) Impacto cognitivo: entrena la atención selectiva sobre blancos móviles, el control de impulsos motores y la regulación emocional bajo ritmo dinámico moderado. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Yarmico2 is a PlayStation homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Yarmico2 est un jeu homebrew PlayStation. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Yarmico2 ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Yarmico2 é um jogo homebrew de PlayStation. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Yarmico2 — homebrew-игра для PlayStation. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Yarmico2 是一款 PlayStation homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Yarmico2 は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2FYarmico2%2Fyarmico2.zip",
-    "gameId": "psx-ia-yarmico2",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Yopaz IceStar",
     "image": "https://archive.org/download/yopazicestar-1/Unbenannt.PNG",
     "description": {
@@ -25392,29 +24273,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "zblast",
-    "image": "https://archive.org/download/zblast/zblast.PNG",
-    "description": {
-      "es": "zblast es un título arcade de acción, puntería y reflejos controlados para PlayStation creado por Russell Marks (2001), verificado en formato .ZIP compatible. Impacto cognitivo: entrena la atención selectiva sobre blancos móviles, el control de impulsos motores y la regulación emocional bajo ritmo dinámico moderado. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "zblast is a PlayStation homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "zblast est un jeu homebrew PlayStation. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "zblast ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "zblast é um jogo homebrew de PlayStation. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "zblast — homebrew-игра для PlayStation. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "zblast 是一款 PlayStation homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "zblast は PlayStation のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fzblast%2Fpsxzb.zip",
-    "gameId": "psx-ia-zblast",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Zcp Standalone",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -25433,29 +24291,6 @@ window.appData = [
     "platform": "NES",
     "retroClient": true,
     "score": 91,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Zd2Yr",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/SNES-Mod1-Console-Set.jpg/960px-SNES-Mod1-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Zd2Yr: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Zd2Yr is a Super Nintendo homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Zd2Yr est un jeu homebrew Super Nintendo. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Zd2Yr ist ein Super Nintendo-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Zd2Yr é um jogo homebrew de Super Nintendo. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Zd2Yr — homebrew-игра для Super Nintendo. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Zd2Yr 是一款 Super Nintendo homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Zd2Yr は Super Nintendo のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "arcade",
-    "link": "https://winebox.cloud/webretro.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FZD2YR.SMC",
-    "gameId": "snes-zd2yr",
-    "platform": "SNES",
-    "retroClient": true,
-    "score": 86,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
