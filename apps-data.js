@@ -1684,7 +1684,7 @@ window.appData = [
       "zh": "Betelgeuse 0.1.1 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：86/100。",
       "ja": "Betelgeuse 0.1.1 は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fbetelgeuse_0.1.1.nes",
     "gameId": "nes-betelgeuse-0-1-1",
     "platform": "NES",
@@ -2187,7 +2187,7 @@ window.appData = [
       "zh": "Blt 是一款 Super Nintendo homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：86/100。",
       "ja": "Blt は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FBLT.sfc",
     "gameId": "snes-blt",
     "platform": "SNES",
@@ -2302,7 +2302,7 @@ window.appData = [
       "zh": "Bombsweeper 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：80/100。",
       "ja": "Bombsweeper は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FBombSweeper.nes",
     "gameId": "nes-bombsweeper",
     "platform": "NES",
@@ -2479,7 +2479,7 @@ window.appData = [
       "zh": "Boxes 是一款 Game Boy homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：83/100。",
       "ja": "Boxes は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBoxes%2520(Bung)%2520(PD).gb",
     "gameId": "gb-boxes",
     "platform": "GB",
@@ -2587,7 +2587,7 @@ window.appData = [
       "zh": "Brickster 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：79/100。",
       "ja": "Brickster は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FBrickster%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-brickster",
     "platform": "GBC",
@@ -3355,7 +3355,7 @@ window.appData = [
       "zh": "Classic Kong Complete (U) V2 01 是一款 Super Nintendo homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：79/100。",
       "ja": "Classic Kong Complete (U) V2 01 は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
-    "category": "multimedia",
+    "category": "arcade",
     "link": "https://winebox.cloud/webretro.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FClassic%2520Kong%2520Complete%2520(U)%2520V2-01.smc",
     "gameId": "snes-classic-kong-complete-u-v2-01",
     "platform": "SNES",
@@ -3502,7 +3502,7 @@ window.appData = [
       "zh": "Codemaster Main 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：81/100。",
       "ja": "Codemaster Main は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FCodeMaster_Main.nes",
     "gameId": "nes-codemaster-main",
     "platform": "NES",
@@ -3525,7 +3525,7 @@ window.appData = [
       "zh": "Coffee Drop 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：87/100。",
       "ja": "Coffee Drop は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FCoffee%2520Drop%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-coffee-drop",
     "platform": "GBC",
@@ -5331,7 +5331,7 @@ window.appData = [
       "zh": "Errorrush 是一款 Sega Genesis homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：83/100。",
       "ja": "Errorrush は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Ferrorrush.smd",
     "gameId": "gen-errorrush",
     "platform": "GEN",
@@ -5673,29 +5673,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Fire Gear",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/firegear/20110402_firegear.png",
-    "description": {
-      "es": "Fire Gear: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 87/100.",
-      "en": "Fire Gear is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 87/100.",
-      "fr": "Fire Gear est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 87/100.",
-      "de": "Fire Gear ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 87/100.",
-      "pt": "Fire Gear é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 87/100.",
-      "ru": "Fire Gear — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 87/100.",
-      "zh": "Fire Gear 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：87/100。",
-      "ja": "Fire Gear は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
-    },
-    "category": "multimedia",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFire%2520Gear%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
-    "gameId": "gb-fire-gear",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 87,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "FiwixOS",
     "image": "https://ifilex.github.io/WineBOX-Store/box/shot-vga-login-fiwixos35.png",
     "description": {
@@ -5793,7 +5770,7 @@ window.appData = [
       "zh": "Flappyjack 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：79/100。",
       "ja": "Flappyjack は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
-    "category": "multimedia",
+    "category": "arcade",
     "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fflappyjack.nes",
     "gameId": "nes-flappyjack",
     "platform": "NES",
@@ -5997,7 +5974,7 @@ window.appData = [
       "zh": "Friki Race 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：84/100。",
       "ja": "Friki Race は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FFriki%2520Race%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-friki-race",
     "platform": "GBC",
@@ -6681,7 +6658,7 @@ window.appData = [
       "zh": "Genpoker 是一款 Sega Genesis homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：81/100。",
       "ja": "Genpoker は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
-    "category": "multimedia",
+    "category": "rts",
     "link": "https://winebox.cloud/webretro.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fgenpoker.smd",
     "gameId": "gen-genpoker",
     "platform": "GEN",
@@ -7368,7 +7345,7 @@ window.appData = [
       "zh": "Huelsi (Alpha 8) 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：85/100。",
       "ja": "Huelsi (Alpha 8) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FHuelsi%2520(Alpha%25208)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-huelsi-alpha-8",
     "platform": "GBC",
@@ -7391,7 +7368,7 @@ window.appData = [
       "zh": "Hungry Are The Dead 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：86/100。",
       "ja": "Hungry Are The Dead は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FHungry%2520are%2520the%2520Dead%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-hungry-are-the-dead",
     "platform": "GBC",
@@ -7731,7 +7708,7 @@ window.appData = [
       "zh": "Jet Pilot Rising (J) (V1.1) 是一款 Super Nintendo homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：78/100。",
       "ja": "Jet Pilot Rising (J) (V1.1) は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
-    "category": "multimedia",
+    "category": "arcade",
     "link": "https://winebox.cloud/webretro.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FJet%2520Pilot%2520Rising%2520(J)%2520(V1.1).sfc",
     "gameId": "snes-jet-pilot-rising-j-v1-1",
     "platform": "SNES",
@@ -7954,7 +7931,7 @@ window.appData = [
       "zh": "Jupiter Scope 2 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：81/100。",
       "ja": "Jupiter Scope 2 は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FJupiter%2520Scope%25202.nes",
     "gameId": "nes-jupiter-scope-2",
     "platform": "NES",
@@ -8239,7 +8216,7 @@ window.appData = [
       "zh": "Kyff 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：81/100。",
       "ja": "Kyff は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fkyff.nes",
     "gameId": "nes-kyff",
     "platform": "NES",
@@ -8341,7 +8318,7 @@ window.appData = [
       "zh": "Labyrinth 是一款 Game Boy homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：88/100。",
       "ja": "Labyrinth は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLabyrinth%2520(Bung)%2520(PD).gb",
     "gameId": "gb-labyrinth",
     "platform": "GB",
@@ -8479,7 +8456,7 @@ window.appData = [
       "zh": "Lawnboy 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：87/100。",
       "ja": "Lawnboy は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：87/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FLawnboy%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-lawnboy",
     "platform": "GBC",
@@ -8848,7 +8825,7 @@ window.appData = [
       "zh": "Lunarlimit 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：81/100。",
       "ja": "Lunarlimit は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Flunarlimit.nes",
     "gameId": "nes-lunarlimit",
     "platform": "NES",
@@ -9475,29 +9452,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Megahawks Inc Musicdisk 1",
-    "image": "https://n64squid.com/wp-content/uploads/2024/11/megahawks-music-disk-0.jpg",
-    "description": {
-      "es": "Musicdisk de dominio público compilado por Megahawks Inc. que reúne pistas clásicas estilo módulo Amiga de los años 80 reproducibles en la arquitectura RCP del N64. Estimula: regulación emocional mediante escucha atenta de patrones chiptune rítmicos y descanso sensorial. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Megahawks Inc Musicdisk 1 is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Megahawks Inc Musicdisk 1 est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Megahawks Inc Musicdisk 1 ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Megahawks Inc Musicdisk 1 é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Megahawks Inc Musicdisk 1 — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Megahawks Inc Musicdisk 1 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Megahawks Inc Musicdisk 1 は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "multimedia",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fraw.githubusercontent.com%2FDerekTurtleRoe%2FN64-PD-ROMS%2Fmaster%2FROMS%2FHomebrew%2FMegahawks%2520Inc%2520Musicdisk%25201%2520(PD).z64",
-    "gameId": "n64-pd-megahawks-inc-musicdisk-1",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Megamindtris",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/minitris/gameover.png",
     "description": {
@@ -10003,7 +9957,7 @@ window.appData = [
       "zh": "Mojon Twins Jet Paco 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：85/100。",
       "ja": "Mojon Twins Jet Paco は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
-    "category": "multimedia",
+    "category": "arcade",
     "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--jet-paco.nes",
     "gameId": "nes-mojon-twins-jet-paco",
     "platform": "NES",
@@ -10026,7 +9980,7 @@ window.appData = [
       "zh": "Mojon Twins Lala The Magical (Gnrom) 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：82/100。",
       "ja": "Mojon Twins Lala The Magical (Gnrom) は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
-    "category": "multimedia",
+    "category": "arcade",
     "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--lala-the-magical-(gnrom).nes",
     "gameId": "nes-mojon-twins-lala-the-magical-gnrom",
     "platform": "NES",
@@ -10049,7 +10003,7 @@ window.appData = [
       "zh": "Mojon Twins Multicart 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：88/100。",
       "ja": "Mojon Twins Multicart は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
-    "category": "multimedia",
+    "category": "arcade",
     "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fmojon-twins--multicart.nes",
     "gameId": "nes-mojon-twins-multicart",
     "platform": "NES",
@@ -10166,29 +10120,6 @@ window.appData = [
     },
     "category": "arcade",
     "link": "https://ifilex.github.io/WineBOX-Store/midemo.html"
-  },
-  {
-    "name": "Monophobia",
-    "image": "https://archive.org/download/monophobia-2000-witchcraft-pd/wc.PNG",
-    "description": {
-      "es": "Monophobia es una producción musical rítmica e interactiva para PlayStation creado por Witchcraft (2000), verificado en formato .ZIP compatible. Impacto cognitivo: fortalece la sincronización auditivo-motora, el procesamiento secuencial de patrones rítmicos y la regulación afectiva que reduce la rumiación ansiosa. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "Monophobia is a PlayStation homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "Monophobia est un jeu homebrew PlayStation. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "Monophobia ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Monophobia é um jogo homebrew de PlayStation. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Monophobia — homebrew-игра для PlayStation. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "Monophobia 是一款 PlayStation homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "Monophobia は PlayStation のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "multimedia",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fmonophobia-2000-witchcraft-pd%2FMonophobia%2520(2000)(Witchcraft)(PD).zip",
-    "gameId": "psx-ia-monophobia",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
   },
   {
     "name": "Moon Fighter (Bung V4)",
@@ -10351,7 +10282,7 @@ window.appData = [
       "zh": "Msa 是一款 Sega Genesis homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：83/100。",
       "ja": "Msa は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fmsa.smd",
     "gameId": "gen-msa",
     "platform": "GEN",
@@ -10459,7 +10390,7 @@ window.appData = [
       "zh": "N Warp Daisakusen V1.1 是一款 Super Nintendo homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：78/100。",
       "ja": "N Warp Daisakusen V1.1 は Super Nintendo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=snes9x&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FSNES%2FN-Warp%2520Daisakusen%2520V1.1.smc",
     "gameId": "snes-n-warp-daisakusen-v1-1",
     "platform": "SNES",
@@ -10505,7 +10436,7 @@ window.appData = [
       "zh": "Nanosynth 是一款 Game Boy homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：80/100。",
       "ja": "Nanosynth は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNanoSynth%2520(PD).gb",
     "gameId": "gb-nanosynth",
     "platform": "GB",
@@ -10800,7 +10731,7 @@ window.appData = [
       "zh": "Nesnake 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：82/100。",
       "ja": "Nesnake は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
-    "category": "multimedia",
+    "category": "arcade",
     "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FNeSnake.nes",
     "gameId": "nes-nesnake",
     "platform": "NES",
@@ -10940,7 +10871,7 @@ window.appData = [
       "zh": "Night Driving Atari 2600 是一款 Game Boy homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：82/100。",
       "ja": "Night Driving Atari 2600 は Game Boy のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNight%2520Driving%2520-%2520Atari%25202600%2520(PD).gb",
     "gameId": "gb-night-driving-atari-2600",
     "platform": "GB",
@@ -10965,29 +10896,6 @@ window.appData = [
     },
     "category": "games",
     "link": "https://ifilex.github.io/WineBOX-Store/nite3d.html"
-  },
-  {
-    "name": "Nightmode",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/nightmode/62.png",
-    "description": {
-      "es": "Nightmode: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 83/100.",
-      "en": "Nightmode is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 83/100.",
-      "fr": "Nightmode est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 83/100.",
-      "de": "Nightmode ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 83/100.",
-      "pt": "Nightmode é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 83/100.",
-      "ru": "Nightmode — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 83/100.",
-      "zh": "Nightmode 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：83/100。",
-      "ja": "Nightmode は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
-    },
-    "category": "multimedia",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNightmode%2520(PD)%2520%255BC%255D.gbc",
-    "gameId": "gb-nightmode",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 83,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
   },
   {
     "name": "Ninjamuncher",
@@ -11048,7 +10956,7 @@ window.appData = [
       "zh": "Ninsslider 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：84/100。",
       "ja": "Ninsslider は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
     },
-    "category": "multimedia",
+    "category": "game",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNiNSslider%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-ninsslider",
     "platform": "GBC",
@@ -11202,7 +11110,7 @@ window.appData = [
       "zh": "Nodrop V1.0 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：82/100。",
       "ja": "Nodrop V1.0 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FNoDrop%2520V1.0%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-nodrop-v1-0",
     "platform": "GBC",
@@ -11302,52 +11210,6 @@ window.appData = [
     "platform": "NES",
     "retroClient": true,
     "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Npm Neo1",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Neo-Geo-Pocket-Color-Blue-Left.jpg/960px-Neo-Geo-Pocket-Color-Blue-Left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Npm Neo1: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 79/100.",
-      "en": "Npm Neo1 is a Neo Geo homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 79/100.",
-      "fr": "Npm Neo1 est un jeu homebrew Neo Geo. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 79/100.",
-      "de": "Npm Neo1 ist ein Neo Geo-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 79/100.",
-      "pt": "Npm Neo1 é um jogo homebrew de Neo Geo. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 79/100.",
-      "ru": "Npm Neo1 — homebrew-игра для Neo Geo. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 79/100.",
-      "zh": "Npm Neo1 是一款 Neo Geo homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：79/100。",
-      "ja": "Npm Neo1 は Neo Geo のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
-    },
-    "category": "multimedia",
-    "link": "https://winebox.cloud/webretro.html?core=neocd&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNEO%2Fnpm-neo1.ngp",
-    "gameId": "neo-npm-neo1",
-    "platform": "NEO",
-    "retroClient": true,
-    "score": 79,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Nu3",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/N64-Console-Set.png/960px-N64-Console-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Nu3: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 88/100.",
-      "en": "Nu3 is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 88/100.",
-      "fr": "Nu3 est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 88/100.",
-      "de": "Nu3 ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 88/100.",
-      "pt": "Nu3 é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 88/100.",
-      "ru": "Nu3 — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 88/100.",
-      "zh": "Nu3 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：88/100。",
-      "ja": "Nu3 は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
-    },
-    "category": "multimedia",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fnu3.z64",
-    "gameId": "n64-nu3",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 88,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -11804,29 +11666,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Paddleneat",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/breakout-demo/20110402_breakout_demo.png",
-    "description": {
-      "es": "Paddleneat: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 79/100.",
-      "en": "Paddleneat is a NES homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 79/100.",
-      "fr": "Paddleneat est un jeu homebrew NES. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 79/100.",
-      "de": "Paddleneat ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 79/100.",
-      "pt": "Paddleneat é um jogo homebrew de NES. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 79/100.",
-      "ru": "Paddleneat — homebrew-игра для NES. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 79/100.",
-      "zh": "Paddleneat 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：79/100。",
-      "ja": "Paddleneat は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
-    },
-    "category": "multimedia",
-    "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fpaddleneat.nes",
-    "gameId": "nes-paddleneat",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 79,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Paint",
     "image": "https://ifilex.github.io/WineBOX-Store/box/paint.jpg",
     "description": {
@@ -11871,7 +11710,7 @@ window.appData = [
       "zh": "Pakman 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：81/100。",
       "ja": "Pakman は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
     },
-    "category": "multimedia",
+    "category": "arcade",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FPakman%2520by%2520Robsoft%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-pakman",
     "platform": "GBC",
@@ -11942,29 +11781,6 @@ window.appData = [
     },
     "category": "games",
     "link": "https://ifilex.github.io/WineBOX-Store/webapps/pathfinders/index.html"
-  },
-  {
-    "name": "Pawlov",
-    "image": "https://archive.org/download/pawlov/pawlov.PNG",
-    "description": {
-      "es": "Pawlov es una producción musical rítmica e interactiva para PlayStation creado por Elitegroup (1999), verificado en formato .ZIP compatible. Impacto cognitivo: fortalece la sincronización auditivo-motora, el procesamiento secuencial de patrones rítmicos y la regulación afectiva que reduce la rumiación ansiosa. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "Pawlov is a PlayStation homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "Pawlov est un jeu homebrew PlayStation. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "Pawlov ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Pawlov é um jogo homebrew de PlayStation. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Pawlov — homebrew-игра для PlayStation. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "Pawlov 是一款 PlayStation homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "Pawlov は PlayStation のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "multimedia",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpawlov%2Fpawlov.zip",
-    "gameId": "psx-ia-pawlov",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
   },
   {
     "name": "Pazeek",
@@ -12065,7 +11881,7 @@ window.appData = [
       "zh": "Pegs 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：79/100。",
       "ja": "Pegs は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
-    "category": "multimedia",
+    "category": "arcade",
     "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fpegs.nes",
     "gameId": "nes-pegs",
     "platform": "NES",
@@ -12861,29 +12677,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "PSXFunkin",
-    "image": "https://archive.org/download/psxfunkin.t-0.12/Unbenannt.PNG",
-    "description": {
-      "es": "PSXFunkin es una producción musical rítmica e interactiva para PlayStation creado por cuckydev (2021), verificado en formato .ZIP compatible. Impacto cognitivo: fortalece la sincronización auditivo-motora, el procesamiento secuencial de patrones rítmicos y la regulación afectiva que reduce la rumiación ansiosa. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 90/100.",
-      "en": "PSXFunkin is a PlayStation homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 90/100.",
-      "fr": "PSXFunkin est un jeu homebrew PlayStation. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 90/100.",
-      "de": "PSXFunkin ist ein PlayStation-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 90/100.",
-      "pt": "PSXFunkin é um jogo homebrew de PlayStation. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 90/100.",
-      "ru": "PSXFunkin — homebrew-игра для PlayStation. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 90/100.",
-      "zh": "PSXFunkin 是一款 PlayStation homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：90/100。",
-      "ja": "PSXFunkin は PlayStation のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：90/100。"
-    },
-    "category": "multimedia",
-    "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsxfunkin.t-0.12%2FPSXFunkin.t0.12.zip",
-    "gameId": "psx-ia-psxfunkin",
-    "platform": "PSX",
-    "retroClient": true,
-    "score": 90,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Psychic Duel (4 versions)",
     "image": "https://archive.org/download/PDUEL/00cover_itemimage.JPG",
     "description": {
@@ -12923,29 +12716,6 @@ window.appData = [
     "link": "https://winebox.cloud/webretro.html?core=mednafen_psx_hw&rom=https%3A%2F%2Farchive.org%2Fcors%2Fpsychon_collection%2FPSYCHON.zip",
     "gameId": "psx-ia-psychon-3-variants",
     "platform": "PSX",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Psyco",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/N64-Console-Set.png/960px-N64-Console-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Psyco: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Psyco is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Psyco est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Psyco ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Psyco é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Psyco — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Psyco 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Psyco は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "multimedia",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FPsyco.v64",
-    "gameId": "n64-psyco",
-    "platform": "N64",
     "retroClient": true,
     "score": 86,
     "recommendedMinutes": 15,
@@ -13420,7 +13190,7 @@ window.appData = [
       "zh": "Rickdangerous 是一款 Sega Genesis homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：88/100。",
       "ja": "Rickdangerous は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Frickdangerous.smd",
     "gameId": "gen-rickdangerous",
     "platform": "GEN",
@@ -13482,7 +13252,7 @@ window.appData = [
       "zh": "Riseofamondus 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：85/100。",
       "ja": "Riseofamondus は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Friseofamondus.nes",
     "gameId": "nes-riseofamondus",
     "platform": "NES",
@@ -13920,29 +13690,6 @@ window.appData = [
     "link": "https://ifilex.github.io/WineBOX-Store/sm.html"
   },
   {
-    "name": "Same Or Not",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/same-or-not/20110402_same_or_not.gif",
-    "description": {
-      "es": "Same Or Not: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 81/100.",
-      "en": "Same Or Not is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 81/100.",
-      "fr": "Same Or Not est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 81/100.",
-      "de": "Same Or Not ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 81/100.",
-      "pt": "Same Or Not é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 81/100.",
-      "ru": "Same Or Not — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 81/100.",
-      "zh": "Same Or Not 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：81/100。",
-      "ja": "Same Or Not は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：81/100。"
-    },
-    "category": "multimedia",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSame%2520Or%2520Not%2520(PD)%2520%255BC%255D.gbc",
-    "gameId": "gb-same-or-not",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 81,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Sango Fighter",
     "image": "https://ifilex.github.io/WineBOX-Store/box/sango.gif",
     "description": {
@@ -14050,7 +13797,7 @@ window.appData = [
       "zh": "Scramble 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：85/100。",
       "ja": "Scramble は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FScramble%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-scramble",
     "platform": "GBC",
@@ -14073,7 +13820,7 @@ window.appData = [
       "zh": "Seggala V0.06 (Jue) [X] 是一款 Sega Genesis homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：82/100。",
       "ja": "Seggala V0.06 (Jue) [X] は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
-    "category": "multimedia",
+    "category": "arcade",
     "link": "https://winebox.cloud/webretro.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2FSegGala%2520V0.06%2520(PD)%2520(JUE)%2520%255Bx%255D.SMD",
     "gameId": "gen-seggala-v0-06-jue-x",
     "platform": "GEN",
@@ -14632,7 +14379,7 @@ window.appData = [
       "zh": "Slugs (Lik Sang) 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：79/100。",
       "ja": "Slugs (Lik Sang) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
-    "category": "multimedia",
+    "category": "arcade",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSlugs%2520(Lik-Sang)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-slugs-lik-sang",
     "platform": "GBC",
@@ -14655,7 +14402,7 @@ window.appData = [
       "zh": "Snail Maze 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：82/100。",
       "ja": "Snail Maze は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
-    "category": "multimedia",
+    "category": "arcade",
     "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsnail_maze.nes",
     "gameId": "nes-snail-maze",
     "platform": "NES",
@@ -14753,29 +14500,6 @@ window.appData = [
     "platform": "SNES",
     "retroClient": true,
     "score": 92,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
-    "name": "Snaps",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Commodore_64.jpg/960px-Commodore_64.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Snaps: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 80/100.",
-      "en": "Snaps is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 80/100.",
-      "fr": "Snaps est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 80/100.",
-      "de": "Snaps ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 80/100.",
-      "pt": "Snaps é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 80/100.",
-      "ru": "Snaps — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 80/100.",
-      "zh": "Snaps 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：80/100。",
-      "ja": "Snaps は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
-    },
-    "category": "multimedia",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSnaps%2520(PD)%2520%255BC%255D.gbc",
-    "gameId": "gb-snaps",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 80,
     "recommendedMinutes": 15,
     "romAvailable": true,
     "romHttpStatus": 200
@@ -14963,29 +14687,6 @@ window.appData = [
     "link": "https://copy.sh/v86/?profile=sortix"
   },
   {
-    "name": "Sos",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Commodore_64.jpg/960px-Commodore_64.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Sos: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 84/100.",
-      "en": "Sos is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 84/100.",
-      "fr": "Sos est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 84/100.",
-      "de": "Sos ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 84/100.",
-      "pt": "Sos é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 84/100.",
-      "ru": "Sos — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 84/100.",
-      "zh": "Sos 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：84/100。",
-      "ja": "Sos は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
-    },
-    "category": "multimedia",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FSOS%2520by%2520R-Lab%2520(PD)%2520%255BC%255D.gbc",
-    "gameId": "gb-sos",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 84,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Soso",
     "image": "https://ifilex.github.io/WineBOX-Store/box/soso-v0.3.png",
     "description": {
@@ -15000,29 +14701,6 @@ window.appData = [
     },
     "category": "apps",
     "link": "https://copy.sh/v86/?profile=soso"
-  },
-  {
-    "name": "Sound2",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Chiptune-Setup-Game-Boys.jpg/960px-Chiptune-Setup-Game-Boys.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "description": {
-      "es": "Sound2: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 84/100.",
-      "en": "Sound2 is a NES homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 84/100.",
-      "fr": "Sound2 est un jeu homebrew NES. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 84/100.",
-      "de": "Sound2 ist ein NES-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 84/100.",
-      "pt": "Sound2 é um jogo homebrew de NES. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 84/100.",
-      "ru": "Sound2 — homebrew-игра для NES. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 84/100.",
-      "zh": "Sound2 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：84/100。",
-      "ja": "Sound2 は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：84/100。"
-    },
-    "category": "multimedia",
-    "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Fsound2.nes",
-    "gameId": "nes-sound2",
-    "platform": "NES",
-    "retroClient": true,
-    "score": 84,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
   },
   {
     "name": "South Pong",
@@ -15470,7 +15148,7 @@ window.appData = [
       "zh": "Sting 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：80/100。",
       "ja": "Sting は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
-    "category": "multimedia",
+    "category": "arcade",
     "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSTING.nes",
     "gameId": "nes-sting",
     "platform": "NES",
@@ -15493,7 +15171,7 @@ window.appData = [
       "zh": "Stomp The Slime 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：79/100。",
       "ja": "Stomp The Slime は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：79/100。"
     },
-    "category": "multimedia",
+    "category": "arcade",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FStomp%2520the%2520Slime%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-stomp-the-slime",
     "platform": "GBC",
@@ -15811,7 +15489,7 @@ window.appData = [
       "zh": "Superpainter V1.0 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：78/100。",
       "ja": "Superpainter V1.0 は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
-    "category": "multimedia",
+    "category": "arcade",
     "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FSuperPainter_v1.0.nes",
     "gameId": "nes-superpainter-v1-0",
     "platform": "NES",
@@ -16719,7 +16397,7 @@ window.appData = [
       "zh": "Tiger 1 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：78/100。",
       "ja": "Tiger 1 は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2Ftiger_1.nes",
     "gameId": "nes-tiger-1",
     "platform": "NES",
@@ -16993,7 +16671,7 @@ window.appData = [
       "zh": "Turret Duty 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：80/100。",
       "ja": "Turret Duty は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTurret%2520Duty%2520(Bung)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-turret-duty",
     "platform": "GBC",
@@ -17078,7 +16756,7 @@ window.appData = [
       "zh": "Twist (Bung V4) 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：82/100。",
       "ja": "Twist (Bung V4) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
-    "category": "multimedia",
+    "category": "arcade",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FTwist%2520(Bung%2520V4)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-twist-bung-v4",
     "platform": "GBC",
@@ -17393,7 +17071,7 @@ window.appData = [
       "zh": "Vila Caldan Color 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：83/100。",
       "ja": "Vila Caldan Color は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
-    "category": "multimedia",
+    "category": "arcade",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FVila%2520Caldan%2520Color%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-vila-caldan-color",
     "platform": "GBC",
@@ -17558,29 +17236,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Voidblade",
-    "image": "https://n64squid.com/wp-content/uploads/2022/02/voidblade-1.png",
-    "description": {
-      "es": "Voidblade: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 86/100.",
-      "en": "Voidblade is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 86/100.",
-      "fr": "Voidblade est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 86/100.",
-      "de": "Voidblade ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 86/100.",
-      "pt": "Voidblade é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 86/100.",
-      "ru": "Voidblade — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 86/100.",
-      "zh": "Voidblade 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：86/100。",
-      "ja": "Voidblade は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：86/100。"
-    },
-    "category": "multimedia",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2Fvoidblade.z64",
-    "gameId": "n64-voidblade",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 86,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "VoxBichos",
     "image": "https://ifilex.github.io/WineBOX-Store/box/worms.jpg",
     "description": {
@@ -17729,7 +17384,7 @@ window.appData = [
       "zh": "Wackywilly 是一款 Sega Genesis homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：80/100。",
       "ja": "Wackywilly は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：80/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2Fwackywilly.smd",
     "gameId": "gen-wackywilly",
     "platform": "GEN",
@@ -17964,7 +17619,7 @@ window.appData = [
       "zh": "Whackemon (Quang2000) 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：83/100。",
       "ja": "Whackemon (Quang2000) は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：83/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FWhackemon%2520(Quang2000)%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-whackemon-quang2000",
     "platform": "GBC",
@@ -18542,7 +18197,7 @@ window.appData = [
       "zh": "Xevious Millennium 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：88/100。",
       "ja": "Xevious Millennium は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：88/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FXevious%2520Millennium%2520(PD)%2520%255BC%255D.gbc",
     "gameId": "gb-xevious-millennium",
     "platform": "GBC",
@@ -18673,7 +18328,7 @@ window.appData = [
       "zh": "Youareinsignificant 是一款 NES homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：78/100。",
       "ja": "Youareinsignificant は NES のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=nestopia&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FNES%2FYouAreInsignificant.nes",
     "gameId": "nes-youareinsignificant",
     "platform": "NES",
@@ -18813,7 +18468,7 @@ window.appData = [
       "zh": "Zerotol 是一款 Sega Genesis homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：82/100。",
       "ja": "Zerotol は Sega Genesis のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：82/100。"
     },
-    "category": "multimedia",
+    "category": "games",
     "link": "https://winebox.cloud/webretro.html?core=genesis_plus_gx&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGEN%2FZEROTOL.smd",
     "gameId": "gen-zerotol",
     "platform": "GEN",
