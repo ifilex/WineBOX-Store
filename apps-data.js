@@ -733,29 +733,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Ant Soldiers (Demo)",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/ant-soldiers/20110402_ant_soldiers.png",
-    "description": {
-      "es": "Ant Soldiers (Demo): Promueve la pausa reflexiva motora e inhibición de respuestas automáticas prepotentes, entrenando la paciencia y sincronización precisa. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: control de impulsos. Sesión recomendada: 15 min. Puntuación cognitiva: 84/100.",
-      "en": "Ant Soldiers (Demo) is a Game Boy homebrew game. Cognitive focus: impulse control. Recommended session: 15 minutes. Cognitive score: 84/100.",
-      "fr": "Ant Soldiers (Demo) est un jeu homebrew Game Boy. Axe cognitif : contrôle des impulsions. Session recommandée : 15 minutes. Score cognitif : 84/100.",
-      "de": "Ant Soldiers (Demo) ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: Impulskontrolle. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 84/100.",
-      "pt": "Ant Soldiers (Demo) é um jogo homebrew de Game Boy. Foco cognitivo: controlo de impulsos. Sessão recomendada: 15 minutos. Pontuação cognitiva: 84/100.",
-      "ru": "Ant Soldiers (Demo) — homebrew-игра для Game Boy. Когнитивный акцент: контроль импульсов. Рекомендуемая сессия: 15 минут. Когнитивный балл: 84/100.",
-      "zh": "Ant Soldiers (Demo) 是一款 Game Boy homebrew 游戏。认知重点：冲动控制。建议每次 15 分钟。认知评分：84/100。",
-      "ja": "Ant Soldiers (Demo) は Game Boy のホームブリューゲームです。認知の焦点：衝動制御。推奨セッション：15 分。認知スコア：84/100。"
-    },
-    "category": "apps",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FAnt%2520Soldiers%2520(Demo)%2520(PD).gb",
-    "gameId": "gb-ant-soldiers-demo",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 84,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Apache",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/apache/20110402_apache.png",
     "description": {
@@ -6169,29 +6146,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Galaga Demo",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Game-Boy-FL.jpg/960px-Game-Boy-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Galaga Demo: Desarrolla la adaptabilidad mental frente a reglas dinámicas y contingencias lúdicas imprevistas sin generar sobrecarga sensorial. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: flexibilidad cognitiva. Sesión recomendada: 15 min. Puntuación cognitiva: 89/100.",
-      "en": "Galaga Demo is a Game Boy homebrew game. Cognitive focus: cognitive flexibility. Recommended session: 15 minutes. Cognitive score: 89/100.",
-      "fr": "Galaga Demo est un jeu homebrew Game Boy. Axe cognitif : flexibilité cognitive. Session recommandée : 15 minutes. Score cognitif : 89/100.",
-      "de": "Galaga Demo ist ein Game Boy-Homebrew-Spiel. Kognitiver Schwerpunkt: kognitive Flexibilität. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 89/100.",
-      "pt": "Galaga Demo é um jogo homebrew de Game Boy. Foco cognitivo: flexibilidade cognitiva. Sessão recomendada: 15 minutos. Pontuação cognitiva: 89/100.",
-      "ru": "Galaga Demo — homebrew-игра для Game Boy. Когнитивный акцент: когнитивная гибкость. Рекомендуемая сессия: 15 минут. Когнитивный балл: 89/100.",
-      "zh": "Galaga Demo 是一款 Game Boy homebrew 游戏。认知重点：认知灵活性。建议每次 15 分钟。认知评分：89/100。",
-      "ja": "Galaga Demo は Game Boy のホームブリューゲームです。認知の焦点：認知的柔軟性。推奨セッション：15 分。認知スコア：89/100。"
-    },
-    "category": "apps",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FGalaga%2520Demo%2520(PD).gb",
-    "gameId": "gb-galaga-demo",
-    "platform": "GB",
-    "retroClient": true,
-    "score": 89,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Galaxia",
     "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/galaxia/20110402_galaxia.png",
     "description": {
@@ -8156,29 +8110,6 @@ window.appData = [
     },
     "category": "apps",
     "link": "https://copy.sh/v86/?profile=kolibrios"
-  },
-  {
-    "name": "Ksintro",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/N64-Console-Set.png/960px-N64-Console-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "description": {
-      "es": "Ksintro: Estimula el mantenimiento continuo del foco atencional y la resistencia a la fatiga cognitiva mediante mecánicas de baja fidelidad visual y ritmo uniforme. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: atención sostenida. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "Ksintro is a Nintendo 64 homebrew game. Cognitive focus: sustained attention. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "Ksintro est un jeu homebrew Nintendo 64. Axe cognitif : attention soutenue. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "Ksintro ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Aufmerksamkeit. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Ksintro é um jogo homebrew de Nintendo 64. Foco cognitivo: atenção sustentada. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Ksintro — homebrew-игра для Nintendo 64. Когнитивный акцент: устойчивое внимание. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "Ksintro 是一款 Nintendo 64 homebrew 游戏。认知重点：持续注意力。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "Ksintro は Nintendo 64 のホームブリューゲームです。認知の焦点：持続注意力。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "apps",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FKsintro.v64",
-    "gameId": "n64-ksintro",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
   },
   {
     "name": "Kumi Daiko Beatoff 64",
@@ -10990,29 +10921,6 @@ window.appData = [
     "romHttpStatus": 200
   },
   {
-    "name": "Nintro64",
-    "image": "https://n64squid.com/wp-content/uploads/2020/07/nintro-64-start-presence-of-mind.jpg",
-    "description": {
-      "es": "Nintro64: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 78/100.",
-      "en": "Nintro64 is a Nintendo 64 homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 78/100.",
-      "fr": "Nintro64 est un jeu homebrew Nintendo 64. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 78/100.",
-      "de": "Nintro64 ist ein Nintendo 64-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 78/100.",
-      "pt": "Nintro64 é um jogo homebrew de Nintendo 64. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 78/100.",
-      "ru": "Nintro64 — homebrew-игра для Nintendo 64. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 78/100.",
-      "zh": "Nintro64 是一款 Nintendo 64 homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：78/100。",
-      "ja": "Nintro64 は Nintendo 64 のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：78/100。"
-    },
-    "category": "apps",
-    "link": "https://winebox.cloud/webretro.html?core=mupen64plus_next&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FN64%2FNintro64.v64",
-    "gameId": "n64-nintro64",
-    "platform": "N64",
-    "retroClient": true,
-    "score": 78,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
-  },
-  {
     "name": "Nn2 Ntsc",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/960px-NES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "description": {
@@ -11416,29 +11324,6 @@ window.appData = [
     },
     "category": "apps",
     "link": "https://ifilex.github.io/WineBOX-Store/soffice.html"
-  },
-  {
-    "name": "Open Source Pokemon Game, The Demo Release V0.1",
-    "image": "https://cdn.jsdelivr.net/gh/gbdev/database@master/entries/demiforce-demo/Demiforce%20Demo%20(PD)%20%5BC%5D.png",
-    "description": {
-      "es": "Open Source Pokemon Game, The Demo Release V0.1: Favorece la tolerancia a la frustración y la autorregulación autonómica mediante retos predecibles y atmósfera auditiva reconfortante. Diseñado para sesiones focalizadas de 15 minutos en WineBOX Cognitive. Enfoque cognitivo: regulación emocional. Sesión recomendada: 15 min. Puntuación cognitiva: 85/100.",
-      "en": "Open Source Pokemon Game, The Demo Release V0.1 is a Game Boy Color homebrew game. Cognitive focus: emotional regulation. Recommended session: 15 minutes. Cognitive score: 85/100.",
-      "fr": "Open Source Pokemon Game, The Demo Release V0.1 est un jeu homebrew Game Boy Color. Axe cognitif : régulation émotionnelle. Session recommandée : 15 minutes. Score cognitif : 85/100.",
-      "de": "Open Source Pokemon Game, The Demo Release V0.1 ist ein Game Boy Color-Homebrew-Spiel. Kognitiver Schwerpunkt: Emotionsregulation. Empfohlene Sitzung: 15 Minuten. Kognitiver Score: 85/100.",
-      "pt": "Open Source Pokemon Game, The Demo Release V0.1 é um jogo homebrew de Game Boy Color. Foco cognitivo: regulação emocional. Sessão recomendada: 15 minutos. Pontuação cognitiva: 85/100.",
-      "ru": "Open Source Pokemon Game, The Demo Release V0.1 — homebrew-игра для Game Boy Color. Когнитивный акцент: эмоциональная регуляция. Рекомендуемая сессия: 15 минут. Когнитивный балл: 85/100.",
-      "zh": "Open Source Pokemon Game, The Demo Release V0.1 是一款 Game Boy Color homebrew 游戏。认知重点：情绪调节。建议每次 15 分钟。认知评分：85/100。",
-      "ja": "Open Source Pokemon Game, The Demo Release V0.1 は Game Boy Color のホームブリューゲームです。認知の焦点：感情調整。推奨セッション：15 分。認知スコア：85/100。"
-    },
-    "category": "apps",
-    "link": "https://winebox.cloud/webretro.html?core=mgba&rom=https%3A%2F%2Fwineboxtool.cloud%2Fhomebrew%2FGameboy%2FOpen%2520Source%2520Pokemon%2520Game%252C%2520The%2520Demo%2520Release%2520V0.1%2520(PD)%2520%255BC%255D.gbc",
-    "gameId": "gb-open-source-pokemon-game-the-demo-release-v0-1",
-    "platform": "GBC",
-    "retroClient": true,
-    "score": 85,
-    "recommendedMinutes": 15,
-    "romAvailable": true,
-    "romHttpStatus": 200
   },
   {
     "name": "Open TTD",
