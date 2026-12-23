@@ -3,7 +3,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Program Manager</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Segoe+UI:wght@300;400;500;600&display=swap');
+/* Sin @import remoto: la fuente del sistema (Segoe UI) ya está en la lista
+   de respaldo. Así Program Manager funciona sin conexión. */
 
 body, html {
     height: 100%;
@@ -23,9 +24,10 @@ body, html {
     height: 100%;
     display: flex;
     flex-direction: column;
-    background-image: url('https://windows11.now.sh/img/backgrounds/default.jpg');
+    background-image: url('https://winebox.cloud/src/wallpaper/img19.webp');
     background-size: cover;
     background-position: center;
+    background-color: #0078d4;
 }
 
 .menu-bar {
@@ -1719,7 +1721,7 @@ let systemConfig = {
         timezone: 'auto'
     },
     desktop: {
-        background: 'https://windows11.now.sh/img/backgrounds/default.jpg',
+        background: 'https://winebox.cloud/src/wallpaper/img19.webp',
         showControlPanels: true,
         showDiscoLocal: true,
         showTrash: true
@@ -2205,12 +2207,6 @@ function openDesktopConfig() {
                         </div>
                         <div class="control-group">
                             <label>
-                                <input type="checkbox" id="show-disco-local" ${systemConfig.desktop.showDiscoLocal ? 'checked' : ''}>
-                                Show Disco Local shortcut
-                            </label>
-                        </div>
-                        <div class="control-group">
-                            <label>
                                 <input type="checkbox" id="show-trash" ${systemConfig.desktop.showTrash ? 'checked' : ''}>
                                 Show Trash shortcut
                             </label>
@@ -2248,7 +2244,7 @@ function loadPresetImages() {
     
     // Generar imágenes desde img18.jpg hasta img35.jpg
     for (let i = 18; i <= 35; i++) {
-        const imgUrl = `src/wallpaper/img${i}.jpg`;
+        const imgUrl = `https://winebox.cloud/src/wallpaper/img${i}.jpg`;
         const presetElement = document.createElement('div');
         presetElement.className = 'preset-bg';
         presetElement.style.cssText = 'width: 100%; height: 80px; background-size: cover; cursor: pointer; border: 2px solid transparent; border-radius: 4px; position: relative; overflow: hidden;';
@@ -2394,7 +2390,7 @@ function applyDesktopChanges() {
 // Función para resetear escritorio a valores por defecto
 function resetDesktopToDefault() {
     systemConfig.desktop = {
-        background: 'https://windows11.now.sh/img/backgrounds/default.jpg',
+        background: 'https://winebox.cloud/src/wallpaper/img19.webp',
         showControlPanels: true,
         showDiscoLocal: true,
         showTrash: true
@@ -3069,7 +3065,7 @@ function updateRunningAppsList() {
             const folderTitle = window.element.querySelector('.folder-title');
             if (folderTitle) {
                 const folderName = folderTitle.textContent.trim();
-                const folderIcon = folderTitle.querySelector('img');
+                const folderIconImg = folderTitle.querySelector('img');
                 
                 // Determinar estado
                 const isMinimized = window.element.classList.contains('window-minimized');
@@ -3090,10 +3086,13 @@ function updateRunningAppsList() {
                 };
                 
                 // USAR ICONO DE CARPETA GENÉRICO SI NO HAY UNO ESPECÍFICO
-                const iconSrc = folderIcon ? folderIcon.src : 'data:image/svg+xml;base64,' + btoa(folderIcon);
-                
+                // (antes se hacía btoa() sobre un elemento <img>, lo que podía
+                // lanzar InvalidCharacterError y romper el menú de multitarea)
+                const fallbackFolderIcon = 'data:image/svg+xml;base64,' + btoa(folderIcon);
+                const iconSrc = folderIconImg ? folderIconImg.src : fallbackFolderIcon;
+
                 folderItem.innerHTML = `
-                    <img src="${iconSrc}" alt="${folderName}" width="16" height="16" onerror="this.src='data:image/svg+xml;base64,${btoa(folderIcon)}'">
+                    <img src="${iconSrc}" alt="${folderName}" width="16" height="16" onerror="this.src='${fallbackFolderIcon}'">
                     <span>${folderName}${statusIndicator}</span>
                 `;
                 
@@ -3450,6 +3449,7 @@ function getSystemInfo() {
 // Función para apagar el sistema
 function shutdown() {
     showConfirm('Shutdown', '¿Estás seguro de que quieres apagar el sistema?', () => {
+        // Ruta relativa: funciona en local y en winebox.cloud.
         window.location.href = 'https://winebox.cloud/src/redirects/shutdown/logoff.html';
     });
     closeAllMenus();
@@ -3458,7 +3458,7 @@ function shutdown() {
 // ========== FUNCIONES DEL SISTEMA MULTITAREA MEJORADAS ==========
 
 // Función para crear ventana de aplicación (MEJORADA)
-function createAppWindow(appData, contentUrl, windowType = 'app') {
+function createAppWindow(appData, contentUrl, windowType = 'app', meta) {
     const windowId = generateId();
     const appWindow = {
         id: windowId,
@@ -3476,7 +3476,13 @@ function createAppWindow(appData, contentUrl, windowType = 'app') {
     };
     
     appWindows.push(appWindow);
+    openedAppWindows.set(windowId, buildOpenedAppInfo(appData, contentUrl, meta));
     renderAppWindow(appWindow);
+
+    const openedInfo = openedAppWindows.get(windowId);
+    if (openedInfo) {
+        notifyWinebox('app-open', { app: openedInfo, windowId: windowId });
+    }
     return windowId;
 }
 
@@ -3497,7 +3503,7 @@ function renderAppWindow(appWindow) {
         contentHTML = `
             <iframe src="${appWindow.contentUrl}" 
                     style="width: 100%; height: 100%; border: none;" 
-                    sandbox="allow-scripts allow-same-origin allow-forms allow-popups">
+                    sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-modals allow-downloads">
             </iframe>
         `;
     } else if (appWindow.type === 'zip') {
@@ -3645,7 +3651,14 @@ function makeAppWindowResizable(element, appWindow) {
 // Función para cerrar ventana de aplicación (MEJORADA)
 function closeAppWindow(windowId) {
     console.log("Cerrando ventana:", windowId);
-    
+
+    // Avisar a WineBOX para que cierre la sesión de tracking de este juego.
+    const openedInfo = openedAppWindows.get(windowId);
+    if (openedInfo) {
+        openedAppWindows.delete(windowId);
+        notifyWinebox('app-close', { app: openedInfo, windowId: windowId });
+    }
+
     const windowElement = document.getElementById(windowId);
     if (windowElement) {
         windowElement.remove();
@@ -3817,6 +3830,62 @@ function openFolder(folderId) {
 
 // ========== FUNCIONES DE APLICACIONES MEJORADAS ==========
 
+// ========== PUENTE CON WINEBOX (index.html) ==========
+// Program Manager puede ejecutarse dentro de un iframe. Al abrir o cerrar una
+// aplicación avisamos al shell para que registre el uso (NeuroScreening/Aura),
+// la añada a "Recientes" y actualice su estado. Sin este puente, los juegos
+// abiertos desde aquí quedaban invisibles para el resto de WineBOX.
+const openedAppWindows = new Map();
+
+function notifyWinebox(type, payload) {
+    try {
+        if (window.parent && window.parent !== window) {
+            const message = Object.assign({
+                source: 'winebox-progman',
+                type: type,
+                timestamp: Date.now()
+            }, payload || {});
+            window.parent.postMessage(message, '*');
+        }
+    } catch (e) {
+        console.warn('⚠️ No se pudo notificar a WineBOX:', e);
+    }
+}
+
+function buildOpenedAppInfo(appData, contentUrl, meta) {
+    const extra = meta || {};
+    return {
+        name: extra.name || (appData && appData.name) || 'Aplicación',
+        icon: extra.icon || (appData && appData.icon) || '',
+        link: extra.link || contentUrl || '',
+        category: extra.category || (appData && appData.category) || '',
+        description: extra.description || ''
+    };
+}
+
+// WineBOX puede pedir una recarga (por ejemplo, tras instalar/desinstalar).
+window.addEventListener('message', function (event) {
+    const data = event.data;
+    if (!data || data.source !== 'winebox') return;
+    if (data.type === 'refresh') {
+        try {
+            loadAllData();
+            loadSystemConfig();
+            renderShortcuts();
+            renderFolders();
+            console.log('🔄 Program Manager recargado por WineBOX');
+        } catch (e) {
+            console.warn('⚠️ No se pudo recargar Program Manager:', e);
+        }
+    } else if (data.type === 'ping') {
+        notifyWinebox('pong');
+    }
+});
+
+window.addEventListener('pagehide', function () {
+    notifyWinebox('progman-close');
+});
+
 function openWebFrame(url, shortcutData) {
     // Pasar los datos del shortcut para mostrar nombre e icono correctos
     const appWindow = {
@@ -3825,7 +3894,13 @@ function openWebFrame(url, shortcutData) {
         icon: shortcutData.icon || 'data:image/svg+xml;base64,' + btoa(genericWebIcon)
     };
     
-    createAppWindow(appWindow, url, 'web');
+    createAppWindow(appWindow, url, 'web', {
+        name: appWindow.name,
+        icon: appWindow.icon,
+        link: url,
+        category: shortcutData.category || '',
+        description: shortcutData.description || ''
+    });
 }
 
 function openLocalHTML(file, shortcutData) {
@@ -3837,7 +3912,13 @@ function openLocalHTML(file, shortcutData) {
     };
     
     const fileURL = URL.createObjectURL(file);
-    createAppWindow(appWindow, fileURL, 'html');
+    createAppWindow(appWindow, fileURL, 'html', {
+        name: appWindow.name,
+        icon: appWindow.icon,
+        link: '',
+        category: shortcutData.category || '',
+        description: shortcutData.description || ''
+    });
 }
 
 // ========== FUNCIONES DE INTERACCIÓN MEJORADAS ==========
@@ -3871,11 +3952,44 @@ function saveAllData() {
 // Función para cargar todos los datos
 function loadAllData() {
     const savedData = localStorage.getItem('programManagerData');
-    if (savedData) {
-        appData = JSON.parse(savedData);
-    } else {
-        // Datos por defecto
+    try {
+        if (savedData) {
+            appData = JSON.parse(savedData);
+        } else {
+            // Datos por defecto
+            initializeDefaultData();
+        }
+    } catch (e) {
+        console.warn('⚠️ programManagerData inválido, se recrea:', e);
         initializeDefaultData();
+    }
+
+    ensureSystemShortcuts();
+    saveAllData();
+}
+
+// Garantiza que los elementos del sistema (Papelera) existan incluso si
+// WineBOX creó el archivo de datos antes de abrir Program Manager.
+function ensureSystemShortcuts() {
+    if (!appData || typeof appData !== 'object') initializeDefaultData();
+    if (!Array.isArray(appData.shortcuts)) appData.shortcuts = [];
+    if (!Array.isArray(appData.folders)) appData.folders = [];
+    if (!Array.isArray(appData.trash)) appData.trash = [];
+    if (!appData.settings) appData.settings = { view: 'icons' };
+
+    const hasTrash = appData.shortcuts.some(function (shortcut) {
+        return shortcut && shortcut.isTrash;
+    });
+
+    if (!hasTrash) {
+        appData.shortcuts.unshift({
+            id: 'system-trash',
+            name: 'Papelera',
+            icon: 'data:image/svg+xml;base64,' + btoa(trashEmptyIcon),
+            isTrash: true,
+            created: new Date().toISOString(),
+            location: 'desktop'
+        });
     }
 }
 
@@ -3883,14 +3997,6 @@ function loadAllData() {
 function initializeDefaultData() {
     appData = {
         shortcuts: [
-            {
-                id: generateId(),
-                name: "Disco local",
-                icon: 'data:image/svg+xml;base64,' + btoa(discoLocalIcon),
-                isDiscoLocal: true,
-                created: new Date().toISOString(),
-                location: 'desktop'
-            },
             {
                 id: generateId(),
                 name: "Papelera",
@@ -3921,7 +4027,7 @@ function renderShortcuts() {
     
     // Mostrar shortcuts del sistema (Disco local y Papelera)
     const systemShortcuts = appData.shortcuts.filter(shortcut => 
-        shortcut.isDiscoLocal || shortcut.isTrash
+        shortcut.isTrash
     );
     
     systemShortcuts.forEach(shortcut => {
@@ -4554,7 +4660,7 @@ function populateUninstallSelect() {
     const select = document.getElementById('uninstall-select');
     select.innerHTML = '';
     appData.shortcuts.forEach((shortcut) => {
-        if (shortcut.name !== "Disco local" && !shortcut.isFolder && !shortcut.isTrash && !isInTrash(shortcut.id)) {
+        if (shortcut.name !== !shortcut.isFolder && !shortcut.isTrash && !isInTrash(shortcut.id)) {
             const option = document.createElement('option');
             option.value = shortcut.id;
             option.textContent = shortcut.name;
@@ -4727,16 +4833,6 @@ function executeConfirmedAction() {
     closeModal('confirm-modal');
 }
 
-function openDiscoLocal() {
-    const appWindow = {
-        name: "Disco Local",
-        type: 'web'
-    };
-    
-    const contentUrl = "https://ifilex.github.io/WineBOX-Store/win32/wine.html?app=files&p=dock.exe";
-    createAppWindow(appWindow, contentUrl, 'web');
-}
-
 function openFrame(appName) {
     const appWindow = {
         name: appName,
@@ -4744,7 +4840,12 @@ function openFrame(appName) {
     };
     
     const contentUrl = `https://ifilex.github.io/WineBOX-Store/win32/wine.html?app=${appName}&p=${appName}.exe`;
-    createAppWindow(appWindow, contentUrl, 'zip');
+    createAppWindow(appWindow, contentUrl, 'zip', {
+        name: appName,
+        icon: 'data:image/svg+xml;base64,' + btoa(genericExecutableIcon),
+        link: contentUrl,
+        category: 'games'
+    });
 }
 
 function showHelp() {
@@ -4906,6 +5007,9 @@ window.onload = function() {
     loadSystemConfig();
     renderShortcuts();
     renderFolders();
+
+    // Avisar al shell de que Program Manager está listo (si se ejecuta embebido).
+    notifyWinebox('progman-ready', { version: '1.73' });
     
     setupDesktopDropZone();
     
